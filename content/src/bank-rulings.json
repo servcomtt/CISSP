@@ -2815,10 +2815,14 @@
  },
  "132": {
   "action": "keep",
-  "wrongOverride": {
-   "C": "The custodian stores and handles the data day to day under the owner's direction; it does not decide how classified information may move between classification levels."
+  "key": "B",
+  "correct": "Moving CUI between systems at different classification levels is a decision about how the information is classified and handled, and that authority belongs to the information owner. The owner sets the classification and handling rules first; only then can the custodian apply the matching protections and carry out the transfer.",
+  "wrong": {
+   "A": "The project manager runs the contract work but has no authority to decide how classified information is handled.",
+   "C": "The data custodian stores, moves and protects the data day to day under the owner's direction, but does not set the rules for moving it between classification levels.",
+   "D": "The mission or business owner is a stakeholder in the project, but the information owner is the role accountable for this specific data."
   },
-  "reason": "distractor note rewritten without the source quotation"
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
  },
  "158": {
   "action": "keep",
@@ -2836,10 +2840,14 @@
  },
  "242": {
   "action": "keep",
-  "wrongOverride": {
-   "D": "Confidentiality is a property of the CIA triad, not a step in the access control sequence."
+  "key": "B",
+  "correct": "Logical access control follows a sequence: identification, authentication, authorization, auditing and accounting. The first two steps are identification, where a subject claims an identity, and authentication, where the subject proves that claim; every later step depends on them. Option B lists the two in reverse order, but it names the correct pair, which is what the question asks.",
+  "wrong": {
+   "A": "Availability is a property of the CIA triad, not a step in the access control sequence.",
+   "C": "Confidentiality is a CIA triad property, not one of the components of access control.",
+   "D": "Confidentiality is a goal that access control supports, not one of its steps, so this pair is wrong."
   },
-  "reason": "distractor note rewritten without the source quotation"
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
  },
  "300": {
   "action": "keep",
@@ -2847,5 +2855,569 @@
    "B": "Powering systems on can change disk contents and destroy volatile evidence; photograph and document the state before anything is switched on or off."
   },
   "reason": "distractor note rewritten without the source quotation"
+ },
+ "19": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Human resources is the first part of the organization to know when someone joins, changes role or leaves. Because it owns those employment events, it is the right unit to trigger account creation and removal: HR completes the hiring and identity steps, then sends IT a request to build the account, and sends a similar request when access must change or end.",
+  "wrong": {
+   "A": "The training department delivers courses and has no part in starting or ending a person's access.",
+   "B": "Internal audit reviews whether account management works but should stay independent of it, so it does not initiate account changes.",
+   "D": "IT carries out the provisioning request, but it learns of hires, transfers and departures from HR rather than being the source of those events."
+  },
+  "manager": "Ask who owns the business event that drives the change. The unit that knows about hires and departures first should start the process; the technical team then executes it.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "71": {
+  "action": "keep",
+  "key": "B",
+  "correct": "The stem lists the parts of an attribute-based model: properties of the person asking, properties assigned to the resource, the surrounding context such as time or location, and policies written in terms of all of these. ABAC evaluates several attributes together in one rule, so a policy can say, for example, that managers may reach the network only from a company mobile device.",
+  "wrong": {
+   "A": "MAC compares a single clearance label on the subject with a single classification label on the object and does not weigh context.",
+   "C": "RBAC grants access by role membership alone, without resource attributes or situational context.",
+   "D": "DAC lets the owner of each object decide who may use it, rather than applying central attribute policies."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "79": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Dumpster diving collects information about the target, such as discarded documents, names, configuration notes and old media, without touching its systems. Gathering information and doing basic reconnaissance to learn what the target's systems do is the work of the discovery stage of a penetration test.",
+  "wrong": {
+   "A": "The attack stage exploits weaknesses that discovery has already found.",
+   "B": "Reporting comes at the end and communicates the results of the test.",
+   "C": "Planning sets scope, rules of engagement and written authorization before any information is gathered."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "106": {
+  "action": "keep",
+  "key": "D",
+  "correct": "A federation is a group of separate organizations or domains that agree to trust one another's identity assertions, so a user authenticated by one can be accepted by the others. To make this work the members must agree on a common way to exchange identity information, which in practice means standards such as SAML, OAuth and OpenID Connect.",
+  "wrong": {
+   "A": "Creating, maintaining and removing user accounts and attributes describes the identity provisioning lifecycle inside an organization, not trust between domains.",
+   "B": "Logically grouping information into a single entity describes how a directory organizes objects, not a federation.",
+   "C": "Collecting information about common identities in one system describes a directory or identity store, not a trust relationship between domains."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "110": {
+  "action": "keep",
+  "key": "B",
+  "correct": "A security budget is justified by whether it lets the organization bring risk down to a level that management accepts. Risk management aims for cost-effective safeguards that reduce risk to that acceptable level, so the test for the budget is whether the money allocated is enough to manage the expected risk appropriately.",
+  "wrong": {
+   "A": "Matching spending to expected breach cost ignores that the value of a control depends on how much risk it removes, not on equalling a loss figure.",
+   "C": "Whether funds sit in a shared pool is an accounting arrangement and says nothing about whether risk is adequately managed.",
+   "D": "Comparing the size of the risk directly with the size of the budget confuses two different measures; the question is whether the funds can reduce the risk to an acceptable level."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "127": {
+  "action": "keep",
+  "key": "A",
+  "correct": "A private cloud needs a network that can be reconfigured quickly as workloads are created and moved. Software-defined networking separates the control decisions from the forwarding hardware, so administrators can apply high-level policies that shape and redirect traffic by user, device and application, and the network can adapt as business and physical conditions change.",
+  "wrong": {
+   "B": "Giving each department its own VLAN and subnet is traditional segmentation and does nothing in particular to support a cloud model.",
+   "C": "This option has SDN backwards: SDN separates the infrastructure layer from the control plane rather than combining them.",
+   "D": "Using a VLAN to separate logical networks from physical switches is ordinary segmentation and does not provide the programmable, policy-driven control a cloud needs."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "174": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The ISC2 Code of Ethics requires members to serve their principals diligently and competently, which means taking on only work they are qualified to perform. Taking on a PCI-scoped vulnerability assessment with no experience risks producing results the organization wrongly relies on, so the ethical answer is to tell the CISO plainly that the task is outside the professional's competence.",
+  "wrong": {
+   "B": "Holding the CISSP does not make someone competent in every specialty, and admitting that help is needed while still accepting the work does not meet the duty of competent service.",
+   "C": "Reading guidelines just before doing unfamiliar specialist work does not create the competence the work requires.",
+   "D": "Reviewing the PCI requirements first still leaves an inexperienced person performing an assessment others will rely on."
+  },
+  "manager": "Ethics questions reward honesty about your own limits. Declining or escalating work you are not qualified for protects the organization better than producing an assessment it cannot trust.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "186": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Static analysis examines a program without running it. For a compiled executable, that means disassembling it to recover its instructions and work out what the code does, a normal technique in legitimate reverse engineering and systems analysis.",
+  "wrong": {
+   "A": "Searching documents and files associated with the executable examines everything except the code itself.",
+   "B": "Noting where the file sits in the file system and which libraries it uses is not analysis of what the code does.",
+   "C": "Recording creation and last-use dates is forensic metadata collection, not analysis of the program's function."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "201": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The MTD is the limit every recovery choice must meet. Recovery time objectives have to be shorter than the MTD, and any alternate site or recovery method has to restore the function before the MTD is reached, so managers cannot pick between a hot, warm or cold site until senior management has formally stated the figure.",
+  "wrong": {
+   "B": "Showing the board that management supports continuity is a side benefit, not the reason the MTD must be clearly communicated.",
+   "C": "A formal declaration for internal audit is a governance formality and does not explain the operational need for the number.",
+   "D": "Showing regulators that the company is serious is an external signal, not why managers need the MTD to make recovery decisions."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "204": {
+  "action": "keep",
+  "key": "C",
+  "correct": "TCP port 22 carries SSH and the file transfer tools built on it, SFTP and SCP. SSH encrypts the whole session end to end and authenticates both sides, which makes it a secure replacement for cleartext tools such as FTP and Telnet when sharing data with partners over the Internet.",
+  "wrong": {
+   "A": "UDP 69 is TFTP, which has no authentication and no encryption.",
+   "B": "TCP 21 is FTP, which sends credentials and data in cleartext.",
+   "D": "TCP 80 is plain HTTP, which is not encrypted."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "229": {
+  "action": "keep",
+  "key": "B",
+  "correct": "The rule combines two attribute values, type equals managers and department equals sales, and grants access only when both are true. Checking several attributes together in one rule is what attribute-based access control does.",
+  "wrong": {
+   "A": "RBAC grants access by role membership; managers could be a role, but requiring a department attribute as well goes beyond what a role alone expresses.",
+   "C": "DAC leaves the decision to the owner of each record rather than to an attribute rule.",
+   "D": "MAC compares a clearance label with a classification label and does not use job type or department attributes."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "257": {
+  "action": "keep",
+  "key": "D",
+  "correct": "A /30 prefix is the mask 255.255.255.252, which splits the address space into blocks of four. 192.168.1.3 is in the block 192.168.1.0 to 192.168.1.3, while 192.168.1.6 is in 192.168.1.4 to 192.168.1.7, so the hosts are on different IP networks. Sharing the same physical Ethernet segment is a layer 2 fact, so their traffic must still be routed at layer 3.",
+  "wrong": {
+   "A": "It correctly sees two different networks but names a bridge, which works at layer 2 and cannot route between IP networks.",
+   "B": "The hosts are not on the same layer 3 network, and between different networks a router is required, not optional.",
+   "C": "The premise that both hosts share a network is false, and a bridge cannot move traffic between IP networks."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "295": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Every security test describes the target only as it was when the test ran. Configurations drift, new code is deployed and new vulnerabilities are published, so a clean result does not mean the system will be secure next month. Telling reviewers this keeps them from treating the report as a lasting guarantee.",
+  "wrong": {
+   "A": "Hardening a target changes what the test finds, not how accurate the testing is, and it is not an expectation about the results.",
+   "C": "Promising that deficiencies can be fixed immediately is something no tester can guarantee, and it says nothing about what the results mean.",
+   "D": "No system is beyond further compromise, so this statement is false and dangerously overconfident."
+  },
+  "manager": "MOST important points to the caveat that limits how the results may be used. Make sure decision makers understand what a finding does and does not prove before they rely on it.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "296": {
+  "action": "keep",
+  "key": "D",
+  "correct": "The feature described is Data Execution Prevention, also known as the NX or no-execute bit. It marks data areas of memory such as the stack and heap as non-executable, so code an attacker places in a buffer through an overflow cannot be run there. It blocks the execution step of many memory corruption exploits.",
+  "wrong": {
+   "A": "DEP controls memory permissions and does not identify missing patches.",
+   "B": "Polymorphic viruses encrypt or mutate their own code to avoid signature detection, which memory execution controls do not address.",
+   "C": "Memory-resident viruses spread through other means, and DEP is not designed to stop that propagation."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "301": {
+  "action": "keep",
+  "key": "D",
+  "correct": "MFA needs factors from different categories. The application already uses a password, which is something you know, so the added factor must be something you have or something you are. A code from a hardware token is something you have, which makes the login truly multi-factor.",
+  "wrong": {
+   "A": "Geolocation is a contextual signal used in risk-based authentication, not a factor the user presents.",
+   "B": "A pre-selected number is another thing the user knows, so pairing it with a password is still single-factor.",
+   "C": "A secret question is another knowledge factor, so it adds a step but not a second factor category."
+  },
+  "manager": "BEST here means meeting the stated requirement fully. Only an option from a different factor category satisfies MFA; extra steps of the same type do not.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "302": {
+  "action": "keep",
+  "key": "C",
+  "correct": "On a converged network, voice traffic is exposed to everything on the data network, including broadcast storms, malware, eavesdropping and congestion. Placing voice in its own VLAN or segment protects call quality and confidentiality together, which makes separation the main design consideration for VoIP.",
+  "wrong": {
+   "A": "Private RFC 1918 addressing is normal practice for any internal network and does not address any VoIP-specific concern.",
+   "B": "NAC is a useful control, but it does not deal with the quality and eavesdropping concerns that are characteristic of VoIP.",
+   "D": "Unified messaging is a feature that combines voicemail with email, not a security or design consideration."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "306": {
+  "action": "keep",
+  "key": "B",
+  "correct": "The question is about damaging the integrity of data while it is in transit. Session hijacking gives the attacker control of an established session, so they can change or inject data in the flow. An on-path attacker who takes over a session can use it to manipulate data as well as steal credentials or impersonate the user.",
+  "wrong": {
+   "A": "SYN flooding exhausts connection resources and attacks availability, not integrity.",
+   "C": "Keylogging captures input on the endpoint before it is sent, which is a confidentiality attack.",
+   "D": "Packet sniffing passively reads traffic without changing it, so it threatens confidentiality rather than integrity."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "310": {
+  "action": "keep",
+  "key": "D",
+  "correct": "This option states the cause and effect the question asks for. Software assurance aims for confidence that software does what it is meant to do and nothing else; where it behaves in unintended ways, that behaviour is what attackers exploit, and the exposure becomes business and mission risk.",
+  "wrong": {
+   "A": "An RFP helps buy software that meets business needs, which is a procurement benefit rather than a reason assurance reduces risk.",
+   "B": "Contracts do not remove the buyer's accountability for running vulnerable software, so this statement is false.",
+   "C": "Retiring old software reduces technical debt costs but does not explain why assurance matters for risk."
+  },
+  "manager": "BEST asks for the reason that ties the activity to organizational risk. Choose the answer that explains how a weakness turns into business impact.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "312": {
+  "action": "keep",
+  "key": "D",
+  "correct": "The priority of collection is set by order of volatility. Evidence that disappears fastest, such as CPU registers and cache, memory contents, network connections and running processes, must be captured before evidence that persists, like data on disk, because delay destroys it permanently.",
+  "wrong": {
+   "A": "Gathering physical evidence is one collection activity, not the principle that decides which evidence comes first.",
+   "B": "Assigning responsibilities organizes the team at the scene but does not set any priority among types of evidence.",
+   "C": "Listing files to examine is an analysis task that comes well after collection."
+  },
+  "manager": "FIRST asks for the step that shapes all the others. Decide the order of collection before taking any individual collection action.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "314": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The root problem is a shared account. When several people use one credential, no action can be traced to a single person, which destroys accountability and makes investigation impossible. Giving every user a unique account restores the link between each action and the person who performed it.",
+  "wrong": {
+   "B": "Letting several users share a generic account repeats the problem instead of solving it.",
+   "C": "A SIEM alert could detect the misuse again but would not make actions traceable to individuals.",
+   "D": "Telling users to take turns cannot be enforced and still leaves every action unattributable."
+  },
+  "manager": "BEST favors fixing the cause rather than detecting the symptom. A preventive design change beats an alert or a policy reminder.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "319": {
+  "action": "keep",
+  "key": "D",
+  "correct": "A time-of-day window is a restriction applied to the access decision. Rule-based access control applies predefined, global rules, sometimes called restrictions or filters, to every subject, and an allowed access window from 9 a.m. to 5 p.m. on weekdays is exactly that kind of rule. ABAC can also use time as an attribute, but it is not offered here, and a single global rule fits the rule-based model.",
+  "wrong": {
+   "A": "Minimum access control is not a recognized access control model.",
+   "B": "RBAC grants access by role and has no time element, and limited RBAC is not a recognized model.",
+   "C": "An ACL lists which subjects may access an object but does not by itself set conditions on when."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "320": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Checking an endpoint's security posture before it is admitted is what sets NAC apart. NAC keeps rogue devices off the network and holds a connecting device in an unauthorized state until it shows that it meets minimum security configuration requirements such as current patches and running protection.",
+  "wrong": {
+   "A": "NAC is not limited to Windows; it supports many operating systems.",
+   "C": "Requiring certificates or passwords describes authentication in general, which many technologies provide, so it does not distinguish NAC.",
+   "D": "Validating the OS version is only one example of a posture check and is narrower than the full capability in option B."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "324": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The question asks about a weakness in how DNS was designed. DNS was built with no way for a resolver to confirm that an answer really came from the authoritative server, which is what makes spoofing and cache poisoning possible. DNSSEC was created to add that missing authentication by signing records, which greatly reduces zone and cache poisoning.",
+  "wrong": {
+   "A": "Knowing the root server addresses is necessary starting configuration, not a weakness.",
+   "B": "Any network service can be targeted by a DoS attack, so this is an availability threat, not a flaw in the DNS design.",
+   "D": "DNS records are not protected by checksums, so injecting falsified checksums is not a DNS mechanism."
+  },
+  "manager": "PRIMARY asks for the root weakness that the other problems come from. Pick the design flaw rather than a threat that applies to every service.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "327": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Use the annualized loss formula. The single loss expectancy is the total impact of one failure, 70,000. The annualized rate of occurrence is 3 failures over 15 years, or 0.2 per year. The ALE is SLE times ARO, 70,000 times 0.2, which is 14,000; the usual mistake is to invert the rate and use 5 instead of 0.2.",
+  "wrong": {
+   "A": "3,500 does not come from any valid combination of the figures given.",
+   "B": "140,000 would mean the failure happens twice a year, which overstates the rate tenfold.",
+   "D": "350,000 comes from inverting the rate and multiplying by 5 instead of 0.2."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "328": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Setting up a formal committee and establishing a business continuity policy is how a BCP effort starts. This first phase gains management support, defines scope and creates the governance body that runs the later work, which makes it Project Initiation and Management.",
+  "wrong": {
+   "A": "Developing and implementing the plans is the result of all the earlier phases, not the starting point.",
+   "C": "Risk evaluation and control comes after the committee and scope are in place.",
+   "D": "A BIA identifies critical functions and the cost of losing them, and it needs the committee and scope that initiation provides."
+  },
+  "manager": "BEST describes this stage means placing the activity correctly in the life cycle. Governance and management support come before analysis and plan writing.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "339": {
+  "action": "keep",
+  "key": "D",
+  "correct": "The stem has two clues: information is collected against pre-established metrics, and much of it comes from data that existing controls already produce. That describes information security continuous monitoring, which uses deployed controls as ongoing sources of security data.",
+  "wrong": {
+   "A": "A security assessment report records the findings of an assessment; it is not a mechanism for ongoing collection.",
+   "B": "Organizational risk tolerance is the threshold that shapes a monitoring strategy, not a means of collecting information.",
+   "C": "A risk assessment report is a point-in-time output, not something set up to gather information continuously."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "341": {
+  "action": "keep",
+  "key": "A",
+  "correct": "A corrective control acts after an incident starts to limit its effects. A rapid response by guards or police to catch the intruder stops the intrusion in progress and reduces the loss, so it is corrective by function.",
+  "wrong": {
+   "B": "A loud alarm mainly deters and signals detection; it does not stop an intrusion already under way.",
+   "C": "Automatic video recording is detective: it records what happened without changing the outcome.",
+   "D": "Bright lighting is a deterrent that discourages an intrusion before it begins."
+  },
+  "manager": "MOST effective corrective control means first sorting the options by function, then choosing the one that actually limits damage once the event is happening.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "343": {
+  "action": "keep",
+  "key": "B",
+  "correct": "The question asks what gives the workforce the information it needs. Security awareness and training is that delivery mechanism: failures to recognize and report security problems usually come from inadequate training, so the program must teach people how to recognize threats and what to report.",
+  "wrong": {
+   "A": "Coordinating account provisioning is an operational process that does not inform staff.",
+   "C": "A security policy states requirements, but people only learn them through awareness and training.",
+   "D": "Periodic assessments measure security posture; they do not inform the workforce."
+  },
+  "manager": "PRIMARY points to the main mechanism for the goal named in the stem. A policy states the rules, but training is what puts that knowledge in people's hands.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "348": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Choosing a hosting facility is a risk decision, because the organization is placing its systems and data in someone else's building. The primary question is whether the remaining risk is acceptable, and that question takes in physical protection, resilience and disaster recovery, since each is judged by what it contributes to overall risk.",
+  "wrong": {
+   "B": "Disaster recovery services are one input to the risk assessment, narrower than the primary factor.",
+   "C": "Physical access protection is one input to the risk assessment, narrower than the primary factor.",
+   "D": "Cost matters, but picking the cheapest facility regardless of risk is exactly what a risk-based selection is meant to prevent."
+  },
+  "manager": "PRIMARY factor questions usually favor the risk-based criterion that covers the others. Cost and individual controls feed into that decision; they do not replace it.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "350": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Negative testing deliberately supplies input the system should reject, such as malformed, out-of-range, wrongly typed or oversized values. It confirms that the system refuses that input and fails gracefully instead of crashing or behaving unpredictably, which is exactly what the question asks.",
+  "wrong": {
+   "A": "Unit testing checks individual components in isolation and is usually written around expected behaviour.",
+   "B": "Acceptance testing confirms the system meets business requirements.",
+   "C": "Integration testing checks that components work together correctly, usually with valid inputs."
+  },
+  "manager": "BEST matches the method to the stated goal. When the goal is handling invalid input, choose the test designed around invalid input.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "361": {
+  "action": "keep",
+  "key": "C",
+  "correct": "A single Layer 2 network stretched between two distant data centers is one large broadcast domain. Every broadcast and unknown unicast frame crosses the link between sites, so a loop or broadcast storm anywhere can saturate it and disrupt both sites at once, the typical failure of stretched Layer 2 designs.",
+  "wrong": {
+   "A": "A Smurf attack is an ICMP amplification attack at Layer 3, not a cause of a Layer 2 disruption.",
+   "B": "Routing protocols work at Layer 3 and cannot disrupt a single Layer 2 domain.",
+   "D": "Address spoofing impersonates a host; it does not take down an entire Layer 2 segment."
+  },
+  "manager": "MOST likely cause questions reward the explanation that fits the design described. Look at what the architecture itself makes probable before assuming an attack.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "365": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Each telephone connects only to the central exchange, and the operator relays every call. A central node through which all communication passes, with a dedicated link to each endpoint, is a star topology.",
+  "wrong": {
+   "A": "PPP is a data link protocol, not a topology.",
+   "B": "In a bus topology all nodes share one common medium and talk along it directly, with no central relay.",
+   "D": "A tree is a hierarchy of connected stars, which needs several levels that the stem does not describe."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "380": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Open design, also called Kerckhoffs's principle, holds that a system's security should depend on the secrecy of its keys, not on keeping its design secret. Supporters argue that public scrutiny finds weaknesses faster and leads weak algorithms to be abandoned, while security by obscurity provides no real protection and only hopes that something important is never discovered.",
+  "wrong": {
+   "B": "RBAC governs who gets access by role, not whether a design should be open to review.",
+   "C": "Segregation of duties divides responsibilities so no one person can act alone; it has nothing to do with disclosing a design.",
+   "D": "Least privilege limits access to what is needed; it does not address design transparency."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "381": {
+  "action": "keep",
+  "key": "D",
+  "correct": "A security assessment exists to find weaknesses and recommend how to fix them. Assessments evaluate controls in order to find improvements, and their results are normally for internal use, so their purpose is improvement rather than demonstration.",
+  "wrong": {
+   "A": "Aligning the program with risk appetite is a governance activity that assessments inform, not their main goal.",
+   "B": "Demonstrating that controls work to a third party is the purpose of an audit rather than an assessment.",
+   "C": "Preparing for an external audit is one use of assessment results, not the goal of the assessment."
+  },
+  "manager": "MOST important goal asks for the core purpose. Distinguish an assessment, which finds and fixes, from an audit, which attests to others.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "382": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The question asks for a virtual network setting that protects VMs. Traffic filtering, through security groups, virtual firewall rules or microsegmentation, controls which traffic can reach each VM, which is the network-layer protection a virtual network configuration provides.",
+  "wrong": {
+   "A": "Data segmentation confuses data classification with network segmentation and is not a virtual network setting.",
+   "B": "Data encryption protects content in transit or at rest but is not a network configuration that protects the VM.",
+   "D": "Traffic throttling limits bandwidth for performance and is not a protection mechanism."
+  },
+  "manager": "BEST means choosing the option that directly provides the protection asked for, within the category the stem names.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "384": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The CIO's concern is a single key protecting everything: if it is compromised all data is exposed, and replacing it means re-encrypting everything. A key hierarchy solves both problems. Many data encryption keys each protect a small set of data and are themselves wrapped by higher-level key encryption keys, so a compromise is contained and rotation is cheap.",
+  "wrong": {
+   "A": "SHA-256 is a hash function, not encryption, so it cannot encrypt sensitive data.",
+   "B": "RSA is asymmetric and too slow for bulk data, and it does not solve the problem of managing symmetric keys.",
+   "D": "HMAC provides message authentication, not encryption, so it cannot encrypt sensitive data."
+  },
+  "manager": "BEST answers the specific concern raised. The issue is key management, so choose the key management design, not a different algorithm.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "386": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Encoded security-relevant properties of subjects and objects are attributes, and making access decisions by evaluating policies over a set of such attributes is ABAC. Its rules can combine several attributes at once, for example allowing managers to reach the network only from a mobile device.",
+  "wrong": {
+   "A": "MAC also uses encoded properties, but only one on each side, a clearance for the subject and a classification for the object, rather than a set of attributes.",
+   "B": "RBAC decides access by role membership alone.",
+   "D": "DAC leaves decisions to the owner of each object and uses no encoded property scheme."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "389": {
+  "action": "keep",
+  "key": "B",
+  "correct": "In a federation, the online service that consumes identity assertions is called the relying party. It relies on the identity provider's assertion instead of authenticating the user itself. Depending on the protocol, relying party and service provider mean the same thing.",
+  "wrong": {
+   "A": "ADFS is one vendor's product that implements federation, not the term for a participant in a federation.",
+   "C": "SSO describes the user's experience of signing in once, not the role of a service provider.",
+   "D": "IAM is the overall discipline, not the name of a federation role."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "393": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The only way to ensure a provider cannot read the data is to make it technically impossible. Encrypting the data before it reaches the provider, using tools and keys the organization controls, leaves the provider holding only ciphertext it cannot decrypt.",
+  "wrong": {
+   "B": "A contract gives legal recourse after a violation, but it cannot stop a provider, a rogue insider or a government order from reaching data held in the clear.",
+   "C": "Audit logs are detective, and they are produced by the same party whose access you are trying to control.",
+   "D": "Using the provider's key management and HSM keeps the keys inside the provider's control, which defeats the purpose."
+  },
+  "manager": "MOST effective at ensuring something will not happen favors a technical control the organization itself controls over promises or after-the-fact review.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "394": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Statistical inference attacks issue queries over overlapping populations and compare the aggregate results, for example the average salary of all employees and then of all employees except one, to deduce an individual's value. Blocking repeated queries against the same population breaks that technique, which is why query overlap control is the standard defence.",
+  "wrong": {
+   "B": "Querying several databases is not what makes inference work.",
+   "C": "Selecting every record and column is a bulk read handled by ordinary access control, not the inference technique.",
+   "D": "Banning queries on sensitive data would defeat the database's purpose, which is to answer statistical questions about sensitive data while protecting individual records."
+  },
+  "manager": "MOST helpful asks for the control aimed at the actual attack technique while still letting the system do its job.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "406": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Segregation of duties requires that conflicting responsibilities be held by different people, so improving it means identifying which duties conflict and making sure no single profile combines them. Separating mission activities from system support activities is that analysis: it stops a person who performs a business transaction from also controlling the system that records it.",
+  "wrong": {
+   "A": "Audits by an independent team detect SoD violations after they happen rather than enforcing separation.",
+   "B": "Stronger authentication confirms who someone is but does not change which duties they hold.",
+   "C": "Least privilege trims each user's access but does not catch incompatible combinations, so a user can have minimal rights and still hold two conflicting ones."
+  },
+  "manager": "BEST improvement goes to the control that addresses the principle named. SoD is about conflicting duties, not just minimal access.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "408": {
+  "action": "keep",
+  "key": "B",
+  "correct": "The question asks which ethical principle is broken. Informed consent means people must understand and agree to how their information will be used. A patient who agreed to treatment did not agree to have their PHI given to a marketing firm, so the disclosure lacks the consent that could make it acceptable.",
+  "wrong": {
+   "A": "The higher ethic in the worst case is a test for judging conduct, not the principle broken here.",
+   "C": "The change of scale test is a way to evaluate conduct, not the principle violated by this disclosure.",
+   "D": "Privacy regulations are laws rather than an ethical principle; the disclosure likely breaks HIPAA too, but the question asks about ethics."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "409": {
+  "action": "keep",
+  "key": "D",
+  "correct": "A smartphone's main defence against malware is the platform itself: app sandboxing, mandatory code signing and curated app stores. Jailbreaking or rooting removes all three at once, which is why compromised phones are overwhelmingly ones whose built-in protections have been disabled.",
+  "wrong": {
+   "A": "A strong password protects against someone physically using the phone, not against malware arriving through installed apps.",
+   "B": "Mobile antivirus runs inside the same sandbox and cannot inspect other apps on a healthy phone, and on a rooted phone the malware may have more privilege than the scanner.",
+   "C": "Biometric authentication protects against unauthorized physical access, not malware."
+  },
+  "manager": "MOST critical points to the control the others depend on. If the platform's own protections are removed, add-on measures cannot make up for it.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "418": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The goals are better threat detection and automated alerts. A wireless IDS watches the radio environment for rogue access points, evil twins, deauthentication floods and other wireless attacks, and raises the alerts that drive response, so it is the only option that detects or alerts on anything.",
+  "wrong": {
+   "A": "A separate guest network segregates traffic but does not detect or alert on threats.",
+   "B": "MFA on domain accounts strengthens authentication and does nothing for wireless threat detection.",
+   "D": "802.1X authenticates devices before they join, preventing unauthorized connections, but it raises no alerts about attacks in the airspace."
+  },
+  "manager": "FIRST should match the goal the stem states. When the goal is detection and alerting, start with the control that provides it.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "428": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Two facts settle it: the router contacted a malicious site from the time it was deployed, and replacing the hardware fixed the problem. Together these show the compromise was in the device when it arrived, most likely a counterfeit or tampered unit bought outside authorized channels, which is a hardware supply chain attack.",
+  "wrong": {
+   "A": "A misconfigured ACL might allow unwanted traffic but would not make the router start beaconing to a malicious host.",
+   "B": "Shipping damage or poor installation causes faults and instability, not deliberate contact with a specific malicious host.",
+   "D": "Old firmware does not make a router call an attacker's server, and if firmware were the cause, updating it rather than replacing the hardware would have fixed it."
+  },
+  "manager": "MOST likely cause should fit every fact in the scenario. Here the fix, replacing the hardware, points to the device's origin.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "456": {
+  "action": "keep",
+  "key": "C",
+  "correct": "A TPM's protective value is that encryption keys stay in the chip on the motherboard instead of on the drive they protect. If someone removes the drive and puts it in another machine, the key does not go with it, so the data on the drive cannot be read.",
+  "wrong": {
+   "A": "A TPM can support signing operations, but integrity through digital signatures is not its distinguishing protection.",
+   "B": "A secure kernel is an operating system component, not something the TPM creates.",
+   "D": "Reporting system integrity through attestation is a real TPM function, but reporting a state is not the same as protecting data."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "462": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Security assessments rely on three defined methods: examine, interview and test. Examining reviews specifications, mechanisms and artifacts, interviewing questions the people involved, and testing exercises systems to compare actual behaviour with expected behaviour.",
+  "wrong": {
+   "A": "Scheduling and collecting happen during an assessment, but they are not the defined assessment methods.",
+   "B": "Simulate is not one of the three assessment methods.",
+   "C": "Collecting is an activity within an assessment, not one of the defined methods."
+  },
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "469": {
+  "action": "keep",
+  "key": "A",
+  "correct": "OSPFv3 is the version of OSPF defined for IPv6. OSPF is a standards-based link-state interior routing protocol that suits a dispersed campus because it scales through areas, converges quickly and works across vendors.",
+  "wrong": {
+   "B": "EIGRP is Cisco-proprietary, which ties the whole network to a single vendor.",
+   "C": "BGP4 is an exterior protocol for routing between autonomous systems, not within a campus.",
+   "D": "RIPv2 does not support IPv6, since RIPng is the IPv6 version, and its 15-hop limit and slow convergence make it unsuitable anyway."
+  },
+  "manager": "BEST suited means meeting every requirement in the stem: interior routing, IPv6 support and a large campus, ideally without vendor lock-in.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
+ },
+ "476": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Economy of mechanism calls for designs simple enough to understand and verify. The key symptom is that the test lead cannot work out how to test some required controls; a design whose correctness cannot be demonstrated has broken this principle, and the added risk the architect saw is the result.",
+  "wrong": {
+   "A": "Complete remediation is not a secure design principle.",
+   "C": "Psychological acceptability is about whether users accept and correctly use a mechanism, which is a different problem.",
+   "D": "Least privilege limits how much access is granted and says nothing about whether a design can be verified."
+  },
+  "manager": "MOST likely violated asks you to match the symptom to the principle. Complexity that blocks verification points to economy of mechanism.",
+  "reason": "Study Guide quotations reworded by the ISC2 Senior Instructor project (handover 2026-12-15)"
  }
 }
