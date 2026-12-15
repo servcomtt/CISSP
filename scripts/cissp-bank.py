@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """Course-owned converter: CISSP provided question set -> content/study-spa/quiz_data_full.js.
 
-Inputs (read only, from the owner's study repo H:\\COURSES\\ISC2\\CISSP, committed versions):
-  practice-exams/CISSP_QUESTIONS_ANSWERS.md   484 items (PDF extraction, community vote shares)
-  practice-exams/CISSP_EXPLANATIONS.md         validated key + explanation per item, flags (⚠)
+Inputs (read only, from the ISC2 reference library H:\\COURSES\\ISC2\\Library\\CISSP):
+  qa/CISSP_QUESTIONS_ANSWERS.md               484 items (PDF extraction, community vote shares)
+  qa/_source/CISSP_EXPLANATIONS.md            validated key + explanation per item, flags (⚠)
   bank-rulings.json (course: content/src/bank-rulings.json)  rulings on the flagged items: keep / change / retire
 Output: quiz_data_full.js (nums 1000 + Q), plus a report on stdout.
-Usage: python3 -I scripts/cissp-bank.py <CISSP repo dir> <course dir>
+Usage: python3 -I scripts/cissp-bank.py <Library/CISSP dir> <course dir>
 Deterministic: same inputs, same output.
 """
 import json, math, re, sys, os
 
 SRC, COURSE = sys.argv[1], sys.argv[2]
-qa = open(os.path.join(SRC, 'practice-exams/CISSP_QUESTIONS_ANSWERS.md'), encoding='utf-8').read()
-ex = open(os.path.join(SRC, 'practice-exams/CISSP_EXPLANATIONS.md'), encoding='utf-8').read()
+qa = open(os.path.join(SRC, 'qa/CISSP_QUESTIONS_ANSWERS.md'), encoding='utf-8').read()
+ex = open(os.path.join(SRC, 'qa/_source/CISSP_EXPLANATIONS.md'), encoding='utf-8').read()
 rulings = json.load(open(os.path.join(COURSE, 'content/src/bank-rulings.json'), encoding='utf-8'))
 
 DOMAINS = {
