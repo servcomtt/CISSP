@@ -1,0 +1,7221 @@
+[
+  {
+    "num": 1,
+    "q": "A CISSP working as a consultant discovers that a client's water treatment control system can be remotely manipulated. The client tells the consultant to say nothing because fixing it would be expensive. What should the consultant do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Keep the issue confidential because the client is the principal"
+      ],
+      [
+        "B",
+        "Press the client to remediate and, if they refuse, escalate as needed to protect public safety"
+      ],
+      [
+        "C",
+        "Publish the vulnerability on social media to force a fix"
+      ],
+      [
+        "D",
+        "Resign immediately and take no further action"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "Use the canon order as the tie-breaker. Protecting society comes first, but act responsibly: work with the principal before any wider escalation.",
+    "obj": "1.1"
+  },
+  {
+    "num": 2,
+    "q": "Which statement BEST describes the purpose of an organizational code of ethics?",
+    "opts": [
+      [
+        "A",
+        "It replaces the need for an acceptable use policy"
+      ],
+      [
+        "B",
+        "It defines technical configuration standards for servers"
+      ],
+      [
+        "C",
+        "It states expected conduct and values that leaders model and staff acknowledge"
+      ],
+      [
+        "D",
+        "It lists the legal penalties for computer crime"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "manager": "Ethics programs are a governance tool; they only work if leadership owns and models them.",
+    "obj": "1.1"
+  },
+  {
+    "num": 3,
+    "q": "A security analyst is asked by a manager to use an AI tool that profiles employees' private social media to predict who might resign. Which ethical concern is MOST relevant?",
+    "opts": [
+      [
+        "A",
+        "Possible unfair, intrusive processing of personal data without a clear lawful purpose"
+      ],
+      [
+        "B",
+        "The AI tool might be slower than manual review"
+      ],
+      [
+        "C",
+        "The tool may need more storage space"
+      ],
+      [
+        "D",
+        "The analyst may need extra training to use the tool"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Before adopting AI on personal data, ask whether the use is lawful, fair and transparent, and involve privacy and legal teams.",
+    "obj": "1.1"
+  },
+  {
+    "num": 4,
+    "q": "An attacker floods a hospital's patient portal with traffic so patients cannot book appointments. Which security pillar is MOST directly affected?",
+    "opts": [
+      [
+        "A",
+        "Confidentiality"
+      ],
+      [
+        "B",
+        "Integrity"
+      ],
+      [
+        "C",
+        "Nonrepudiation"
+      ],
+      [
+        "D",
+        "Availability"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "manager": "Name the impact in pillar terms so the business understands it: here, lost service to patients.",
+    "obj": "1.2"
+  },
+  {
+    "num": 5,
+    "q": "A company needs proof that a purchase order really came from a named supplier and that the supplier cannot later deny sending it. Which control provides this?",
+    "opts": [
+      [
+        "A",
+        "Symmetric encryption with a shared key"
+      ],
+      [
+        "B",
+        "A digital signature using the supplier's private key"
+      ],
+      [
+        "C",
+        "A cyclic redundancy check on the message"
+      ],
+      [
+        "D",
+        "Sending the order over a VPN"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "obj": "1.2"
+  },
+  {
+    "num": 6,
+    "q": "Which pair of pillars is MOST likely to conflict when a security team enforces very strict encryption and key controls on a shared engineering file store?",
+    "opts": [
+      [
+        "A",
+        "Integrity and nonrepudiation"
+      ],
+      [
+        "B",
+        "Authenticity and integrity"
+      ],
+      [
+        "C",
+        "Confidentiality and availability"
+      ],
+      [
+        "D",
+        "Nonrepudiation and authenticity"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Balance the pillars according to business value; protect confidentiality without making the data unusable.",
+    "obj": "1.2"
+  },
+  {
+    "num": 7,
+    "q": "Your company is about to acquire a smaller competitor. What should the security manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Connect the two networks to start sharing data quickly"
+      ],
+      [
+        "B",
+        "Assess the target company's security posture and risks before integration"
+      ],
+      [
+        "C",
+        "Replace all the target's security tools with your own"
+      ],
+      [
+        "D",
+        "Revoke all of the target's user accounts on the closing date"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Assess before act. Security risk in an acquisition is a business risk that leadership needs to understand before integration.",
+    "obj": "1.3"
+  },
+  {
+    "num": 8,
+    "q": "The CISO currently reports to the IT operations manager, whose bonus depends on system uptime. What is the PRIMARY governance concern?",
+    "opts": [
+      [
+        "A",
+        "The CISO will need a larger budget"
+      ],
+      [
+        "B",
+        "Conflict of interest that can suppress security issues"
+      ],
+      [
+        "C",
+        "The IT manager lacks technical skills"
+      ],
+      [
+        "D",
+        "Uptime metrics are not measurable"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "Independence lets the CISO give honest risk advice to senior management.",
+    "obj": "1.3"
+  },
+  {
+    "num": 9,
+    "q": "An organization processes credit card payments and wants a framework it MUST follow for cardholder data. Which applies?",
+    "opts": [
+      [
+        "A",
+        "PCI DSS"
+      ],
+      [
+        "B",
+        "SABSA"
+      ],
+      [
+        "C",
+        "COBIT"
+      ],
+      [
+        "D",
+        "ISO 31000"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "manager": "Contracts and laws decide which frameworks are mandatory; others are chosen to fit the business.",
+    "obj": "1.3"
+  },
+  {
+    "num": 10,
+    "q": "After a breach, a regulator finds that the company had written policies but never patched known critical flaws for two years. Which concept did the company MOST clearly fail?",
+    "opts": [
+      [
+        "A",
+        "Due diligence"
+      ],
+      [
+        "B",
+        "Separation of duties"
+      ],
+      [
+        "C",
+        "Due care"
+      ],
+      [
+        "D",
+        "Data minimization"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Policies without execution expose leaders to negligence claims. Due care means acting on what you know.",
+    "obj": "1.3"
+  },
+  {
+    "num": 11,
+    "q": "A US software company wants to sell a product with strong encryption to customers in several other countries. Which should the company review FIRST?",
+    "opts": [
+      [
+        "A",
+        "Export control regulations such as the EAR"
+      ],
+      [
+        "B",
+        "The product's trademark registration"
+      ],
+      [
+        "C",
+        "Its patent maintenance fees"
+      ],
+      [
+        "D",
+        "The customer's acceptable use policy"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Check legal constraints before committing to a market; violations bring heavy penalties.",
+    "obj": "1.4"
+  },
+  {
+    "num": 12,
+    "q": "A firm keeps its pricing algorithm confidential and has never filed for any protection. Which IP protection does it rely on?",
+    "opts": [
+      [
+        "A",
+        "Patent"
+      ],
+      [
+        "B",
+        "Copyright registration"
+      ],
+      [
+        "C",
+        "Trade secret"
+      ],
+      [
+        "D",
+        "Trademark"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "obj": "1.4"
+  },
+  {
+    "num": 13,
+    "q": "An EU-based retailer plans to move customer databases to a cloud provider that stores data in a country without an EU adequacy decision. What is the BEST action before migrating?",
+    "opts": [
+      [
+        "A",
+        "Proceed, because the cloud provider is responsible for compliance"
+      ],
+      [
+        "B",
+        "Encrypt the data and skip any legal review"
+      ],
+      [
+        "C",
+        "Delete the EU customer data first"
+      ],
+      [
+        "D",
+        "Put an approved transfer mechanism, such as standard contractual clauses, in place with supporting safeguards"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "The controller cannot outsource accountability. Get the legal basis right before moving data.",
+    "obj": "1.4"
+  },
+  {
+    "num": 14,
+    "q": "A company learns on Monday morning that a database with EU customer records was exposed, creating a risk to those customers. By when should it notify the supervisory authority, where feasible?",
+    "opts": [
+      [
+        "A",
+        "Thursday morning, within 72 hours of becoming aware"
+      ],
+      [
+        "B",
+        "Within 30 days"
+      ],
+      [
+        "C",
+        "Only after the investigation is complete"
+      ],
+      [
+        "D",
+        "Within 24 hours"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "obj": "1.4"
+  },
+  {
+    "num": 15,
+    "q": "A multinational is building a single privacy program covering operations in China, South Africa and California. Which set of laws should the program map?",
+    "opts": [
+      [
+        "A",
+        "HIPAA, GLBA and SOX"
+      ],
+      [
+        "B",
+        "PIPL, POPIA and CCPA/CPRA"
+      ],
+      [
+        "C",
+        "GDPR only, since it is the strictest"
+      ],
+      [
+        "D",
+        "FERPA, COPPA and FISMA"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "obj": "1.4"
+  },
+  {
+    "num": 16,
+    "q": "A company sues a former partner for misusing licensed software. What standard of proof will the court MOST likely apply?",
+    "opts": [
+      [
+        "A",
+        "Beyond a reasonable doubt"
+      ],
+      [
+        "B",
+        "Preponderance of the evidence"
+      ],
+      [
+        "C",
+        "Absolute certainty"
+      ],
+      [
+        "D",
+        "Probable cause"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "obj": "1.5"
+  },
+  {
+    "num": 17,
+    "q": "An internal investigation into slow system performance reveals that an administrator has been installing cryptocurrency mining software on servers. What should the security manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Delete the mining software and close the case"
+      ],
+      [
+        "B",
+        "Confront the administrator publicly"
+      ],
+      [
+        "C",
+        "Preserve evidence and consult legal counsel about the investigation type"
+      ],
+      [
+        "D",
+        "Restore all servers from backup immediately"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "When an investigation changes type, pause and involve legal before acting. Evidence lost early cannot be recovered.",
+    "obj": "1.5"
+  },
+  {
+    "num": 18,
+    "q": "After a card data breach, the card brands require an investigation by an approved forensic investigator. Which investigation type is this?",
+    "opts": [
+      [
+        "A",
+        "Criminal"
+      ],
+      [
+        "B",
+        "Civil"
+      ],
+      [
+        "C",
+        "Administrative"
+      ],
+      [
+        "D",
+        "Industry standards"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "obj": "1.5"
+  },
+  {
+    "num": 19,
+    "q": "Management wants a document that says \"All remote access must use multifactor authentication\" and applies to the whole company. What type of document is this?",
+    "opts": [
+      [
+        "A",
+        "Guideline"
+      ],
+      [
+        "B",
+        "Procedure"
+      ],
+      [
+        "C",
+        "Baseline"
+      ],
+      [
+        "D",
+        "Policy"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "obj": "1.6"
+  },
+  {
+    "num": 20,
+    "q": "The security team writes detailed, technology-specific settings directly into the company's top-level information security policy. What is the MOST likely problem?",
+    "opts": [
+      [
+        "A",
+        "The policy will need frequent changes and senior approval for routine technical updates"
+      ],
+      [
+        "B",
+        "Auditors cannot test technical settings"
+      ],
+      [
+        "C",
+        "Users will not need to acknowledge it"
+      ],
+      [
+        "D",
+        "It will become optional"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Keep policy stable and short; put details in standards and procedures owned at a lower level.",
+    "obj": "1.6"
+  },
+  {
+    "num": 21,
+    "q": "A business unit asks for an exception to the password standard for a legacy system that cannot support it. What is the BEST response?",
+    "opts": [
+      [
+        "A",
+        "Refuse; standards never allow exceptions"
+      ],
+      [
+        "B",
+        "Grant a permanent exception verbally"
+      ],
+      [
+        "C",
+        "Document a time-limited exception with compensating controls, approved by the risk owner"
+      ],
+      [
+        "D",
+        "Rewrite the standard to match the legacy system"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "Business needs and risk both matter. A managed exception keeps the risk visible and owned.",
+    "obj": "1.6"
+  },
+  {
+    "num": 22,
+    "q": "Which activity should be completed BEFORE recovery strategies are chosen in business continuity planning?",
+    "opts": [
+      [
+        "A",
+        "Full interruption test"
+      ],
+      [
+        "B",
+        "Business impact analysis"
+      ],
+      [
+        "C",
+        "Plan maintenance"
+      ],
+      [
+        "D",
+        "Training all staff on the plan"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "manager": "Understand business impact before spending on recovery solutions.",
+    "obj": "1.7"
+  },
+  {
+    "num": 23,
+    "q": "A payroll system has an MTD of 72 hours. The payroll team needs 24 hours after restoration to validate data. The IT team proposes a solution that restores the system in 60 hours. What should the BCP coordinator conclude?",
+    "opts": [
+      [
+        "A",
+        "The proposal is acceptable because 60 is less than 72"
+      ],
+      [
+        "B",
+        "The proposal fails; RTO must be 48 hours or less"
+      ],
+      [
+        "C",
+        "The MTD should be raised to 84 hours"
+      ],
+      [
+        "D",
+        "WRT can be ignored during disasters"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "The business tolerance (MTD) drives the technical target, never the other way around.",
+    "obj": "1.7"
+  },
+  {
+    "num": 24,
+    "q": "A trading firm can lose no more than five minutes of transactions. Which BIA value does this describe, and what does it imply?",
+    "opts": [
+      [
+        "A",
+        "RTO of 5 minutes; hot site required"
+      ],
+      [
+        "B",
+        "MTD of 5 minutes; daily backups are enough"
+      ],
+      [
+        "C",
+        "WRT of 5 minutes; staff must work faster"
+      ],
+      [
+        "D",
+        "RPO of 5 minutes; near-continuous replication is needed"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "obj": "1.7"
+  },
+  {
+    "num": 25,
+    "q": "During a BIA, the team finds that a critical function depends on a single third-party logistics provider. What is the BEST next step?",
+    "opts": [
+      [
+        "A",
+        "Record it as an external dependency and evaluate the provider's continuity and alternatives"
+      ],
+      [
+        "B",
+        "Ignore it because the provider is responsible for its own outages"
+      ],
+      [
+        "C",
+        "Terminate the provider contract immediately"
+      ],
+      [
+        "D",
+        "Exclude the function from the BCP scope"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Your continuity is only as strong as your weakest critical supplier.",
+    "obj": "1.7"
+  },
+  {
+    "num": 26,
+    "q": "An employee is being dismissed for misconduct. When should their system access be disabled?",
+    "opts": [
+      [
+        "A",
+        "After their final paycheck is issued"
+      ],
+      [
+        "B",
+        "At the end of the following business week"
+      ],
+      [
+        "C",
+        "At the same time as they are notified of the termination"
+      ],
+      [
+        "D",
+        "Only after HR completes the exit interview paperwork"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "obj": "1.8"
+  },
+  {
+    "num": 27,
+    "q": "An audit shows that a long-serving employee has access rights from four previous roles. Which control would have BEST prevented this?",
+    "opts": [
+      [
+        "A",
+        "Stronger password rules"
+      ],
+      [
+        "B",
+        "Removing old access during each transfer and periodic access reviews"
+      ],
+      [
+        "C",
+        "Longer background checks"
+      ],
+      [
+        "D",
+        "Annual awareness training"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Access must follow the job. Build removal into the transfer process, not only into audits.",
+    "obj": "1.8"
+  },
+  {
+    "num": 28,
+    "q": "A contractor team will have administrator access to production systems for three months. Which combination is MOST appropriate?",
+    "opts": [
+      [
+        "A",
+        "Shared admin account and verbal agreement"
+      ],
+      [
+        "B",
+        "Named accounts, contract security clauses, time-limited access and activity monitoring"
+      ],
+      [
+        "C",
+        "Full domain admin rights to avoid delays"
+      ],
+      [
+        "D",
+        "No access; contractors must email changes to staff"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Enable the business while keeping accountability: contracts, least privilege and monitoring together.",
+    "obj": "1.8"
+  },
+  {
+    "num": 29,
+    "q": "A server room worth $400,000 would lose 25% of its value in a fire. Fires are expected once every 10 years. What is the ALE?",
+    "opts": [
+      [
+        "A",
+        "$10,000"
+      ],
+      [
+        "B",
+        "$40,000"
+      ],
+      [
+        "C",
+        "$100,000"
+      ],
+      [
+        "D",
+        "$4,000"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "obj": "1.9"
+  },
+  {
+    "num": 30,
+    "q": "A risk has an ALE of $50,000. A proposed control costs $20,000 per year and reduces the ALE to $10,000. What is the annual value of the control?",
+    "opts": [
+      [
+        "A",
+        "$40,000"
+      ],
+      [
+        "B",
+        "$30,000"
+      ],
+      [
+        "C",
+        "$20,000"
+      ],
+      [
+        "D",
+        "$60,000"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "obj": "1.9"
+  },
+  {
+    "num": 31,
+    "q": "Management decides a risk is too costly to mitigate and signs a formal statement accepting it. Later, a different manager decides to stop offering the risky service entirely. Which risk response did the second manager choose?",
+    "opts": [
+      [
+        "A",
+        "Transference"
+      ],
+      [
+        "B",
+        "Mitigation"
+      ],
+      [
+        "C",
+        "Acceptance"
+      ],
+      [
+        "D",
+        "Avoidance"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "obj": "1.9"
+  },
+  {
+    "num": 32,
+    "q": "Which of the following is the MOST important reason to have senior management formally sign off on residual risk?",
+    "opts": [
+      [
+        "A",
+        "It reduces the ALE"
+      ],
+      [
+        "B",
+        "It makes the risk owner accountable for the decision"
+      ],
+      [
+        "C",
+        "It removes the need for future assessments"
+      ],
+      [
+        "D",
+        "It transfers the risk to the security team"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "Security advises; the business owns and accepts risk. Documentation keeps that clear.",
+    "obj": "1.9"
+  },
+  {
+    "num": 33,
+    "q": "An organization wants to show the board how its risk management practice is improving over time, moving from department-by-department methods to an organization-wide standard framework. Which tool is BEST suited?",
+    "opts": [
+      [
+        "A",
+        "A risk maturity model"
+      ],
+      [
+        "B",
+        "A STRIDE analysis"
+      ],
+      [
+        "C",
+        "A vulnerability scan"
+      ],
+      [
+        "D",
+        "A data flow diagram"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "Boards want trend and maturity, not raw technical findings.",
+    "obj": "1.9"
+  },
+  {
+    "num": 34,
+    "q": "In the NIST Risk Management Framework, which step comes immediately after Assess?",
+    "opts": [
+      [
+        "A",
+        "Monitor"
+      ],
+      [
+        "B",
+        "Select"
+      ],
+      [
+        "C",
+        "Authorize"
+      ],
+      [
+        "D",
+        "Implement"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "obj": "1.9"
+  },
+  {
+    "num": 35,
+    "q": "A company cannot install endpoint agents on a legacy medical device, so it places the device on an isolated network segment with strict monitoring. What type of control is the segmentation?",
+    "opts": [
+      [
+        "A",
+        "Deterrent"
+      ],
+      [
+        "B",
+        "Compensating"
+      ],
+      [
+        "C",
+        "Directive"
+      ],
+      [
+        "D",
+        "Recovery"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "obj": "1.9"
+  },
+  {
+    "num": 36,
+    "q": "A development team wants a method that links threats in a new payments application directly to business impact through seven defined stages. Which method should they use?",
+    "opts": [
+      [
+        "A",
+        "DREAD"
+      ],
+      [
+        "B",
+        "STRIDE"
+      ],
+      [
+        "C",
+        "PASTA"
+      ],
+      [
+        "D",
+        "Attack trees"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "obj": "1.10"
+  },
+  {
+    "num": 37,
+    "q": "When is threat modeling MOST cost-effective for a new system?",
+    "opts": [
+      [
+        "A",
+        "After a breach"
+      ],
+      [
+        "B",
+        "During design, before code is written"
+      ],
+      [
+        "C",
+        "Just before go-live"
+      ],
+      [
+        "D",
+        "During the annual audit"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "manager": "Shift security left: early analysis saves money and delay.",
+    "obj": "1.10"
+  },
+  {
+    "num": 38,
+    "q": "In a threat modeling session, a reviewer notes that an API accepts a user ID from the client and returns any user's records without checking ownership. Under STRIDE, which category is the PRIMARY concern?",
+    "opts": [
+      [
+        "A",
+        "Information disclosure"
+      ],
+      [
+        "B",
+        "Repudiation"
+      ],
+      [
+        "C",
+        "Denial of service"
+      ],
+      [
+        "D",
+        "Tampering"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "Map each threat to the property it breaks, then to the business impact, to rank fixes.",
+    "obj": "1.10"
+  },
+  {
+    "num": 39,
+    "q": "An organization learns that network switches bought from an unauthorized reseller contain non-genuine chips. Which supply chain risk is this, and what is the BEST preventive measure?",
+    "opts": [
+      [
+        "A",
+        "Implants; install antivirus on the switches"
+      ],
+      [
+        "B",
+        "Product tampering; change administrator passwords"
+      ],
+      [
+        "C",
+        "Counterfeits; buy only through authorized channels and verify device authenticity"
+      ],
+      [
+        "D",
+        "Licensing risk; renew software licenses"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Control the source: procurement policy is a security control.",
+    "obj": "1.11"
+  },
+  {
+    "num": 40,
+    "q": "A critical vulnerability is announced in a widely used logging library. Which supplier deliverable would help the security manager MOST quickly identify affected products?",
+    "opts": [
+      [
+        "A",
+        "A software bill of materials for each product"
+      ],
+      [
+        "B",
+        "A SOC 2 report from last year"
+      ],
+      [
+        "C",
+        "A service level agreement"
+      ],
+      [
+        "D",
+        "A non-disclosure agreement"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Ask for SBOMs in contracts so you can respond quickly to component vulnerabilities.",
+    "obj": "1.11"
+  },
+  {
+    "num": 41,
+    "q": "A key cloud supplier passed a security assessment at contract signing two years ago. Which action BEST reflects good supply chain risk management now?",
+    "opts": [
+      [
+        "A",
+        "No action; the initial assessment is sufficient"
+      ],
+      [
+        "B",
+        "Terminate the contract and find a new supplier"
+      ],
+      [
+        "C",
+        "Ask the supplier to sign a new NDA"
+      ],
+      [
+        "D",
+        "Perform ongoing monitoring and periodic reassessment against contract security requirements"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "Third-party risk management is continuous, not a one-time gate at purchase.",
+    "obj": "1.11"
+  },
+  {
+    "num": 42,
+    "q": "Which metric BEST shows that a security awareness program is changing behavior?",
+    "opts": [
+      [
+        "A",
+        "Percentage of staff who completed the annual course"
+      ],
+      [
+        "B",
+        "Number of awareness posters displayed"
+      ],
+      [
+        "C",
+        "Increase in the rate at which staff report suspicious emails"
+      ],
+      [
+        "D",
+        "Hours of training content produced"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security and Risk Management",
+    "diff": 0,
+    "manager": "Measure outcomes the business cares about, not activity.",
+    "obj": "1.12"
+  },
+  {
+    "num": 43,
+    "q": "Finance staff are being targeted by voice calls that sound like the CEO asking for urgent wire transfers. What should the security manager add to the program FIRST?",
+    "opts": [
+      [
+        "A",
+        "Generic password awareness posters"
+      ],
+      [
+        "B",
+        "A blockchain training module for all staff"
+      ],
+      [
+        "C",
+        "More firewall rules"
+      ],
+      [
+        "D",
+        "Targeted training for finance on deepfake and pretexting tactics, with a mandatory call-back verification procedure"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security and Risk Management",
+    "diff": 1,
+    "manager": "Target training to the roles under attack and pair it with a process control.",
+    "obj": "1.12"
+  },
+  {
+    "num": 44,
+    "q": "Which approach places trained volunteers inside development teams to promote secure practices and act as a link to the security group?",
+    "opts": [
+      [
+        "A",
+        "Gamification"
+      ],
+      [
+        "B",
+        "Security champions"
+      ],
+      [
+        "C",
+        "Mandatory vacations"
+      ],
+      [
+        "D",
+        "Phishing simulation"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security and Risk Management",
+    "diff": -1,
+    "obj": "1.12"
+  },
+  {
+    "num": 45,
+    "q": "A company is launching a data classification program. Which person is BEST placed to decide the classification of the quarterly financial forecasts?",
+    "opts": [
+      [
+        "A",
+        "The chief financial officer as the data owner"
+      ],
+      [
+        "B",
+        "The database administrator who maintains the finance system"
+      ],
+      [
+        "C",
+        "The external auditor who reviews the forecasts"
+      ],
+      [
+        "D",
+        "The security analyst who runs the DLP tool"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Asset Security",
+    "diff": -1,
+    "manager": "Classification is a business decision about value and impact, so it belongs to the accountable business owner, with security giving advice.",
+    "obj": "2.1"
+  },
+  {
+    "num": 46,
+    "q": "A federal agency system stores two information types. One is rated moderate for confidentiality and low elsewhere; the other is rated high for availability and low elsewhere. What is the system's overall security category?",
+    "opts": [
+      [
+        "A",
+        "Low, because most ratings are low"
+      ],
+      [
+        "B",
+        "Moderate, the average of the ratings"
+      ],
+      [
+        "C",
+        "High, using the high-water mark"
+      ],
+      [
+        "D",
+        "It cannot be categorized without a risk assessment"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Asset Security",
+    "diff": 0,
+    "obj": "2.1"
+  },
+  {
+    "num": 47,
+    "q": "A product design was confidential until it was publicly launched last week. The design files are still labeled Confidential. What should happen NEXT?",
+    "opts": [
+      [
+        "A",
+        "Leave the label because classification is permanent"
+      ],
+      [
+        "B",
+        "The data owner reviews and, if appropriate, declassifies the files"
+      ],
+      [
+        "C",
+        "The help desk changes the label to Public"
+      ],
+      [
+        "D",
+        "Delete the files because they are now public"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "Reclassification is the owner's decision, triggered by events. Keeping labels accurate keeps protection costs aligned with real value.",
+    "obj": "2.1"
+  },
+  {
+    "num": 48,
+    "q": "An organization wants to classify its laptops. Which approach is MOST appropriate?",
+    "opts": [
+      [
+        "A",
+        "Classify all laptops as Public because hardware is replaceable"
+      ],
+      [
+        "B",
+        "Classify laptops by purchase price"
+      ],
+      [
+        "C",
+        "Classify only laptops that leave the building"
+      ],
+      [
+        "D",
+        "Classify each laptop at the level of the most sensitive data it stores or processes"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Asset Security",
+    "diff": -1,
+    "manager": "Protect assets according to the value of what they carry, not what they cost.",
+    "obj": "2.1"
+  },
+  {
+    "num": 49,
+    "q": "Production databases are encrypted, but the security manager discovers nightly backup tapes are shipped offsite unencrypted by a courier. What is the BEST action?",
+    "opts": [
+      [
+        "A",
+        "Accept the risk because the courier is bonded"
+      ],
+      [
+        "B",
+        "Stop offsite backups to avoid the risk"
+      ],
+      [
+        "C",
+        "Label the tapes as Public to avoid confusion"
+      ],
+      [
+        "D",
+        "Require backups to be encrypted and handled at the same classification as the source data"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "Handling rules follow the data into every copy. Fix the gap in a way that keeps the business capability (backups) intact.",
+    "obj": "2.2"
+  },
+  {
+    "num": 50,
+    "q": "Which element is MOST important for making a classification scheme effective in daily operations?",
+    "opts": [
+      [
+        "A",
+        "A large number of fine-grained levels"
+      ],
+      [
+        "B",
+        "Clear handling requirements for each level, supported by training"
+      ],
+      [
+        "C",
+        "Expensive labeling hardware"
+      ],
+      [
+        "D",
+        "Keeping the scheme secret from employees"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Asset Security",
+    "diff": -1,
+    "manager": "Policy and people come before technology: rules plus training make classification work.",
+    "obj": "2.2"
+  },
+  {
+    "num": 51,
+    "q": "An employee emails a Confidential customer list to a personal account to work from home. DLP did not trigger because the file had no label. Which control gap is the ROOT cause?",
+    "opts": [
+      [
+        "A",
+        "Data was not labeled at creation as the handling policy requires"
+      ],
+      [
+        "B",
+        "The email server lacked enough storage"
+      ],
+      [
+        "C",
+        "The employee did not have a company laptop"
+      ],
+      [
+        "D",
+        "The firewall allowed outbound SMTP"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Asset Security",
+    "diff": 1,
+    "manager": "Look for the root cause in the process: classification and marking must happen early so every later control can work.",
+    "obj": "2.2"
+  },
+  {
+    "num": 52,
+    "q": "A business unit asks to move a Confidential customer analytics data set to a new SaaS analytics provider next week. The provider will store the data in its own cloud. What should the security manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Approve the move because the provider is a well-known brand"
+      ],
+      [
+        "B",
+        "Configure the CASB to block the provider"
+      ],
+      [
+        "C",
+        "Encrypt the data set and upload it immediately"
+      ],
+      [
+        "D",
+        "Confirm the data owner's approval and assess the provider's controls, data location and contract terms against the handling rules for Confidential data"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Asset Security",
+    "diff": 1,
+    "manager": "Assess before you act, and keep the owner in the decision. Security enables the business move once requirements are met.",
+    "obj": "2.2"
+  },
+  {
+    "num": 53,
+    "q": "During incident response, the team discovers a web server that no one recognizes and that is not in the asset inventory. What does this MOST likely indicate?",
+    "opts": [
+      [
+        "A",
+        "The incident response plan is outdated"
+      ],
+      [
+        "B",
+        "The asset management and provisioning process is not enforced"
+      ],
+      [
+        "C",
+        "The server must be a honeypot"
+      ],
+      [
+        "D",
+        "The firewall is misconfigured"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "Unknown assets are unmanaged risk. Fix the process so nothing reaches production without approval, an owner and an inventory record.",
+    "obj": "2.3"
+  },
+  {
+    "num": 54,
+    "q": "Which item is an intangible asset that should still appear in the asset inventory?",
+    "opts": [
+      [
+        "A",
+        "A rack-mounted server"
+      ],
+      [
+        "B",
+        "A badge reader"
+      ],
+      [
+        "C",
+        "A software license entitlement"
+      ],
+      [
+        "D",
+        "A shredder"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Asset Security",
+    "diff": -1,
+    "obj": "2.3"
+  },
+  {
+    "num": 55,
+    "q": "A cloud team creates and deletes hundreds of virtual machines a day. Which approach BEST keeps the asset inventory accurate?",
+    "opts": [
+      [
+        "A",
+        "Annual manual audit of cloud accounts"
+      ],
+      [
+        "B",
+        "Asking engineers to update a shared spreadsheet"
+      ],
+      [
+        "C",
+        "Disabling auto-scaling"
+      ],
+      [
+        "D",
+        "Automated discovery through cloud provider APIs feeding the CMDB, with mandatory tags for owner and classification"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "Match the control to the pace of the business: automate inventory instead of slowing delivery.",
+    "obj": "2.3"
+  },
+  {
+    "num": 56,
+    "q": "A hospital outsources appointment reminders to a messaging company that uses patient phone numbers only as the hospital instructs. If the messaging company is breached, who remains accountable to patients and regulators for the processing?",
+    "opts": [
+      [
+        "A",
+        "Only the messaging company, as processor"
+      ],
+      [
+        "B",
+        "The hospital, as controller, with the processor also liable for its own duties"
+      ],
+      [
+        "C",
+        "The patients, as data subjects"
+      ],
+      [
+        "D",
+        "The telecom carriers"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Asset Security",
+    "diff": 1,
+    "manager": "You can outsource the work, not the accountability. Choose processors carefully and bind them by contract.",
+    "obj": "2.4"
+  },
+  {
+    "num": 57,
+    "q": "Which data role is responsible for implementing backups and encryption according to the owner's requirements?",
+    "opts": [
+      [
+        "A",
+        "Data steward"
+      ],
+      [
+        "B",
+        "Data subject"
+      ],
+      [
+        "C",
+        "Data custodian"
+      ],
+      [
+        "D",
+        "Data controller"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Asset Security",
+    "diff": -1,
+    "obj": "2.4"
+  },
+  {
+    "num": 58,
+    "q": "A marketing team wants to collect customers' dates of birth, home addresses and income for a newsletter signup. Which principle should the security manager raise FIRST?",
+    "opts": [
+      [
+        "A",
+        "Data minimization: collect only what the stated purpose needs"
+      ],
+      [
+        "B",
+        "Encrypt the fields with the strongest algorithm"
+      ],
+      [
+        "C",
+        "Store the data in a different cloud region"
+      ],
+      [
+        "D",
+        "Use a longer retention period"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "The cheapest data to protect is data you never collect. Challenge collection before designing controls.",
+    "obj": "2.4"
+  },
+  {
+    "num": 59,
+    "q": "A company stores EU customer records in a cloud region in another country. Which concern is MOST directly about data location?",
+    "opts": [
+      [
+        "A",
+        "Wear leveling on SSDs"
+      ],
+      [
+        "B",
+        "Tokenization strength"
+      ],
+      [
+        "C",
+        "Owner versus custodian roles"
+      ],
+      [
+        "D",
+        "Data sovereignty and cross-border transfer rules"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "Know where data lives, including backups and supplier copies, before regulators ask.",
+    "obj": "2.4"
+  },
+  {
+    "num": 60,
+    "q": "Legal counsel notifies IT that a lawsuit is likely over a supplier contract. The retention policy says related emails older than three years are deleted automatically each month. What should IT do?",
+    "opts": [
+      [
+        "A",
+        "Let the automatic deletion run to stay compliant with the retention policy"
+      ],
+      [
+        "B",
+        "Delete the emails now to reduce discovery cost"
+      ],
+      [
+        "C",
+        "Suspend deletion of relevant data under a legal hold until counsel releases it"
+      ],
+      [
+        "D",
+        "Move the emails to staff personal folders"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "Legal obligations outrank routine retention. Coordinate with counsel and document the hold.",
+    "obj": "2.4"
+  },
+  {
+    "num": 61,
+    "q": "A company is selling used servers with SSDs to a reseller. The drives held Confidential data and were not encrypted. Which sanitization approach is MOST appropriate?",
+    "opts": [
+      [
+        "A",
+        "Clear by overwriting the drives once with the operating system"
+      ],
+      [
+        "B",
+        "Purge with the drive's firmware sanitize command and verify, or destroy the drives if purge cannot be assured"
+      ],
+      [
+        "C",
+        "Degauss the SSDs"
+      ],
+      [
+        "D",
+        "Delete the partitions and reinstall the operating system"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Asset Security",
+    "diff": 1,
+    "manager": "Pick the method from the data sensitivity and where the media is going. When assurance is doubtful, destruction is cheaper than a breach.",
+    "obj": "2.4"
+  },
+  {
+    "num": 62,
+    "q": "Which statement about cryptographic erase is correct?",
+    "opts": [
+      [
+        "A",
+        "It works only on magnetic tapes"
+      ],
+      [
+        "B",
+        "It overwrites every block three times"
+      ],
+      [
+        "C",
+        "It is a destroy method under NIST SP 800-88"
+      ],
+      [
+        "D",
+        "It is effective only if data was encrypted from first use and all copies of the key are destroyed"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Asset Security",
+    "diff": 0,
+    "obj": "2.4"
+  },
+  {
+    "num": 63,
+    "q": "An organization needs evidence that 500 decommissioned drives were sanitized. What should it keep?",
+    "opts": [
+      [
+        "A",
+        "A certificate of sanitization for each item with method, operator, date and verification result"
+      ],
+      [
+        "B",
+        "A photo of the drive pallet"
+      ],
+      [
+        "C",
+        "The purchase invoices for the drives"
+      ],
+      [
+        "D",
+        "An email from the technician saying it was done"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Asset Security",
+    "diff": -1,
+    "obj": "2.4"
+  },
+  {
+    "num": 64,
+    "q": "A vendor announces end of sale for a firewall model this year and end of support in three years. What should the security manager do NOW?",
+    "opts": [
+      [
+        "A",
+        "Replace all units immediately"
+      ],
+      [
+        "B",
+        "Ignore the notice until support ends"
+      ],
+      [
+        "C",
+        "Record both dates in the inventory and plan and budget replacement before end of support"
+      ],
+      [
+        "D",
+        "Disable automatic updates on the firewalls"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "Lifecycle planning is budgeting: put EOS dates into the roadmap so replacement is funded before risk spikes.",
+    "obj": "2.5"
+  },
+  {
+    "num": 65,
+    "q": "A laboratory instrument runs an unsupported operating system and cannot be upgraded without losing regulatory certification. Which response is BEST?",
+    "opts": [
+      [
+        "A",
+        "Remove the instrument from service immediately regardless of business impact"
+      ],
+      [
+        "B",
+        "Isolate it on a segmented network, apply compensating controls, document the owner's risk acceptance and set a replacement date"
+      ],
+      [
+        "C",
+        "Install an unofficial patch from a forum"
+      ],
+      [
+        "D",
+        "Give it direct internet access so the vendor can monitor it"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Asset Security",
+    "diff": 1,
+    "manager": "Balance mission needs and risk: isolate, compensate, document acceptance by the right owner, and plan an exit.",
+    "obj": "2.5"
+  },
+  {
+    "num": 66,
+    "q": "An organization retires its old document management system but must keep its records for seven more years. What is the MOST important retention consideration?",
+    "opts": [
+      [
+        "A",
+        "Keep a way to read the records, by migrating them to a supported format or retaining the needed application securely"
+      ],
+      [
+        "B",
+        "Delete the records with the system"
+      ],
+      [
+        "C",
+        "Print all records and destroy the electronic copies"
+      ],
+      [
+        "D",
+        "Move the records to an unencrypted share for easy access"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "Retirement of a system must not mean loss of required records. Plan data migration as part of decommissioning.",
+    "obj": "2.5"
+  },
+  {
+    "num": 67,
+    "q": "Which step is MOST often missed when retiring a server, leaving lasting exposure?",
+    "opts": [
+      [
+        "A",
+        "Updating the wall label in the data center"
+      ],
+      [
+        "B",
+        "Revoking the accounts, certificates, keys and firewall rules tied to the server"
+      ],
+      [
+        "C",
+        "Recycling the power cables"
+      ],
+      [
+        "D",
+        "Notifying the cafeteria"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Asset Security",
+    "diff": -1,
+    "manager": "Retirement is complete only when all access paths are removed and the inventory is updated.",
+    "obj": "2.5"
+  },
+  {
+    "num": 68,
+    "q": "A system has no wireless capability. The security team removes wireless controls from the moderate baseline and sets the account lockout threshold to the corporate standard of five attempts. These two actions are, respectively:",
+    "opts": [
+      [
+        "A",
+        "Tailoring and scoping"
+      ],
+      [
+        "B",
+        "Supplementing and scoping"
+      ],
+      [
+        "C",
+        "Scoping and tailoring"
+      ],
+      [
+        "D",
+        "Compensating and supplementing"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Asset Security",
+    "diff": 0,
+    "obj": "2.6"
+  },
+  {
+    "num": 69,
+    "q": "A US healthcare company that accepts credit card payments is choosing security standards. Which approach is MOST appropriate?",
+    "opts": [
+      [
+        "A",
+        "Adopt only ISO/IEC 27001 because it is international"
+      ],
+      [
+        "B",
+        "Pick whichever framework the newest vendor supports"
+      ],
+      [
+        "C",
+        "Use CIS Benchmarks alone because they are technical"
+      ],
+      [
+        "D",
+        "Identify mandatory obligations such as HIPAA and PCI DSS first, then use a framework to organize the program"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Asset Security",
+    "diff": 1,
+    "manager": "Start with what you must do (law and contracts), then what you should do (frameworks). This aligns spending with obligations.",
+    "obj": "2.6"
+  },
+  {
+    "num": 70,
+    "q": "Engineers share design files with an overseas partner. Management wants files to stop opening if the partnership ends. Which control BEST meets this?",
+    "opts": [
+      [
+        "A",
+        "Network DLP at the email gateway"
+      ],
+      [
+        "B",
+        "Full-disk encryption on engineers' laptops"
+      ],
+      [
+        "C",
+        "Digital rights management with revocable usage rights"
+      ],
+      [
+        "D",
+        "A CASB in API mode"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "Match the tool to the risk: the need is control after sharing, which only rights management provides.",
+    "obj": "2.6"
+  },
+  {
+    "num": 71,
+    "q": "The security team finds staff using dozens of unapproved file-sharing services. Which tool is designed to discover and control this?",
+    "opts": [
+      [
+        "A",
+        "Cloud access security broker"
+      ],
+      [
+        "B",
+        "Endpoint degausser"
+      ],
+      [
+        "C",
+        "Digital rights management"
+      ],
+      [
+        "D",
+        "Hardware security module"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Asset Security",
+    "diff": -1,
+    "obj": "2.6"
+  },
+  {
+    "num": 72,
+    "q": "An organization runs containers and serverless functions across two public clouds and keeps finding public storage buckets and over-privileged roles. Which solution BEST addresses this in one platform?",
+    "opts": [
+      [
+        "A",
+        "Endpoint DLP"
+      ],
+      [
+        "B",
+        "A cloud-native application protection platform (CNAPP)"
+      ],
+      [
+        "C",
+        "Digital rights management"
+      ],
+      [
+        "D",
+        "A degausser for cloud disks"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Asset Security",
+    "diff": 0,
+    "manager": "Consolidate where it reduces blind spots: one view across clouds supports consistent policy and reporting.",
+    "obj": "2.6"
+  },
+  {
+    "num": 73,
+    "q": "A company wants to protect sensitive analytics data while a third-party cloud provider processes it, so that even the provider's administrators cannot see it in memory. Which approach is MOST suitable?",
+    "opts": [
+      [
+        "A",
+        "TLS between the client and the cloud"
+      ],
+      [
+        "B",
+        "Full-disk encryption on the cloud volumes"
+      ],
+      [
+        "C",
+        "Confidential computing using trusted execution environments"
+      ],
+      [
+        "D",
+        "Masking the data in reports"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Asset Security",
+    "diff": 1,
+    "manager": "Identify the data state at risk first, then choose the control for that state.",
+    "obj": "2.6"
+  },
+  {
+    "num": 74,
+    "q": "A DLP project blocks so many legitimate emails in its first week that executives want it removed. What should the security manager have done FIRST?",
+    "opts": [
+      [
+        "A",
+        "Deployed in monitor mode, tuned policies against classified data, then moved to blocking"
+      ],
+      [
+        "B",
+        "Bought a second DLP product"
+      ],
+      [
+        "C",
+        "Disabled TLS so DLP could inspect more traffic"
+      ],
+      [
+        "D",
+        "Applied the strictest rules to all users from day one"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Asset Security",
+    "diff": 1,
+    "manager": "Introduce controls that affect business processes gradually, with stakeholder input, to keep support for the program.",
+    "obj": "2.6"
+  },
+  {
+    "num": 75,
+    "q": "A development team is about to begin designing a new patient portal. The security manager wants to identify likely attacks and decide which controls to fund before any code is written. What should the team do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Run a penetration test on the prototype"
+      ],
+      [
+        "B",
+        "Buy a web application firewall"
+      ],
+      [
+        "C",
+        "Perform threat modeling on the proposed design"
+      ],
+      [
+        "D",
+        "Write the incident response plan for the portal"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Assess before you act. A manager funds controls based on the risks the design creates, and threat modeling is how those risks are found early, when changes are cheapest.",
+    "obj": "3.1"
+  },
+  {
+    "num": 76,
+    "q": "An accounts payable clerk can both create new vendors and approve payments to them. Which principle is MOST clearly violated?",
+    "opts": [
+      [
+        "A",
+        "Segregation of duties"
+      ],
+      [
+        "B",
+        "Defense in depth"
+      ],
+      [
+        "C",
+        "Secure defaults"
+      ],
+      [
+        "D",
+        "Keep it simple and small"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Architecture and Engineering",
+    "diff": -1,
+    "manager": "Fraud risk is a people and process risk. Splitting conflicting duties forces collusion, which is the cheapest strong control here.",
+    "obj": "3.1"
+  },
+  {
+    "num": 77,
+    "q": "A company moves an internal application to an IaaS platform. After a breach, investigators find the guest operating system had not been patched for a year. Who was responsible for patching it?",
+    "opts": [
+      [
+        "A",
+        "The cloud provider"
+      ],
+      [
+        "B",
+        "The hypervisor vendor"
+      ],
+      [
+        "C",
+        "The internet service provider"
+      ],
+      [
+        "D",
+        "The customer"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "obj": "3.1"
+  },
+  {
+    "num": 78,
+    "q": "A global firm wants branch and remote users to reach SaaS applications directly while still applying web filtering, CASB and firewall policy, without backhauling traffic to headquarters. Which approach BEST meets this goal?",
+    "opts": [
+      [
+        "A",
+        "A larger head-office firewall"
+      ],
+      [
+        "B",
+        "Secure access service edge"
+      ],
+      [
+        "C",
+        "A site-to-site VPN mesh"
+      ],
+      [
+        "D",
+        "Network access control at each branch"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Match the architecture to how the business now works. Users and applications are in the cloud, so the security stack should be there too.",
+    "obj": "3.1"
+  },
+  {
+    "num": 79,
+    "q": "A government system must ensure that a user cleared for Secret cannot copy Top Secret information into a Secret document. Which rule enforces this?",
+    "opts": [
+      [
+        "A",
+        "Biba simple integrity property"
+      ],
+      [
+        "B",
+        "Clark-Wilson access triple"
+      ],
+      [
+        "C",
+        "Bell-LaPadula star property"
+      ],
+      [
+        "D",
+        "Biba invocation property"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "obj": "3.2"
+  },
+  {
+    "num": 80,
+    "q": "A bank wants to ensure staff can change account balances only through approved programs that check every transaction, and that the person entering a transaction cannot also approve it. Which model BEST fits?",
+    "opts": [
+      [
+        "A",
+        "Clark-Wilson"
+      ],
+      [
+        "B",
+        "Bell-LaPadula"
+      ],
+      [
+        "C",
+        "Take-Grant"
+      ],
+      [
+        "D",
+        "Brewer-Nash"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Commercial risk is usually about data accuracy and fraud, so choose an integrity model built around controlled transactions and separated duties.",
+    "obj": "3.2"
+  },
+  {
+    "num": 81,
+    "q": "An audit firm uses a system that, once an auditor opens files for one airline, automatically blocks that auditor from files for competing airlines. Which model does the system implement?",
+    "opts": [
+      [
+        "A",
+        "Biba"
+      ],
+      [
+        "B",
+        "Graham-Denning"
+      ],
+      [
+        "C",
+        "Bell-LaPadula"
+      ],
+      [
+        "D",
+        "Brewer-Nash"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Architecture and Engineering",
+    "diff": -1,
+    "obj": "3.2"
+  },
+  {
+    "num": 82,
+    "q": "A security architect needs to analyze how a right held by one account could, through a series of grants, eventually reach an untrusted account. Which model is designed for this kind of analysis?",
+    "opts": [
+      [
+        "A",
+        "Biba"
+      ],
+      [
+        "B",
+        "Take-Grant"
+      ],
+      [
+        "C",
+        "Clark-Wilson"
+      ],
+      [
+        "D",
+        "Noninterference"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Architecture and Engineering",
+    "diff": 1,
+    "obj": "3.2"
+  },
+  {
+    "num": 83,
+    "q": "A procurement team compares two firewalls. One is evaluated at EAL2, the other at EAL4. What can the team MOST accurately conclude?",
+    "opts": [
+      [
+        "A",
+        "The EAL4 product has more security features"
+      ],
+      [
+        "B",
+        "The EAL4 product is approved for all classified data"
+      ],
+      [
+        "C",
+        "The EAL4 product's claims were evaluated more rigorously"
+      ],
+      [
+        "D",
+        "The EAL2 product failed its evaluation"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Read the security target, not just the EAL number. Check that the evaluated configuration and claims match how the business will use the product.",
+    "obj": "3.3"
+  },
+  {
+    "num": 84,
+    "q": "Before a new system goes live, a senior official reviews the assessment results and formally accepts the remaining risk. What is this step called?",
+    "opts": [
+      [
+        "A",
+        "Authorization (accreditation)"
+      ],
+      [
+        "B",
+        "Certification"
+      ],
+      [
+        "C",
+        "Verification"
+      ],
+      [
+        "D",
+        "Evaluation"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Architecture and Engineering",
+    "diff": -1,
+    "obj": "3.3"
+  },
+  {
+    "num": 85,
+    "q": "A security team has selected a NIST SP 800-53 moderate baseline for a new HR system. Some controls do not apply because the system has no wireless component. What should the team do NEXT?",
+    "opts": [
+      [
+        "A",
+        "Implement every baseline control anyway"
+      ],
+      [
+        "B",
+        "Switch to the high baseline"
+      ],
+      [
+        "C",
+        "Ask the vendor which controls to drop"
+      ],
+      [
+        "D",
+        "Tailor the baseline and document the scoping decisions"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Architecture and Engineering",
+    "diff": 1,
+    "manager": "Controls should match real requirements. Tailor and document so the risk owner can see what was removed and why.",
+    "obj": "3.3"
+  },
+  {
+    "num": 86,
+    "q": "A company wants laptop disk encryption keys to be released only if the boot process has not been tampered with. Which capability BEST meets this need?",
+    "opts": [
+      [
+        "A",
+        "A password-protected BIOS"
+      ],
+      [
+        "B",
+        "A TPM sealing the key to boot measurements"
+      ],
+      [
+        "C",
+        "A hardware security module in the data center"
+      ],
+      [
+        "D",
+        "Address space layout randomization"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Use built-in platform capabilities first. They are cheap, already deployed and protect the device even when it is stolen.",
+    "obj": "3.4"
+  },
+  {
+    "num": 87,
+    "q": "A payment processor needs to protect PIN-encryption keys used by hundreds of servers, with keys never leaving a tamper-resistant boundary. What should it deploy?",
+    "opts": [
+      [
+        "A",
+        "TPMs in each server"
+      ],
+      [
+        "B",
+        "A key file on an encrypted share"
+      ],
+      [
+        "C",
+        "A FIPS 140-3 validated hardware security module"
+      ],
+      [
+        "D",
+        "Self-encrypting drives"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "obj": "3.4"
+  },
+  {
+    "num": 88,
+    "q": "Which operating system feature prevents code from running in memory regions marked for data?",
+    "opts": [
+      [
+        "A",
+        "Data execution prevention"
+      ],
+      [
+        "B",
+        "Virtual memory paging"
+      ],
+      [
+        "C",
+        "Protection ring 3"
+      ],
+      [
+        "D",
+        "Swap encryption"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Architecture and Engineering",
+    "diff": -1,
+    "obj": "3.4"
+  },
+  {
+    "num": 89,
+    "q": "An analyst with access only to unclassified shipping schedules and fuel orders correctly works out the date of a classified operation. Which problem does this BEST illustrate?",
+    "opts": [
+      [
+        "A",
+        "Polyinstantiation"
+      ],
+      [
+        "B",
+        "Concurrency"
+      ],
+      [
+        "C",
+        "Covert storage channel"
+      ],
+      [
+        "D",
+        "Inference"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "obj": "3.5"
+  },
+  {
+    "num": 90,
+    "q": "A security review finds that development teams pull container images from public registries and run them with privileged flags. What is the MOST effective first control?",
+    "opts": [
+      [
+        "A",
+        "Move containers to virtual machines"
+      ],
+      [
+        "B",
+        "Require scanned, signed images from a trusted registry and forbid privileged containers"
+      ],
+      [
+        "C",
+        "Encrypt all container logs"
+      ],
+      [
+        "D",
+        "Increase host CPU capacity"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Architecture and Engineering",
+    "diff": 1,
+    "manager": "Fix the root cause with policy: only approved images, least privilege, enforced by the pipeline and orchestrator.",
+    "obj": "3.5"
+  },
+  {
+    "num": 91,
+    "q": "A water utility runs SCADA with Modbus devices that cannot be patched. What is the BEST compensating approach?",
+    "opts": [
+      [
+        "A",
+        "Replace all devices this quarter"
+      ],
+      [
+        "B",
+        "Connect devices directly to the internet for vendor support"
+      ],
+      [
+        "C",
+        "Segment the control network and monitor it passively"
+      ],
+      [
+        "D",
+        "Install endpoint antivirus on each PLC"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Architecture and Engineering",
+    "diff": 1,
+    "manager": "In OT, safety and availability lead. Compensating controls around the device protect it without touching a fragile process.",
+    "obj": "3.5"
+  },
+  {
+    "num": 92,
+    "q": "A finance employee receives a video call from what appears to be the CFO urgently requesting a wire transfer. Which control BEST reduces this risk?",
+    "opts": [
+      [
+        "A",
+        "Out-of-band verification of payment requests through a known channel"
+      ],
+      [
+        "B",
+        "Stronger email filtering"
+      ],
+      [
+        "C",
+        "Blocking video conferencing"
+      ],
+      [
+        "D",
+        "Encrypting the payment database"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Process controls beat technology for social engineering. A verification step makes a convincing fake irrelevant.",
+    "obj": "3.5"
+  },
+  {
+    "num": 93,
+    "q": "Which risk is MOST specific to virtualized environments?",
+    "opts": [
+      [
+        "A",
+        "SQL injection"
+      ],
+      [
+        "B",
+        "Shoulder surfing"
+      ],
+      [
+        "C",
+        "Tailgating"
+      ],
+      [
+        "D",
+        "VM escape"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Architecture and Engineering",
+    "diff": -1,
+    "manager": "Look for the risk the architecture itself introduces; shared hypervisors create isolation risk.",
+    "obj": "3.5"
+  },
+  {
+    "num": 94,
+    "q": "A company needs to send large daily files to a partner confidentially and efficiently. Which approach is BEST?",
+    "opts": [
+      [
+        "A",
+        "Encrypt files with the partner's public RSA key directly"
+      ],
+      [
+        "B",
+        "Encrypt files with AES and protect the AES key with the partner's public key"
+      ],
+      [
+        "C",
+        "Hash the files with SHA-256"
+      ],
+      [
+        "D",
+        "Sign the files with the company's private key"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Choose the method by the goal: confidentiality of bulk data needs symmetric encryption, with asymmetric methods only to share the key.",
+    "obj": "3.6"
+  },
+  {
+    "num": 95,
+    "q": "A contract must be signed so that the sender cannot later deny sending it. Which key does the sender use to create the signature?",
+    "opts": [
+      [
+        "A",
+        "Recipient's public key"
+      ],
+      [
+        "B",
+        "Sender's public key"
+      ],
+      [
+        "C",
+        "Sender's private key"
+      ],
+      [
+        "D",
+        "A shared symmetric key"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Architecture and Engineering",
+    "diff": -1,
+    "obj": "3.6"
+  },
+  {
+    "num": 96,
+    "q": "An organization must encrypt research data that must stay confidential for 30 years. What is the MOST important cryptographic planning action now?",
+    "opts": [
+      [
+        "A",
+        "Inventory cryptography and plan migration to post-quantum algorithms"
+      ],
+      [
+        "B",
+        "Switch from AES-256 to AES-128 for speed"
+      ],
+      [
+        "C",
+        "Increase RSA keys to 1024 bits"
+      ],
+      [
+        "D",
+        "Rely on quantum key distribution for all links"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Architecture and Engineering",
+    "diff": 1,
+    "manager": "Match crypto lifetime to data lifetime. Start with an inventory so you know what to migrate, and build crypto agility.",
+    "obj": "3.6"
+  },
+  {
+    "num": 97,
+    "q": "A root CA key is so sensitive that no single administrator should be able to use it. Which combination BEST achieves this?",
+    "opts": [
+      [
+        "A",
+        "Key escrow with the vendor"
+      ],
+      [
+        "B",
+        "Storing the key in a password vault"
+      ],
+      [
+        "C",
+        "Daily key rotation"
+      ],
+      [
+        "D",
+        "Split knowledge with M of N control in an HSM"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Architecture and Engineering",
+    "diff": 1,
+    "manager": "For the most critical keys, combine people controls (several custodians) with technical containment (HSM).",
+    "obj": "3.6"
+  },
+  {
+    "num": 98,
+    "q": "A browser must check in real time whether one specific server certificate has been revoked. Which mechanism does it use?",
+    "opts": [
+      [
+        "A",
+        "CRL"
+      ],
+      [
+        "B",
+        "OCSP"
+      ],
+      [
+        "C",
+        "X.509 extension"
+      ],
+      [
+        "D",
+        "Certificate pinning"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Architecture and Engineering",
+    "diff": -1,
+    "obj": "3.6"
+  },
+  {
+    "num": 99,
+    "q": "Penetration testers capture NTLM password hashes from a workstation and use them to log in to a file server without cracking them. Which attack is this?",
+    "opts": [
+      [
+        "A",
+        "Kerberoasting"
+      ],
+      [
+        "B",
+        "Birthday attack"
+      ],
+      [
+        "C",
+        "Pass the hash"
+      ],
+      [
+        "D",
+        "Rainbow table attack"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Architecture and Engineering",
+    "diff": -1,
+    "obj": "3.7"
+  },
+  {
+    "num": 100,
+    "q": "An attacker can submit chosen messages to a smart card and measures small differences in power use while it encrypts them. Which category of attack is this?",
+    "opts": [
+      [
+        "A",
+        "Side-channel"
+      ],
+      [
+        "B",
+        "Ciphertext only"
+      ],
+      [
+        "C",
+        "Frequency analysis"
+      ],
+      [
+        "D",
+        "Man-in-the-middle"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "obj": "3.7"
+  },
+  {
+    "num": 101,
+    "q": "After a domain compromise, the incident team discovers forged Kerberos tickets granting domain admin rights. Which recovery step is MOST important to invalidate them?",
+    "opts": [
+      [
+        "A",
+        "Reset all users' passwords once"
+      ],
+      [
+        "B",
+        "Reboot all domain controllers"
+      ],
+      [
+        "C",
+        "Disable NTLM"
+      ],
+      [
+        "D",
+        "Reset the KRBTGT account password twice"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Architecture and Engineering",
+    "diff": 1,
+    "manager": "Remove the attacker's root of trust, not just the symptoms. Plan the reset with the directory team to avoid outages.",
+    "obj": "3.7"
+  },
+  {
+    "num": 102,
+    "q": "Ransomware encrypts a company's file servers. Which control would have done the MOST to limit the business impact?",
+    "opts": [
+      [
+        "A",
+        "Longer AES keys on file servers"
+      ],
+      [
+        "B",
+        "Tested, offline or immutable backups"
+      ],
+      [
+        "C",
+        "Increasing password length to 20 characters"
+      ],
+      [
+        "D",
+        "Faster CPUs for decryption"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Plan for resilience, not only prevention. Recoverable data decides whether a ransomware event is an inconvenience or a crisis.",
+    "obj": "3.7"
+  },
+  {
+    "num": 103,
+    "q": "Why does a hash function need a long output to resist a birthday attack?",
+    "opts": [
+      [
+        "A",
+        "Because the attack tries every possible key"
+      ],
+      [
+        "B",
+        "Because the attack needs the private key"
+      ],
+      [
+        "C",
+        "Because finding any two colliding inputs needs only about the square root of the output space"
+      ],
+      [
+        "D",
+        "Because short outputs cannot be computed quickly"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Architecture and Engineering",
+    "diff": 1,
+    "obj": "3.7"
+  },
+  {
+    "num": 104,
+    "q": "A new office campus is being designed. The security manager wants staff and passers-by to be able to see anyone approaching the entrances. Which CPTED strategy does this apply?",
+    "opts": [
+      [
+        "A",
+        "Natural surveillance"
+      ],
+      [
+        "B",
+        "Territorial reinforcement"
+      ],
+      [
+        "C",
+        "Natural access control"
+      ],
+      [
+        "D",
+        "Target hardening"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Architecture and Engineering",
+    "diff": -1,
+    "obj": "3.8"
+  },
+  {
+    "num": 105,
+    "q": "When choosing the site for a new data center, what should the security manager evaluate FIRST?",
+    "opts": [
+      [
+        "A",
+        "The brand of door locks"
+      ],
+      [
+        "B",
+        "Camera resolution"
+      ],
+      [
+        "C",
+        "The color of exterior signage"
+      ],
+      [
+        "D",
+        "Natural hazard exposure, crime levels and utility reliability of candidate locations"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Start with the decisions that are hardest to change. Location risk is permanent; equipment can be upgraded.",
+    "obj": "3.8"
+  },
+  {
+    "num": 106,
+    "q": "A data center is replacing its fire suppression. Management wants to minimize the chance of water damaging equipment from an accidental discharge. Which water system is BEST?",
+    "opts": [
+      [
+        "A",
+        "Wet pipe"
+      ],
+      [
+        "B",
+        "Pre-action"
+      ],
+      [
+        "C",
+        "Deluge"
+      ],
+      [
+        "D",
+        "Dry pipe"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Protect people first, then choose the option that controls fire with the least collateral damage to the business.",
+    "obj": "3.9"
+  },
+  {
+    "num": 107,
+    "q": "The server room experiences frequent short periods of low voltage that cause reboots. What is this condition called and what is the best control?",
+    "opts": [
+      [
+        "A",
+        "Spike; surge protector"
+      ],
+      [
+        "B",
+        "Blackout; generator only"
+      ],
+      [
+        "C",
+        "Sag; UPS or line conditioner"
+      ],
+      [
+        "D",
+        "Noise; fiber cabling"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "obj": "3.9"
+  },
+  {
+    "num": 108,
+    "q": "Which practice is MOST important for an evidence storage room?",
+    "opts": [
+      [
+        "A",
+        "Logging every entry and movement of items to keep the chain of custody"
+      ],
+      [
+        "B",
+        "Positive air pressure"
+      ],
+      [
+        "C",
+        "Raised floors"
+      ],
+      [
+        "D",
+        "Hot and cold aisles"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Architecture and Engineering",
+    "diff": -1,
+    "manager": "Evidence value depends on admissibility, so the control that matters is the one that proves integrity in court.",
+    "obj": "3.9"
+  },
+  {
+    "num": 109,
+    "q": "A system passes every test against its specification, but users find it does not support how they actually process claims. Which activity was inadequate?",
+    "opts": [
+      [
+        "A",
+        "Verification"
+      ],
+      [
+        "B",
+        "Integration"
+      ],
+      [
+        "C",
+        "Disposal"
+      ],
+      [
+        "D",
+        "Validation"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "obj": "3.10"
+  },
+  {
+    "num": 110,
+    "q": "A security manager wants security costs and requirements to be understood before a project budget is approved. In which lifecycle stage should security be involved FIRST?",
+    "opts": [
+      [
+        "A",
+        "Operations and maintenance"
+      ],
+      [
+        "B",
+        "Stakeholder needs and requirements"
+      ],
+      [
+        "C",
+        "Verification and validation"
+      ],
+      [
+        "D",
+        "Transition and deployment"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Architecture and Engineering",
+    "diff": 0,
+    "manager": "Security that is not in the requirements is not in the budget. Engage at the start.",
+    "obj": "3.10"
+  },
+  {
+    "num": 111,
+    "q": "A legacy application is being retired. Which action is MOST important for security at this stage?",
+    "opts": [
+      [
+        "A",
+        "Leave the server running in case it is needed"
+      ],
+      [
+        "B",
+        "Delete the files using the operating system"
+      ],
+      [
+        "C",
+        "Archive or migrate data as required, sanitize media and revoke the system's accounts and certificates"
+      ],
+      [
+        "D",
+        "Transfer the hardware to the help desk for reuse immediately"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Architecture and Engineering",
+    "diff": 1,
+    "manager": "End of life is still part of the lifecycle: retention rules, sanitization and access removal must be planned and evidenced.",
+    "obj": "3.10"
+  },
+  {
+    "num": 112,
+    "q": "A security analyst finds an attacker exfiltrating data by hiding it inside DNS queries to an external domain. Which concept does this attack MOST directly exploit?",
+    "opts": [
+      [
+        "A",
+        "Broadcast storms at Layer 2"
+      ],
+      [
+        "B",
+        "IPv6 stateless address autoconfiguration"
+      ],
+      [
+        "C",
+        "Encapsulation of one protocol inside an allowed protocol"
+      ],
+      [
+        "D",
+        "Store-and-forward switching delays"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "manager": "The manager reads this as a control gap: the firewall trusts a protocol without inspecting what it carries. The response is egress control and DNS inspection, not just blocking one domain.",
+    "obj": "4.1"
+  },
+  {
+    "num": 113,
+    "q": "Which TCP/IP model layer corresponds to OSI layers 5, 6 and 7?",
+    "opts": [
+      [
+        "A",
+        "Application"
+      ],
+      [
+        "B",
+        "Link"
+      ],
+      [
+        "C",
+        "Internet"
+      ],
+      [
+        "D",
+        "Transport"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Communication and Network Security",
+    "diff": -1,
+    "obj": "4.1"
+  },
+  {
+    "num": 114,
+    "q": "A company deploys IPv6 internally. Which IPv4 function will NOT have a direct equivalent?",
+    "opts": [
+      [
+        "A",
+        "Multicast"
+      ],
+      [
+        "B",
+        "Unicast"
+      ],
+      [
+        "C",
+        "Anycast"
+      ],
+      [
+        "D",
+        "Broadcast"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Communication and Network Security",
+    "diff": -1,
+    "obj": "4.1"
+  },
+  {
+    "num": 115,
+    "q": "A firewall team has written strict IPv4 rules, but a scan shows laptops reaching blocked external services over IPv6 through Teredo tunnels. What should the security manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Disable IPv6 on every router immediately"
+      ],
+      [
+        "B",
+        "Set a policy that IPv6 and tunnels are allowed only where approved and filtered, then enforce it"
+      ],
+      [
+        "C",
+        "Buy a next-generation firewall that inspects IPv6"
+      ],
+      [
+        "D",
+        "Ask users to stop using IPv6"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Communication and Network Security",
+    "diff": 1,
+    "manager": "Policy before technology: the manager defines what is permitted, then directs engineering to enforce it consistently on both stacks.",
+    "obj": "4.1"
+  },
+  {
+    "num": 116,
+    "q": "Which IPsec component provides integrity and data origin authentication but NOT confidentiality?",
+    "opts": [
+      [
+        "A",
+        "Encapsulating Security Payload"
+      ],
+      [
+        "B",
+        "Internet Key Exchange"
+      ],
+      [
+        "C",
+        "Authentication Header"
+      ],
+      [
+        "D",
+        "Security Parameter Index"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Communication and Network Security",
+    "diff": -1,
+    "obj": "4.1"
+  },
+  {
+    "num": 117,
+    "q": "Two branch offices must exchange traffic over the internet so that internal addresses are hidden and the data is encrypted. Which configuration BEST meets the requirement?",
+    "opts": [
+      [
+        "A",
+        "IPsec ESP in tunnel mode between the gateways"
+      ],
+      [
+        "B",
+        "IPsec AH in transport mode on each host"
+      ],
+      [
+        "C",
+        "SSH port forwarding from one user PC"
+      ],
+      [
+        "D",
+        "TLS 1.3 on the internal web server only"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "manager": "The manager matches the control to the requirement as written (all traffic, hidden addressing, encryption) instead of accepting a partial fix.",
+    "obj": "4.1"
+  },
+  {
+    "num": 118,
+    "q": "An auditor finds that a public web server still accepts SSL 3.0 and TLS 1.0 connections. What is the MOST appropriate recommendation?",
+    "opts": [
+      [
+        "A",
+        "Keep them for compatibility and add a web application firewall"
+      ],
+      [
+        "B",
+        "Replace TLS with IPsec transport mode for all visitors"
+      ],
+      [
+        "C",
+        "Switch the site to plain HTTP to avoid weak ciphers"
+      ],
+      [
+        "D",
+        "Disable SSL 3.0 and TLS 1.0, requiring TLS 1.2 at minimum and preferring TLS 1.3"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "manager": "The manager weighs a small compatibility cost against a known weakness and follows recognized guidance (NIST SP 800-52) to justify the change.",
+    "obj": "4.1"
+  },
+  {
+    "num": 119,
+    "q": "An organization moves its storage area network onto the same Ethernet infrastructure as user traffic using iSCSI. Which control is MOST important to add?",
+    "opts": [
+      [
+        "A",
+        "Increase DNS cache timeouts"
+      ],
+      [
+        "B",
+        "Place iSCSI traffic on a dedicated, isolated VLAN or network with endpoint authentication"
+      ],
+      [
+        "C",
+        "Enable cut-through switching for lower latency"
+      ],
+      [
+        "D",
+        "Move users to IPv6"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "obj": "4.1"
+  },
+  {
+    "num": 120,
+    "q": "Which technology lets processors share memory coherently with accelerators and memory expanders over the PCIe physical layer?",
+    "opts": [
+      [
+        "A",
+        "Fibre Channel over Ethernet"
+      ],
+      [
+        "B",
+        "Multiprotocol Label Switching"
+      ],
+      [
+        "C",
+        "Compute Express Link"
+      ],
+      [
+        "D",
+        "Session Initiation Protocol"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Communication and Network Security",
+    "diff": -1,
+    "obj": "4.1"
+  },
+  {
+    "num": 121,
+    "q": "Users report poor call quality on the VoIP system although link utilization is only 35%. Which metric should the network team examine FIRST?",
+    "opts": [
+      [
+        "A",
+        "Jitter"
+      ],
+      [
+        "B",
+        "Bandwidth"
+      ],
+      [
+        "C",
+        "Signal-to-noise ratio of the fibre backbone"
+      ],
+      [
+        "D",
+        "Number of VLANs"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "manager": "Assess before acting: the manager measures the right metric before agreeing to spend on more bandwidth.",
+    "obj": "4.1"
+  },
+  {
+    "num": 122,
+    "q": "Which network plane, if compromised, gives an attacker the greatest ability to reconfigure the whole network?",
+    "opts": [
+      [
+        "A",
+        "Data plane"
+      ],
+      [
+        "B",
+        "User plane"
+      ],
+      [
+        "C",
+        "Forwarding plane"
+      ],
+      [
+        "D",
+        "Management plane"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "obj": "4.1"
+  },
+  {
+    "num": 123,
+    "q": "A data centre has a strong perimeter firewall, yet an attacker moved freely between servers after compromising one web host. Which design change BEST addresses this?",
+    "opts": [
+      [
+        "A",
+        "Add a second perimeter firewall from another vendor"
+      ],
+      [
+        "B",
+        "Implement micro-segmentation with per-workload policies to control east-west traffic"
+      ],
+      [
+        "C",
+        "Increase internet bandwidth"
+      ],
+      [
+        "D",
+        "Move all servers to a single large VLAN"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Communication and Network Security",
+    "diff": 1,
+    "manager": "The manager identifies where the risk actually is (lateral movement) and funds the control that addresses it, in line with zero trust.",
+    "obj": "4.1"
+  },
+  {
+    "num": 124,
+    "q": "Which approach provides the strongest isolation for a safety-critical control network?",
+    "opts": [
+      [
+        "A",
+        "VLAN segmentation"
+      ],
+      [
+        "B",
+        "VRF instances"
+      ],
+      [
+        "C",
+        "Air gap"
+      ],
+      [
+        "D",
+        "Firewall virtual domains"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Communication and Network Security",
+    "diff": -1,
+    "obj": "4.1"
+  },
+  {
+    "num": 125,
+    "q": "A security manager wants to stop infected endpoints from contacting attacker command-and-control servers on arbitrary ports. Which control is MOST effective?",
+    "opts": [
+      [
+        "A",
+        "Egress filtering that allows only approved outbound services"
+      ],
+      [
+        "B",
+        "Ingress filtering at the perimeter"
+      ],
+      [
+        "C",
+        "Peering with more internet providers"
+      ],
+      [
+        "D",
+        "Increasing DHCP lease times"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "manager": "The manager chooses a preventive, broad-scope control that reduces several risks (C2 and exfiltration) at once.",
+    "obj": "4.1"
+  },
+  {
+    "num": 126,
+    "q": "An organization wants staff Wi-Fi authentication that resists offline dictionary attacks and ties access to individual identities. Which option BEST fits?",
+    "opts": [
+      [
+        "A",
+        "WPA2-Personal with a long shared passphrase"
+      ],
+      [
+        "B",
+        "Open network with a captive portal"
+      ],
+      [
+        "C",
+        "WEP with MAC address filtering"
+      ],
+      [
+        "D",
+        "WPA3-Enterprise using 802.1X with EAP-TLS"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "manager": "Individual accountability and strong authentication outweigh the small management overhead of certificates.",
+    "obj": "4.1"
+  },
+  {
+    "num": 127,
+    "q": "A visitor sets up an access point in the lobby that broadcasts the same network name as the corporate Wi-Fi. What is this attack called?",
+    "opts": [
+      [
+        "A",
+        "Bluesnarfing"
+      ],
+      [
+        "B",
+        "Evil twin"
+      ],
+      [
+        "C",
+        "War chalking"
+      ],
+      [
+        "D",
+        "Jamming"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Communication and Network Security",
+    "diff": -1,
+    "obj": "4.1"
+  },
+  {
+    "num": 128,
+    "q": "A hospital uses Zigbee sensors for building automation. Which risk is MOST likely to need attention?",
+    "opts": [
+      [
+        "A",
+        "Lack of any encryption support in the Zigbee standard"
+      ],
+      [
+        "B",
+        "High latency from geostationary orbit"
+      ],
+      [
+        "C",
+        "Weak key handling on low-cost devices"
+      ],
+      [
+        "D",
+        "Inability to form mesh networks"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Communication and Network Security",
+    "diff": 1,
+    "manager": "The manager looks past the specification sheet to how devices are actually deployed and pushes for supplier requirements on key management.",
+    "obj": "4.1"
+  },
+  {
+    "num": 129,
+    "q": "In a software-defined network, which component is the MOST valuable target for an attacker?",
+    "opts": [
+      [
+        "A",
+        "The SDN controller and its APIs"
+      ],
+      [
+        "B",
+        "A single access switch"
+      ],
+      [
+        "C",
+        "A patch cable"
+      ],
+      [
+        "D",
+        "A user workstation"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "obj": "4.1"
+  },
+  {
+    "num": 130,
+    "q": "After moving to the cloud, a team discovers a database server reachable from the internet because of a VPC security group rule. Under the shared responsibility model, who is accountable for fixing it?",
+    "opts": [
+      [
+        "A",
+        "The cloud provider"
+      ],
+      [
+        "B",
+        "The internet service provider"
+      ],
+      [
+        "C",
+        "The CDN provider"
+      ],
+      [
+        "D",
+        "The customer organization"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "obj": "4.1"
+  },
+  {
+    "num": 131,
+    "q": "A security manager is asked to justify investment in network observability. Which outcome is the BEST argument?",
+    "opts": [
+      [
+        "A",
+        "It replaces the need for firewalls"
+      ],
+      [
+        "B",
+        "It combines flows, logs and metrics so the team can understand and investigate behaviour, not just receive alerts"
+      ],
+      [
+        "C",
+        "It guarantees zero downtime"
+      ],
+      [
+        "D",
+        "It removes the need for capacity planning"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Communication and Network Security",
+    "diff": 1,
+    "manager": "The manager frames the investment in business terms (faster detection and recovery) and avoids overstated claims that would damage credibility with the board.",
+    "obj": "4.1"
+  },
+  {
+    "num": 132,
+    "q": "A core switch has a single power supply and its vendor support contract expired last year. What is the PRIMARY risk the manager should raise?",
+    "opts": [
+      [
+        "A",
+        "Confidentiality of switch configuration files"
+      ],
+      [
+        "B",
+        "Non-repudiation of administrator actions"
+      ],
+      [
+        "C",
+        "Availability, because there is no redundancy and no access to replacement parts or fixes"
+      ],
+      [
+        "D",
+        "Excessive bandwidth on uplinks"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "manager": "Availability is a security objective. The manager presents the risk to the business owner with a replacement plan and budget.",
+    "obj": "4.2"
+  },
+  {
+    "num": 133,
+    "q": "A new backbone link must run past an industrial motor room with heavy electromagnetic interference and must be difficult to tap. Which medium is BEST?",
+    "opts": [
+      [
+        "A",
+        "Fibre optic cable"
+      ],
+      [
+        "B",
+        "Unshielded twisted pair"
+      ],
+      [
+        "C",
+        "Coaxial cable"
+      ],
+      [
+        "D",
+        "Point-to-point Wi-Fi"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Communication and Network Security",
+    "diff": -1,
+    "obj": "4.2"
+  },
+  {
+    "num": 134,
+    "q": "A NAC solution lets a laptop join the network, then an hour later moves it to a quarantine VLAN when its anti-malware service stops. Which NAC capability is this?",
+    "opts": [
+      [
+        "A",
+        "Pre-admission control"
+      ],
+      [
+        "B",
+        "Captive portal registration"
+      ],
+      [
+        "C",
+        "MAC address filtering"
+      ],
+      [
+        "D",
+        "Post-admission control"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "obj": "4.2"
+  },
+  {
+    "num": 135,
+    "q": "Which control BEST stops an unknown personal laptop that is plugged into a conference-room wall port from reaching internal servers?",
+    "opts": [
+      [
+        "A",
+        "A stronger Wi-Fi passphrase"
+      ],
+      [
+        "B",
+        "Port-based NAC using 802.1X with a guest VLAN for unauthenticated devices"
+      ],
+      [
+        "C",
+        "Host-based firewall on the servers only"
+      ],
+      [
+        "D",
+        "Longer DHCP leases"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "manager": "The manager prefers a control at the point of entry, so unknown devices never reach sensitive segments.",
+    "obj": "4.2"
+  },
+  {
+    "num": 136,
+    "q": "Which statement about endpoint security is MOST accurate?",
+    "opts": [
+      [
+        "A",
+        "Network controls make endpoint controls unnecessary"
+      ],
+      [
+        "B",
+        "Endpoint security applies only to servers"
+      ],
+      [
+        "C",
+        "Endpoint controls such as EDR, host firewalls and patching are needed because the network cannot see or stop everything"
+      ],
+      [
+        "D",
+        "Anti-malware alone is sufficient endpoint protection"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Communication and Network Security",
+    "diff": -1,
+    "obj": "4.2"
+  },
+  {
+    "num": 137,
+    "q": "A wiring closet on a shared floor is unlocked, and an inspection finds an unknown device spliced into a patch panel. What should the manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Treat it as a potential incident: preserve the device and evidence, and engage the incident response process"
+      ],
+      [
+        "B",
+        "Remove the device and throw it away"
+      ],
+      [
+        "C",
+        "Lock the closet and take no further action"
+      ],
+      [
+        "D",
+        "Replace all cabling with fibre"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Communication and Network Security",
+    "diff": 1,
+    "manager": "Follow the process: contain and preserve evidence first, then fix the physical control gap.",
+    "obj": "4.2"
+  },
+  {
+    "num": 138,
+    "q": "Which pair of protocols BEST secures a VoIP deployment?",
+    "opts": [
+      [
+        "A",
+        "Telnet for signalling and RTP for media"
+      ],
+      [
+        "B",
+        "SNMPv1 for signalling and FTP for media"
+      ],
+      [
+        "C",
+        "HTTP for signalling and UDP for media"
+      ],
+      [
+        "D",
+        "SIP over TLS for signalling and SRTP for media"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "obj": "4.3"
+  },
+  {
+    "num": 139,
+    "q": "The finance team holds board meetings on a video platform, and an uninvited participant recently joined one. Which control should be implemented FIRST?",
+    "opts": [
+      [
+        "A",
+        "Replace the video platform with a new vendor"
+      ],
+      [
+        "B",
+        "Require meeting passcodes and waiting rooms with host admission for sensitive meetings"
+      ],
+      [
+        "C",
+        "Block video conferencing at the firewall"
+      ],
+      [
+        "D",
+        "Record all meetings for later review"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Communication and Network Security",
+    "diff": 0,
+    "manager": "Use existing controls well before replacing technology; the fix should enable the business, not block it.",
+    "obj": "4.3"
+  },
+  {
+    "num": 140,
+    "q": "Network administrators currently manage routers by SSH directly from their office PCs over the production network. Which change MOST reduces risk?",
+    "opts": [
+      [
+        "A",
+        "Allow management from any internal IP address"
+      ],
+      [
+        "B",
+        "Switch from SSH to Telnet for simplicity"
+      ],
+      [
+        "C",
+        "Route all administration through hardened jump hosts with MFA and session logging, ideally over an out-of-band network"
+      ],
+      [
+        "D",
+        "Give every administrator a shared root account"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Communication and Network Security",
+    "diff": 1,
+    "manager": "The manager protects the management plane with layered controls and keeps individual accountability.",
+    "obj": "4.3"
+  },
+  {
+    "num": 141,
+    "q": "An organization exchanges files nightly with a payroll provider using FTP. What is the BEST replacement?",
+    "opts": [
+      [
+        "A",
+        "SFTP or FTPS with authenticated endpoints and transfer logging"
+      ],
+      [
+        "B",
+        "Telnet with a strong password"
+      ],
+      [
+        "C",
+        "Email attachments"
+      ],
+      [
+        "D",
+        "TFTP on a non-standard port"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Communication and Network Security",
+    "diff": -1,
+    "obj": "4.3"
+  },
+  {
+    "num": 142,
+    "q": "A business unit wants a permanent site-to-site link to a supplier's network. Which document should be in place BEFORE the connection is made?",
+    "opts": [
+      [
+        "A",
+        "A press release announcing the partnership"
+      ],
+      [
+        "B",
+        "The supplier's marketing brochure"
+      ],
+      [
+        "C",
+        "An internal change ticket only"
+      ],
+      [
+        "D",
+        "An interconnection security agreement defining responsibilities, permitted traffic and incident handling"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Communication and Network Security",
+    "diff": 1,
+    "manager": "Third-party connections extend your risk to another organization, so the manager secures contractual commitments before the technical link.",
+    "obj": "4.3"
+  },
+  {
+    "num": 143,
+    "q": "An organization relies on one carrier for its MPLS WAN and assumes the network is private. Which recommendation is MOST appropriate?",
+    "opts": [
+      [
+        "A",
+        "No change; MPLS is encrypted by default"
+      ],
+      [
+        "B",
+        "Encrypt sensitive traffic across the MPLS network and add a diverse backup link from a different carrier"
+      ],
+      [
+        "C",
+        "Replace MPLS with an open Wi-Fi bridge"
+      ],
+      [
+        "D",
+        "Remove all firewalls at branches"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Communication and Network Security",
+    "diff": 1,
+    "manager": "The manager challenges assumptions about third-party networks and addresses both confidentiality and availability.",
+    "obj": "4.3"
+  },
+  {
+    "num": 144,
+    "q": "A hospital wants to stop staff from tailgating into the pharmacy store room while also tracking who entered. Which control BEST meets both needs?",
+    "opts": [
+      [
+        "A",
+        "A sign reminding staff not to hold the door"
+      ],
+      [
+        "B",
+        "A badge-controlled access control vestibule with entry logging"
+      ],
+      [
+        "C",
+        "A camera recording the corridor"
+      ],
+      [
+        "D",
+        "A quarterly memo on physical security"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "manager": "The manager picks the control that meets both stated requirements, prevention and accountability, rather than the cheapest or the most visible one.",
+    "obj": "5.1"
+  },
+  {
+    "num": 145,
+    "q": "A company secures its database with strong authentication, but backup tapes are stored in an unlocked cupboard in the office. What principle does this situation MOST clearly violate?",
+    "opts": [
+      [
+        "A",
+        "Need to know"
+      ],
+      [
+        "B",
+        "Separation of duties"
+      ],
+      [
+        "C",
+        "Defence in depth across physical and logical access"
+      ],
+      [
+        "D",
+        "Least functionality"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "manager": "The manager follows the data to every place it lives. The weakest copy sets the real level of protection.",
+    "obj": "5.1"
+  },
+  {
+    "num": 146,
+    "q": "Which item is an example of controlling access to a service rather than to a facility or device?",
+    "opts": [
+      [
+        "A",
+        "Issuing an API gateway token with limited scope"
+      ],
+      [
+        "B",
+        "Installing a turnstile"
+      ],
+      [
+        "C",
+        "Enrolling laptops in MDM"
+      ],
+      [
+        "D",
+        "Locking a wiring closet"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": -1,
+    "obj": "5.1"
+  },
+  {
+    "num": 147,
+    "q": "A user types her username and then is asked for a fingerprint. Which step does typing the username represent?",
+    "opts": [
+      [
+        "A",
+        "Authentication"
+      ],
+      [
+        "B",
+        "Authorization"
+      ],
+      [
+        "C",
+        "Accounting"
+      ],
+      [
+        "D",
+        "Identification"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": -1,
+    "obj": "5.2"
+  },
+  {
+    "num": 148,
+    "q": "A bank's biometric system is tuned so that fewer customers are wrongly rejected. Which result should the security manager expect?",
+    "opts": [
+      [
+        "A",
+        "Lower false acceptance rate"
+      ],
+      [
+        "B",
+        "Higher false acceptance rate"
+      ],
+      [
+        "C",
+        "Lower crossover error rate"
+      ],
+      [
+        "D",
+        "No change in either error rate"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "obj": "5.2"
+  },
+  {
+    "num": 149,
+    "q": "An organization still requires 8-character passwords with a symbol and forces changes every 60 days. Following current NIST guidance, what is the BEST change for passwords used as the only factor?",
+    "opts": [
+      [
+        "A",
+        "Shorten the change interval to 30 days"
+      ],
+      [
+        "B",
+        "Add a requirement for two symbols"
+      ],
+      [
+        "C",
+        "Require at least 15 characters, drop composition rules and forced periodic changes, and screen against breached passwords"
+      ],
+      [
+        "D",
+        "Replace passwords with security questions"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "manager": "The manager aligns policy with current authoritative guidance and user behaviour, not with habit. Length and breach screening reduce risk more than complexity rules.",
+    "obj": "5.2"
+  },
+  {
+    "num": 150,
+    "q": "Attackers have been phishing staff with fake login pages and capturing both passwords and SMS codes. Which authentication approach MOST effectively stops this attack?",
+    "opts": [
+      [
+        "A",
+        "FIDO2 security keys or passkeys"
+      ],
+      [
+        "B",
+        "Longer SMS codes"
+      ],
+      [
+        "C",
+        "Push notifications without number matching"
+      ],
+      [
+        "D",
+        "Security questions after the password"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "manager": "The manager targets the actual attack path. Only an origin-bound method removes the phishable step instead of making it slightly harder.",
+    "obj": "5.2"
+  },
+  {
+    "num": 151,
+    "q": "During a passkey rollout, the help desk proposes letting users who lose their device reset access by answering security questions. What is the main concern?",
+    "opts": [
+      [
+        "A",
+        "It increases licence costs"
+      ],
+      [
+        "B",
+        "It makes enrolment slower"
+      ],
+      [
+        "C",
+        "It violates WebAuthn syntax"
+      ],
+      [
+        "D",
+        "It creates a weak recovery path that attackers can use to bypass passkeys"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 1,
+    "obj": "5.2"
+  },
+  {
+    "num": 152,
+    "q": "An identity provider must decide whether to accept synced passkeys for administrators of a system that requires AAL3. What should it decide?",
+    "opts": [
+      [
+        "A",
+        "Accept them, because all passkeys are AAL3"
+      ],
+      [
+        "B",
+        "Reject them for AAL3, because synced keys are exportable; use device-bound hardware authenticators"
+      ],
+      [
+        "C",
+        "Accept them if users also set a long password"
+      ],
+      [
+        "D",
+        "Reject all FIDO2 methods for administrators"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 1,
+    "manager": "The manager matches the assurance level to the risk of the system and uses the stronger, less convenient option only where the risk requires it.",
+    "obj": "5.2"
+  },
+  {
+    "num": 153,
+    "q": "After logging in to a web application, a user's session ID stays the same as the one assigned before login. Which attack does this MOST directly enable?",
+    "opts": [
+      [
+        "A",
+        "Session fixation"
+      ],
+      [
+        "B",
+        "Cross-site request forgery"
+      ],
+      [
+        "C",
+        "Pass-the-hash"
+      ],
+      [
+        "D",
+        "Credential stuffing"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "manager": "The manager asks developers to follow an established standard such as the OWASP session guidance, and checks it in testing, rather than trusting each team to invent session handling.",
+    "obj": "5.2"
+  },
+  {
+    "num": 154,
+    "q": "A cloud team holds permanent global administrator rights \"in case of emergencies\". What is the BEST way to reduce this risk while keeping the team able to respond?",
+    "opts": [
+      [
+        "A",
+        "Require longer passwords for those accounts"
+      ],
+      [
+        "B",
+        "Remove all admin rights and use a ticket queue"
+      ],
+      [
+        "C",
+        "Implement just-in-time privileged access with approval, time limits and session recording"
+      ],
+      [
+        "D",
+        "Audit the accounts once a year"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "manager": "The manager reduces risk without breaking operations: rights exist only when there is an approved need.",
+    "obj": "5.2"
+  },
+  {
+    "num": 155,
+    "q": "A company's SSO portal has been a big success. What is the PRIMARY risk the security manager should now address?",
+    "opts": [
+      [
+        "A",
+        "Users will forget their many passwords"
+      ],
+      [
+        "B",
+        "Applications will need separate MFA"
+      ],
+      [
+        "C",
+        "Help-desk calls will increase"
+      ],
+      [
+        "D",
+        "A single compromised credential or outage now affects every connected application"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "manager": "The manager recognizes that a control which centralizes access also centralizes risk, and funds resilience and protection for it accordingly.",
+    "obj": "5.2"
+  },
+  {
+    "num": 156,
+    "q": "A university federates with a research partner's identity provider. Which information should the university's service provider receive to grant access while protecting privacy?",
+    "opts": [
+      [
+        "A",
+        "Only the attributes needed for the access decision, in a signed assertion"
+      ],
+      [
+        "B",
+        "The user's password hash"
+      ],
+      [
+        "C",
+        "The full HR record"
+      ],
+      [
+        "D",
+        "A copy of the partner's directory"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "obj": "5.3"
+  },
+  {
+    "num": 157,
+    "q": "A regulated firm must keep identity data inside its own data centres, but wants SSO to cloud applications. Which approach BEST fits?",
+    "opts": [
+      [
+        "A",
+        "Move all identities to a cloud IDaaS"
+      ],
+      [
+        "B",
+        "Run an on-premises federation service that issues assertions to the cloud applications"
+      ],
+      [
+        "C",
+        "Create local accounts in every cloud application"
+      ],
+      [
+        "D",
+        "Share one service account for all users"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 1,
+    "manager": "The manager starts with the business and regulatory constraint, then picks the identity model that satisfies it instead of the most fashionable one.",
+    "obj": "5.3"
+  },
+  {
+    "num": 158,
+    "q": "After moving to a hybrid identity model, which component should be treated with the SAME protection level as the domain controllers?",
+    "opts": [
+      [
+        "A",
+        "User laptops"
+      ],
+      [
+        "B",
+        "The public website"
+      ],
+      [
+        "C",
+        "The directory synchronization server"
+      ],
+      [
+        "D",
+        "The guest Wi-Fi"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 1,
+    "manager": "The manager protects assets by what they can control, not by what they are called. Anything that writes identity data is tier zero.",
+    "obj": "5.3"
+  },
+  {
+    "num": 159,
+    "q": "A company moves its workforce identity to a cloud provider. What should the manager check FIRST in the agreement?",
+    "opts": [
+      [
+        "A",
+        "The provider's office locations"
+      ],
+      [
+        "B",
+        "The provider's logo usage rules"
+      ],
+      [
+        "C",
+        "The color scheme of the login page"
+      ],
+      [
+        "D",
+        "Availability commitments, security assurance (such as SOC 2), audit rights and breach notification"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "manager": "Outsourcing the service does not outsource accountability. The manager secures the obligations and evidence before signing.",
+    "obj": "5.3"
+  },
+  {
+    "num": 160,
+    "q": "In a defence agency, documents carry labels such as Secret with compartments, and staff cannot change who may read them. Which model is in use?",
+    "opts": [
+      [
+        "A",
+        "Mandatory access control"
+      ],
+      [
+        "B",
+        "Discretionary access control"
+      ],
+      [
+        "C",
+        "Rule-based access control"
+      ],
+      [
+        "D",
+        "Role-based access control"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": -1,
+    "obj": "5.4"
+  },
+  {
+    "num": 161,
+    "q": "A retailer wants access decisions that consider the user's department, the data sensitivity, the device's health and the time of day. Which model BEST fits?",
+    "opts": [
+      [
+        "A",
+        "DAC"
+      ],
+      [
+        "B",
+        "MAC"
+      ],
+      [
+        "C",
+        "RBAC"
+      ],
+      [
+        "D",
+        "ABAC"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": -1,
+    "manager": "The manager chooses the model that can express the business rule directly; forcing contextual rules into roles leads to role explosion.",
+    "obj": "5.4"
+  },
+  {
+    "num": 162,
+    "q": "An access request goes through an API gateway that asks a central policy engine whether to allow it. Which role is the gateway playing?",
+    "opts": [
+      [
+        "A",
+        "Policy decision point"
+      ],
+      [
+        "B",
+        "Policy information point"
+      ],
+      [
+        "C",
+        "Policy enforcement point"
+      ],
+      [
+        "D",
+        "Policy administration point"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": -1,
+    "obj": "5.4"
+  },
+  {
+    "num": 163,
+    "q": "During a natural disaster, a field medic needs patient records normally restricted to the home hospital. The access system grants it with extra logging because the operational need outweighs the risk. Which approach is this?",
+    "opts": [
+      [
+        "A",
+        "Discretionary access control"
+      ],
+      [
+        "B",
+        "Risk-adaptable access control (RAdAC)"
+      ],
+      [
+        "C",
+        "Rule-based access control"
+      ],
+      [
+        "D",
+        "Mandatory access control"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "obj": "5.4"
+  },
+  {
+    "num": 164,
+    "q": "A risk engine flags a login from an unfamiliar country on an unmanaged device for a payroll clerk. What is the MOST appropriate automated response?",
+    "opts": [
+      [
+        "A",
+        "Permanently delete the account"
+      ],
+      [
+        "B",
+        "Allow full access but email the user"
+      ],
+      [
+        "C",
+        "Ignore it because the password was correct"
+      ],
+      [
+        "D",
+        "Require step-up authentication and limit access while alerting security"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 1,
+    "manager": "The manager prefers a proportionate response that protects the asset without punishing a possibly legitimate user.",
+    "obj": "5.4"
+  },
+  {
+    "num": 165,
+    "q": "An employee moves from accounts payable to treasury. Two months later she can still create vendors and approve payments. Which process failed?",
+    "opts": [
+      [
+        "A",
+        "Mover (transfer) access removal"
+      ],
+      [
+        "B",
+        "Identity proofing"
+      ],
+      [
+        "C",
+        "Password rotation"
+      ],
+      [
+        "D",
+        "Session management"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "obj": "5.5"
+  },
+  {
+    "num": 166,
+    "q": "HR plans to dismiss a system administrator for misconduct this afternoon. When should IT disable his access?",
+    "opts": [
+      [
+        "A",
+        "At the end of his notice period"
+      ],
+      [
+        "B",
+        "At or just before the moment he is informed"
+      ],
+      [
+        "C",
+        "The next morning"
+      ],
+      [
+        "D",
+        "After the exit interview paperwork is filed"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": -1,
+    "manager": "People come first, but so does protecting the business: coordinate with HR so revocation and notification happen together.",
+    "obj": "5.5"
+  },
+  {
+    "num": 167,
+    "q": "A quarterly access review shows managers approve 100% of their staff's access every time, often within minutes. What should the security manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Stop doing reviews because nothing changes"
+      ],
+      [
+        "B",
+        "Give the review task to the help desk"
+      ],
+      [
+        "C",
+        "Improve the review by showing risky and unused access, holding owners accountable and tracking revocations"
+      ],
+      [
+        "D",
+        "Increase the review frequency to monthly"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 1,
+    "manager": "The manager measures whether a control actually works, not whether it was performed, and fixes the process and accountability before adding volume.",
+    "obj": "5.5"
+  },
+  {
+    "num": 168,
+    "q": "A scan finds a service account with domain admin rights, a password set in 2017 and no recorded owner. What is the BEST first step?",
+    "opts": [
+      [
+        "A",
+        "Delete it immediately"
+      ],
+      [
+        "B",
+        "Identify its owner and dependencies, then reduce its rights and move its secret to managed rotation"
+      ],
+      [
+        "C",
+        "Change its password and email the new one to the team"
+      ],
+      [
+        "D",
+        "Leave it, because it has not caused a problem"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 1,
+    "manager": "The manager follows \"assess, then act\": understand business impact first, then remove the risk in a controlled way.",
+    "obj": "5.5"
+  },
+  {
+    "num": 169,
+    "q": "Linux administrators share the root password. Which change BEST restores accountability?",
+    "opts": [
+      [
+        "A",
+        "Change the root password monthly"
+      ],
+      [
+        "B",
+        "Write the root password in a sealed envelope"
+      ],
+      [
+        "C",
+        "Disable logging to reduce noise"
+      ],
+      [
+        "D",
+        "Give each admin a named account with sudo rights for approved commands and central logging"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "manager": "Accountability needs unique identities. The manager removes shared privileged credentials from daily use and keeps a monitored break-glass path for emergencies.",
+    "obj": "5.5"
+  },
+  {
+    "num": 170,
+    "q": "Which protocol should a company choose to let a mobile app sign users in and obtain basic profile information using JSON tokens?",
+    "opts": [
+      [
+        "A",
+        "OpenID Connect"
+      ],
+      [
+        "B",
+        "RADIUS"
+      ],
+      [
+        "C",
+        "TACACS+"
+      ],
+      [
+        "D",
+        "Kerberos"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": -1,
+    "obj": "5.6"
+  },
+  {
+    "num": 171,
+    "q": "A developer proposes using an OAuth 2.0 access token alone as proof of who the user is. What is the BEST response?",
+    "opts": [
+      [
+        "A",
+        "Approve it, since access tokens identify users"
+      ],
+      [
+        "B",
+        "Use SAML for all mobile apps instead"
+      ],
+      [
+        "C",
+        "Use OpenID Connect and validate the ID token, because OAuth access tokens are for authorization"
+      ],
+      [
+        "D",
+        "Store the user's password in the app instead"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 1,
+    "manager": "The manager makes sure the team uses each standard for its intended purpose, because misuse of a protocol is a design flaw no later control can fully fix.",
+    "obj": "5.6"
+  },
+  {
+    "num": 172,
+    "q": "A network team must authorize and log each command administrators run on routers. Which protocol BEST supports this?",
+    "opts": [
+      [
+        "A",
+        "RADIUS"
+      ],
+      [
+        "B",
+        "SAML"
+      ],
+      [
+        "C",
+        "TACACS+"
+      ],
+      [
+        "D",
+        "OAuth 2.0"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": -1,
+    "manager": "The manager picks the protocol whose design matches the requirement: granular, accountable device administration.",
+    "obj": "5.6"
+  },
+  {
+    "num": 173,
+    "q": "Users in one office suddenly cannot authenticate to any domain service, though passwords are correct. The office's servers show a clock 12 minutes ahead. What is the MOST likely cause?",
+    "opts": [
+      [
+        "A",
+        "RADIUS accounting failure"
+      ],
+      [
+        "B",
+        "SAML certificate expiry"
+      ],
+      [
+        "C",
+        "Expired OAuth scopes"
+      ],
+      [
+        "D",
+        "Kerberos time skew beyond the allowed tolerance"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Identity and Access Management (IAM)",
+    "diff": 0,
+    "manager": "The manager looks for the simplest cause that fits all the facts before assuming an attack, and makes reliable time synchronization part of the identity infrastructure.",
+    "obj": "5.6"
+  },
+  {
+    "num": 174,
+    "q": "A company wants an assessment of its controls that its regulator will view as independent. Which approach BEST meets this need?",
+    "opts": [
+      [
+        "A",
+        "A self-assessment by the IT team"
+      ],
+      [
+        "B",
+        "A review by the security team that designed the controls"
+      ],
+      [
+        "C",
+        "An assessment by an outside firm engaged by the company"
+      ],
+      [
+        "D",
+        "A questionnaire sent to staff"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Assessment and Testing",
+    "diff": -1,
+    "manager": "The manager matches the level of independence to who will rely on the result. A regulator needs evidence from someone without a stake in the outcome.",
+    "obj": "6.1"
+  },
+  {
+    "num": 175,
+    "q": "A company runs workloads in a public cloud and wants to test them. What should the security manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Start scanning all provider IP ranges"
+      ],
+      [
+        "B",
+        "Review the provider's testing policy and the shared responsibility model to define scope"
+      ],
+      [
+        "C",
+        "Request access to the provider's hypervisors"
+      ],
+      [
+        "D",
+        "Wait for the provider's annual SOC report"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "Plan before acting: the manager confirms authority and scope first, because unauthorized testing creates legal and contractual risk.",
+    "obj": "6.1"
+  },
+  {
+    "num": 176,
+    "q": "An auditor checks a firewall control by reading the rule base, asking the administrator how changes are approved, and sending test traffic. Which statement is correct?",
+    "opts": [
+      [
+        "A",
+        "Only the test traffic counts as evidence"
+      ],
+      [
+        "B",
+        "Reading the rule base is the interview method"
+      ],
+      [
+        "C",
+        "The auditor used all three NIST assessment methods: examine, interview and test"
+      ],
+      [
+        "D",
+        "Asking the administrator is the test method"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "obj": "6.1"
+  },
+  {
+    "num": 177,
+    "q": "A hybrid organization's assessment plan covers its data centre and its cloud accounts separately. Which area is MOST likely to be missed?",
+    "opts": [
+      [
+        "A",
+        "Physical locks in the data centre"
+      ],
+      [
+        "B",
+        "Cloud storage encryption settings"
+      ],
+      [
+        "C",
+        "On-premises patch levels"
+      ],
+      [
+        "D",
+        "The connections, identity synchronization and data flows between environments"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Assessment and Testing",
+    "diff": 1,
+    "manager": "The manager looks for ownership gaps. Anything that sits between two scopes needs an explicit owner in the plan.",
+    "obj": "6.1"
+  },
+  {
+    "num": 178,
+    "q": "A vulnerability scanner reports that 40 servers have a critical flaw, but administrators say the patch was installed. What is the BEST next step?",
+    "opts": [
+      [
+        "A",
+        "Validate a sample of findings, for example with a credentialed scan or manual check"
+      ],
+      [
+        "B",
+        "Report all 40 as critical to the board"
+      ],
+      [
+        "C",
+        "Disable the scanner"
+      ],
+      [
+        "D",
+        "Rebuild all 40 servers"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "Assess before acting. The manager protects the credibility of security reporting by confirming facts first.",
+    "obj": "6.2"
+  },
+  {
+    "num": 179,
+    "q": "Which scan type gives the MOST accurate view of missing patches on internal servers?",
+    "opts": [
+      [
+        "A",
+        "Uncredentialed external scan"
+      ],
+      [
+        "B",
+        "Ping sweep"
+      ],
+      [
+        "C",
+        "Port scan from the internet"
+      ],
+      [
+        "D",
+        "Credentialed internal scan"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Assessment and Testing",
+    "diff": -1,
+    "manager": "The manager funds service accounts for the scanner and protects those credentials, because accurate data drives better patching decisions.",
+    "obj": "6.2"
+  },
+  {
+    "num": 180,
+    "q": "Two vulnerabilities are found: a CVSS 9.8 flaw on an isolated lab server and a CVSS 6.5 flaw on the public website that is listed as actively exploited. Which should be fixed FIRST?",
+    "opts": [
+      [
+        "A",
+        "The lab server, because its score is higher"
+      ],
+      [
+        "B",
+        "The public website flaw, because it is exposed and actively exploited"
+      ],
+      [
+        "C",
+        "Both at the next quarterly patch cycle"
+      ],
+      [
+        "D",
+        "Neither until a penetration test confirms them"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Assessment and Testing",
+    "diff": 1,
+    "manager": "The manager prioritizes by business risk, not by the biggest number on the report.",
+    "obj": "6.2"
+  },
+  {
+    "num": 181,
+    "q": "A penetration tester is halfway through an engagement and finds a route into a partner's network that is not in scope. What should the tester do?",
+    "opts": [
+      [
+        "A",
+        "Stop on that path and inform the client contact as the rules of engagement require"
+      ],
+      [
+        "B",
+        "Continue to prove the impact"
+      ],
+      [
+        "C",
+        "Quietly note it and move on"
+      ],
+      [
+        "D",
+        "Exploit it but delete the logs"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "obj": "6.2"
+  },
+  {
+    "num": 182,
+    "q": "Management wants to know whether the SOC would detect a skilled, stealthy attacker over several weeks. Which exercise BEST answers this?",
+    "opts": [
+      [
+        "A",
+        "An uncredentialed vulnerability scan"
+      ],
+      [
+        "B",
+        "A compliance check against the CIS Benchmark"
+      ],
+      [
+        "C",
+        "An unannounced, objective-based red team exercise"
+      ],
+      [
+        "D",
+        "A static code review"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "The manager chooses the test that answers the business question being asked: detection and response capability.",
+    "obj": "6.2"
+  },
+  {
+    "num": 183,
+    "q": "An online bank wants to know within minutes if the login and transfer functions stop working, even at 3 a.m. when few customers are online. What should it use?",
+    "opts": [
+      [
+        "A",
+        "Real user monitoring"
+      ],
+      [
+        "B",
+        "Monthly log review"
+      ],
+      [
+        "C",
+        "Annual penetration test"
+      ],
+      [
+        "D",
+        "Synthetic transactions"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Assessment and Testing",
+    "diff": -1,
+    "obj": "6.2"
+  },
+  {
+    "num": 184,
+    "q": "A development team tests that a customer cannot change the quantity of an order to a negative number to get a refund. What type of testing is this?",
+    "opts": [
+      [
+        "A",
+        "Misuse case testing"
+      ],
+      [
+        "B",
+        "Coverage analysis"
+      ],
+      [
+        "C",
+        "Regression testing"
+      ],
+      [
+        "D",
+        "Synthetic transaction monitoring"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Assessment and Testing",
+    "diff": -1,
+    "obj": "6.2"
+  },
+  {
+    "num": 185,
+    "q": "A team reports 95% code coverage and claims the application is therefore secure. What is the BEST response?",
+    "opts": [
+      [
+        "A",
+        "Agree, since coverage above 90% proves security"
+      ],
+      [
+        "B",
+        "Explain that coverage shows what was exercised, not that security flaws were found; add security-focused tests"
+      ],
+      [
+        "C",
+        "Ask for 100% coverage before release"
+      ],
+      [
+        "D",
+        "Drop coverage measurement"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Assessment and Testing",
+    "diff": 1,
+    "manager": "The manager challenges a metric when it is used to claim more than it measures.",
+    "obj": "6.2"
+  },
+  {
+    "num": 186,
+    "q": "An API returns another customer's invoice when the invoice number in the request is changed. Which test would MOST likely have caught this?",
+    "opts": [
+      [
+        "A",
+        "A network port scan"
+      ],
+      [
+        "B",
+        "A backup restore test"
+      ],
+      [
+        "C",
+        "API interface testing of authorization on each object"
+      ],
+      [
+        "D",
+        "A Fagan inspection of the user manual"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "APIs now carry most business data. The manager makes sure the test strategy covers them explicitly, not just the user interface.",
+    "obj": "6.2"
+  },
+  {
+    "num": 187,
+    "q": "A security manager wants continuous evidence that endpoint and email controls still block common attacker techniques after every change. Which approach fits BEST?",
+    "opts": [
+      [
+        "A",
+        "Breach and attack simulation"
+      ],
+      [
+        "B",
+        "A yearly external audit"
+      ],
+      [
+        "C",
+        "A SOC 3 report"
+      ],
+      [
+        "D",
+        "A tabletop exercise"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "The manager wants assurance that keeps pace with change, so chooses automated validation over point-in-time evidence.",
+    "obj": "6.2"
+  },
+  {
+    "num": 188,
+    "q": "The account management report shows 120 active accounts with no matching person in the HR system. What does this indicate MOST directly?",
+    "opts": [
+      [
+        "A",
+        "Weak password policy"
+      ],
+      [
+        "B",
+        "Failed backups"
+      ],
+      [
+        "C",
+        "Low training completion"
+      ],
+      [
+        "D",
+        "A breakdown in the deprovisioning process"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "The manager treats the number as a symptom and fixes the leaver process, linking HR events to account disablement, rather than only cleaning up the list.",
+    "obj": "6.3"
+  },
+  {
+    "num": 189,
+    "q": "Which of these is a key risk indicator?",
+    "opts": [
+      [
+        "A",
+        "Percentage of help-desk tickets closed in one day"
+      ],
+      [
+        "B",
+        "Number of critical vulnerabilities on internet-facing systems past their fix deadline"
+      ],
+      [
+        "C",
+        "Number of awareness sessions delivered"
+      ],
+      [
+        "D",
+        "Firewall uptime last month"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Assessment and Testing",
+    "diff": -1,
+    "obj": "6.3"
+  },
+  {
+    "num": 190,
+    "q": "Backup job reports have shown 100% success for a year, but no restore has been attempted. What should the security manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Report backups as fully effective"
+      ],
+      [
+        "B",
+        "Buy a second backup product"
+      ],
+      [
+        "C",
+        "Schedule a test restore of critical systems and verify integrity and timing"
+      ],
+      [
+        "D",
+        "Increase backup frequency"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "The manager measures outcomes, not activity: the business needs recovery, not backup jobs.",
+    "obj": "6.3"
+  },
+  {
+    "num": 191,
+    "q": "Which evidence BEST demonstrates management review and approval of the security program?",
+    "opts": [
+      [
+        "A",
+        "Signed minutes of a steering committee reviewing risks and approving decisions"
+      ],
+      [
+        "B",
+        "A firewall log"
+      ],
+      [
+        "C",
+        "A list of installed patches"
+      ],
+      [
+        "D",
+        "An inventory of laptops"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Assessment and Testing",
+    "diff": -1,
+    "manager": "Governance evidence shows that leaders saw the results and made accountable decisions; technical records cannot show that.",
+    "obj": "6.3"
+  },
+  {
+    "num": 192,
+    "q": "The last DR test met its recovery time objective, but three corrective actions from the test are still open after nine months. Which data point should be reported to leadership MOST prominently?",
+    "opts": [
+      [
+        "A",
+        "The test date"
+      ],
+      [
+        "B",
+        "The number of participants"
+      ],
+      [
+        "C",
+        "The length of the test plan"
+      ],
+      [
+        "D",
+        "The open corrective actions and their risk to future recovery"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Assessment and Testing",
+    "diff": 1,
+    "manager": "The manager highlights the information that requires a leadership decision or resources, not the comforting headline.",
+    "obj": "6.3"
+  },
+  {
+    "num": 193,
+    "q": "A penetration test report lists 180 findings. What should the security manager do FIRST before assigning work?",
+    "opts": [
+      [
+        "A",
+        "Assign all 180 to the infrastructure team"
+      ],
+      [
+        "B",
+        "Validate, de-duplicate and risk-rank the findings, looking for common root causes"
+      ],
+      [
+        "C",
+        "Ask for a second penetration test"
+      ],
+      [
+        "D",
+        "Accept the risk of all medium findings"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "The manager analyses before acting, so effort goes to the highest risks and root causes.",
+    "obj": "6.4"
+  },
+  {
+    "num": 194,
+    "q": "A system owner asks for an exception because a vendor application breaks if TLS 1.0 is disabled. Which response follows good exception handling?",
+    "opts": [
+      [
+        "A",
+        "Deny it without discussion"
+      ],
+      [
+        "B",
+        "Approve it permanently"
+      ],
+      [
+        "C",
+        "Let the system owner approve it himself"
+      ],
+      [
+        "D",
+        "Document the risk, add compensating controls, get approval from the appropriate risk owner, and set an expiry date"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "obj": "6.4"
+  },
+  {
+    "num": 195,
+    "q": "A researcher finds a serious flaw in a widely used product. The vendor has not responded for two weeks. What is the MOST responsible next step?",
+    "opts": [
+      [
+        "A",
+        "Publish full exploit code immediately"
+      ],
+      [
+        "B",
+        "Sell the flaw to the highest bidder"
+      ],
+      [
+        "C",
+        "Escalate through a coordinator such as a national CERT and keep to a reasonable disclosure deadline"
+      ],
+      [
+        "D",
+        "Forget about it"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Assessment and Testing",
+    "diff": 1,
+    "manager": "The manager follows the ISC2 Code of Ethics: protect society and act honorably, which means pressing for a fix without harming users.",
+    "obj": "6.4"
+  },
+  {
+    "num": 196,
+    "q": "After remediation, how should the security team confirm that a critical finding is closed?",
+    "opts": [
+      [
+        "A",
+        "Retest the specific finding and record the evidence"
+      ],
+      [
+        "B",
+        "Accept the owner's email saying it is fixed"
+      ],
+      [
+        "C",
+        "Wait for next year's test"
+      ],
+      [
+        "D",
+        "Remove it from the report"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Assessment and Testing",
+    "diff": -1,
+    "obj": "6.4"
+  },
+  {
+    "num": 197,
+    "q": "The board receives the annual penetration test report. Which section will be MOST useful to them?",
+    "opts": [
+      [
+        "A",
+        "The full list of open ports"
+      ],
+      [
+        "B",
+        "An executive summary of business risk, trends and decisions needed"
+      ],
+      [
+        "C",
+        "Raw exploit output"
+      ],
+      [
+        "D",
+        "The tool versions used"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "The manager translates technical results into business risk so leaders can make decisions.",
+    "obj": "6.4"
+  },
+  {
+    "num": 198,
+    "q": "A company must choose which assurance report to request from a payroll processor so that its own financial statement auditor can rely on it. Which report is MOST appropriate?",
+    "opts": [
+      [
+        "A",
+        "SOC 3"
+      ],
+      [
+        "B",
+        "SOC 2 Type I"
+      ],
+      [
+        "C",
+        "ISO/IEC 27001 certificate"
+      ],
+      [
+        "D",
+        "SOC 1 Type II"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "The manager asks who will rely on the report and for what, then picks the report designed for that purpose.",
+    "obj": "6.5"
+  },
+  {
+    "num": 199,
+    "q": "A cloud provider refuses a customer's request for an on-site audit. What is the BEST way for the customer to gain assurance?",
+    "opts": [
+      [
+        "A",
+        "Terminate the contract immediately"
+      ],
+      [
+        "B",
+        "Ignore the gap"
+      ],
+      [
+        "C",
+        "Review the provider's independent attestations such as a SOC 2 Type II and ISO/IEC 27001 certificate, and audit its own cloud configuration"
+      ],
+      [
+        "D",
+        "Run an unauthorized penetration test of the provider"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Assessment and Testing",
+    "diff": 0,
+    "manager": "The manager uses the assurance that is realistically available and covers the customer's own part of the shared responsibility model.",
+    "obj": "6.5"
+  },
+  {
+    "num": 200,
+    "q": "A SOC 2 Type II report from a key supplier shows an unqualified opinion, but notes that the data centre hosting company is carved out. What should the security manager conclude?",
+    "opts": [
+      [
+        "A",
+        "The data centre hosting controls are not covered; obtain separate assurance for that subservice organization"
+      ],
+      [
+        "B",
+        "The report covers everything, so no further action is needed"
+      ],
+      [
+        "C",
+        "The report is invalid"
+      ],
+      [
+        "D",
+        "The supplier failed the audit"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Assessment and Testing",
+    "diff": 1,
+    "manager": "The manager reads the scope, not just the opinion, and closes any assurance gaps across the supply chain.",
+    "obj": "6.5"
+  },
+  {
+    "num": 201,
+    "q": "The internal audit team reports to the CIO and has been asked to audit the CIO's IT change management process. What is the PRIMARY concern?",
+    "opts": [
+      [
+        "A",
+        "Audit cost"
+      ],
+      [
+        "B",
+        "Lack of auditor independence"
+      ],
+      [
+        "C",
+        "The audit period"
+      ],
+      [
+        "D",
+        "The sampling method"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Assessment and Testing",
+    "diff": 1,
+    "manager": "The manager knows assurance is only as good as its independence and escalates so internal audit reports to the audit committee.",
+    "obj": "6.5"
+  },
+  {
+    "num": 202,
+    "q": "An employee is suspected of using a company laptop to run a personal business during work hours, against the acceptable use policy. No law appears to have been broken. Which type of investigation is this?",
+    "opts": [
+      [
+        "A",
+        "Criminal investigation"
+      ],
+      [
+        "B",
+        "Administrative investigation"
+      ],
+      [
+        "C",
+        "Regulatory investigation"
+      ],
+      [
+        "D",
+        "Civil investigation"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.1"
+  },
+  {
+    "num": 203,
+    "q": "While fixing a printer driver, a technician finds spreadsheets on a finance manager's PC that suggest payments to a fake vendor. What should the security manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Confront the finance manager to get an explanation"
+      ],
+      [
+        "B",
+        "Ask the technician to copy the spreadsheets to a USB drive for review"
+      ],
+      [
+        "C",
+        "Secure the system and involve legal and HR before anything else is touched"
+      ],
+      [
+        "D",
+        "Disable the finance manager's account and wipe the PC"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Assess before you act. Evidence preservation and legal advice come before interviews or technical fixes, because early mistakes cannot be undone.",
+    "obj": "7.1"
+  },
+  {
+    "num": 204,
+    "q": "A responder arrives at a running server that is believed to be compromised. Following the order of volatility, which should be collected first?",
+    "opts": [
+      [
+        "A",
+        "Contents of RAM and running processes"
+      ],
+      [
+        "B",
+        "A copy of the system hard disk"
+      ],
+      [
+        "C",
+        "Backup tapes from last week"
+      ],
+      [
+        "D",
+        "The server rack layout diagram"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Operations",
+    "diff": -1,
+    "obj": "7.1"
+  },
+  {
+    "num": 205,
+    "q": "What is the main purpose of a chain of custody form?",
+    "opts": [
+      [
+        "A",
+        "To list the tools used in the analysis"
+      ],
+      [
+        "B",
+        "To record the cost of the investigation"
+      ],
+      [
+        "C",
+        "To give the suspect a copy of the evidence"
+      ],
+      [
+        "D",
+        "To show who controlled the evidence at every moment, so tampering can be ruled out"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": -1,
+    "obj": "7.1"
+  },
+  {
+    "num": 206,
+    "q": "A firewall log shows a VPN login from another country, and minutes later the HR system shows a large export by the same account. Separately, neither event triggered an alert. Which capability would link them?",
+    "opts": [
+      [
+        "A",
+        "A host-based firewall"
+      ],
+      [
+        "B",
+        "Full-disk encryption"
+      ],
+      [
+        "C",
+        "SIEM correlation rules"
+      ],
+      [
+        "D",
+        "A stateful packet filter"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.2"
+  },
+  {
+    "num": 207,
+    "q": "The SOC receives thousands of alerts a day, and analysts admit they close most without reading them. What is the BEST action for the security manager?",
+    "opts": [
+      [
+        "A",
+        "Tune rules and thresholds using asset context, and retire alerts that never lead to action"
+      ],
+      [
+        "B",
+        "Hire enough analysts to review every alert by hand"
+      ],
+      [
+        "C",
+        "Turn off the noisiest detection sources"
+      ],
+      [
+        "D",
+        "Buy a second SIEM to share the load"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Fix the process before buying more people or tools. The goal is alerts that lead to decisions, and tuning is the cheapest way to reach it.",
+    "obj": "7.2"
+  },
+  {
+    "num": 208,
+    "q": "An analyst sees a workstation sending thousands of DNS queries for long, random-looking subdomains of one unfamiliar domain. What is the most likely concern?",
+    "opts": [
+      [
+        "A",
+        "A misconfigured DHCP scope"
+      ],
+      [
+        "B",
+        "Normal software updates"
+      ],
+      [
+        "C",
+        "Expired TLS certificates"
+      ],
+      [
+        "D",
+        "Data exfiltration through DNS tunneling"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.2"
+  },
+  {
+    "num": 209,
+    "q": "Which activity is a hypothesis-driven search for attackers who may already be in the network, without waiting for an alert?",
+    "opts": [
+      [
+        "A",
+        "Vulnerability scanning"
+      ],
+      [
+        "B",
+        "Threat hunting"
+      ],
+      [
+        "C",
+        "Penetration testing"
+      ],
+      [
+        "D",
+        "Log rotation"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Operations",
+    "diff": -1,
+    "obj": "7.2"
+  },
+  {
+    "num": 210,
+    "q": "An organization wants to know within hours when any server is changed from its approved settings. Which approach meets this need?",
+    "opts": [
+      [
+        "A",
+        "Automated configuration monitoring that compares systems against the baseline"
+      ],
+      [
+        "B",
+        "An annual configuration audit"
+      ],
+      [
+        "C",
+        "A policy that tells administrators not to change settings"
+      ],
+      [
+        "D",
+        "Quarterly penetration tests"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.3"
+  },
+  {
+    "num": 211,
+    "q": "Audit finds that new servers are built by hand, so each one differs slightly and several miss hardening steps. What is the BEST long-term fix?",
+    "opts": [
+      [
+        "A",
+        "Give administrators a longer hardening checklist"
+      ],
+      [
+        "B",
+        "Run a vulnerability scan after each build"
+      ],
+      [
+        "C",
+        "Build all servers from an approved hardened image through automated provisioning"
+      ],
+      [
+        "D",
+        "Ask the auditor to sample fewer servers"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Prefer controls that make the right outcome the default. Automation and baselines remove human variation, which is cheaper than finding errors later.",
+    "obj": "7.3"
+  },
+  {
+    "num": 212,
+    "q": "An accounts payable clerk can create new vendors and also release payments to them. Which control would BEST reduce the fraud risk?",
+    "opts": [
+      [
+        "A",
+        "Job rotation"
+      ],
+      [
+        "B",
+        "Need-to-know"
+      ],
+      [
+        "C",
+        "Mandatory vacation"
+      ],
+      [
+        "D",
+        "Segregation of duties"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": 0,
+    "manager": "Fraud risk in a financial process is a people and process problem first. Split the duties so no one person can both create and pay a vendor; detective controls such as rotation come second.",
+    "obj": "7.4"
+  },
+  {
+    "num": 213,
+    "q": "Domain administrators read email and browse the web with the same accounts they use to manage servers. Which change would MOST reduce the risk?",
+    "opts": [
+      [
+        "A",
+        "Require longer passwords for administrators"
+      ],
+      [
+        "B",
+        "Give administrators separate privileged accounts, vaulted and granted just in time"
+      ],
+      [
+        "C",
+        "Train administrators to spot phishing"
+      ],
+      [
+        "D",
+        "Log administrator web browsing"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Reduce the blast radius. Privileged access management is a design control that removes the exposure, while training and logging only lower or record it.",
+    "obj": "7.4"
+  },
+  {
+    "num": 214,
+    "q": "Encrypted laptops with self-encrypting SSDs are being sold to a recycler. Which sanitization approach is most appropriate under NIST SP 800-88?",
+    "opts": [
+      [
+        "A",
+        "Purge using the drive's cryptographic erase"
+      ],
+      [
+        "B",
+        "Delete all files and empty the recycle bin"
+      ],
+      [
+        "C",
+        "Quick-format the drive"
+      ],
+      [
+        "D",
+        "Degauss the SSD"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.5"
+  },
+  {
+    "num": 215,
+    "q": "Which control protects payroll data while it is sent from the HR system to a cloud payroll provider?",
+    "opts": [
+      [
+        "A",
+        "Full-disk encryption on the HR server"
+      ],
+      [
+        "B",
+        "Database column encryption"
+      ],
+      [
+        "C",
+        "Data classification labels"
+      ],
+      [
+        "D",
+        "TLS on the connection"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": -1,
+    "obj": "7.5"
+  },
+  {
+    "num": 216,
+    "q": "Analysts confirm that malware on three workstations is beaconing to an external server. What should the incident team do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Reimage all three workstations"
+      ],
+      [
+        "B",
+        "Isolate the affected workstations from the network"
+      ],
+      [
+        "C",
+        "Write the lessons-learned report"
+      ],
+      [
+        "D",
+        "Notify all customers of a breach"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Operations",
+    "diff": 0,
+    "manager": "Stop the bleeding first. Containment protects the business while keeping options open for investigation and recovery.",
+    "obj": "7.6"
+  },
+  {
+    "num": 217,
+    "q": "After a ransomware attack, the operations team restores all servers from backup within a day. Two days later, the same ransomware returns. What step was MOST likely skipped?",
+    "opts": [
+      [
+        "A",
+        "Reporting to management"
+      ],
+      [
+        "B",
+        "Detection"
+      ],
+      [
+        "C",
+        "Lessons learned"
+      ],
+      [
+        "D",
+        "Remediation of the root cause, such as the entry point and stolen credentials"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Recovery without remediation is only a pause. A manager makes sure the root cause is found and fixed before declaring the incident over.",
+    "obj": "7.6"
+  },
+  {
+    "num": 218,
+    "q": "During an incident, responders suspect the attacker can read company email. Which is the PRIMARY way the team should coordinate?",
+    "opts": [
+      [
+        "A",
+        "Encrypted email on the corporate server"
+      ],
+      [
+        "B",
+        "The corporate chat tool"
+      ],
+      [
+        "C",
+        "A pre-arranged out-of-band channel, such as phones or a separate messaging service"
+      ],
+      [
+        "D",
+        "A shared folder on the file server"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Operations",
+    "diff": 0,
+    "manager": "Assume the attacker can see what you do on compromised systems. Planning out-of-band communications before an incident protects the response itself.",
+    "obj": "7.6"
+  },
+  {
+    "num": 219,
+    "q": "A company must block known exploit traffic automatically to an internal web server with no analyst action. Which device should be deployed?",
+    "opts": [
+      [
+        "A",
+        "A network IDS on a SPAN port"
+      ],
+      [
+        "B",
+        "An inline IPS"
+      ],
+      [
+        "C",
+        "A honeypot"
+      ],
+      [
+        "D",
+        "A SIEM"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Operations",
+    "diff": -1,
+    "obj": "7.7"
+  },
+  {
+    "num": 220,
+    "q": "Public kiosks in a hospital lobby keep getting infected because visitors run programs from USB drives. Which control is BEST?",
+    "opts": [
+      [
+        "A",
+        "Application allow listing so only approved programs can run"
+      ],
+      [
+        "B",
+        "Daily signature updates for anti-malware"
+      ],
+      [
+        "C",
+        "A deny list of known malicious programs"
+      ],
+      [
+        "D",
+        "Weekly reimaging of the kiosks"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Match the control to the system: a kiosk does one job, so default-deny is practical and removes the risk instead of chasing it.",
+    "obj": "7.7"
+  },
+  {
+    "num": 221,
+    "q": "A security team plans a honeypot that publicly invites visitors to download free hacked software, in order to catch and prosecute them. What is the main problem with this plan?",
+    "opts": [
+      [
+        "A",
+        "Honeypots must be placed inside the firewall"
+      ],
+      [
+        "B",
+        "Honeypots cannot log activity"
+      ],
+      [
+        "C",
+        "Honeypots are only allowed in government networks"
+      ],
+      [
+        "D",
+        "It may be entrapment, which can make evidence unusable and create legal risk"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.7"
+  },
+  {
+    "num": 222,
+    "q": "Analysts spend most of their time copying indicators from alerts into threat intelligence lookups and then into firewall block lists. Which technology best addresses this?",
+    "opts": [
+      [
+        "A",
+        "A web application firewall"
+      ],
+      [
+        "B",
+        "A data loss prevention system"
+      ],
+      [
+        "C",
+        "SOAR with automated playbooks"
+      ],
+      [
+        "D",
+        "A new honeynet"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.7"
+  },
+  {
+    "num": 223,
+    "q": "A critical vulnerability in the company's internet-facing VPN appliance has just been added to the CISA KEV catalog. The vendor patch needs a reboot that the business does not want during peak season. What should the security manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Wait for the next quarterly maintenance window"
+      ],
+      [
+        "B",
+        "Remove the vulnerability from the scan report"
+      ],
+      [
+        "C",
+        "Ask the vendor to confirm the vulnerability is real"
+      ],
+      [
+        "D",
+        "Present the risk to the business owner and propose an emergency change or immediate compensating controls"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Risk decisions belong to the business owner, but the security manager must frame them clearly and quickly. Known exploitation on an exposed system calls for emergency action or documented acceptance, not silence.",
+    "obj": "7.8"
+  },
+  {
+    "num": 224,
+    "q": "Which step in a patch management process confirms that the vulnerability is actually gone?",
+    "opts": [
+      [
+        "A",
+        "Testing the patch on a lab system"
+      ],
+      [
+        "B",
+        "Approving the change"
+      ],
+      [
+        "C",
+        "Downloading the patch from the vendor"
+      ],
+      [
+        "D",
+        "Rescanning the systems after deployment"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.8"
+  },
+  {
+    "num": 225,
+    "q": "At 2 a.m. an engineer applies an urgent firewall fix to stop an active attack, using the emergency change procedure. What must happen afterwards?",
+    "opts": [
+      [
+        "A",
+        "The change is documented and reviewed by the change board"
+      ],
+      [
+        "B",
+        "Nothing, because emergency changes are exempt"
+      ],
+      [
+        "C",
+        "The change is reversed at once"
+      ],
+      [
+        "D",
+        "The engineer is disciplined for bypassing the process"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.9"
+  },
+  {
+    "num": 226,
+    "q": "A configuration scan finds that a database server has a new open port that matches no approved change. What is the BEST response?",
+    "opts": [
+      [
+        "A",
+        "Leave it, because the server still works"
+      ],
+      [
+        "B",
+        "Investigate the change as a possible incident, and restore the baseline through change control"
+      ],
+      [
+        "C",
+        "Update the baseline to include the new port"
+      ],
+      [
+        "D",
+        "Shut down the database immediately"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Investigate before you act, and keep the process in charge. An unexplained change is both a security signal and a governance failure.",
+    "obj": "7.9"
+  },
+  {
+    "num": 227,
+    "q": "Attackers who stole a backup administrator's password deleted the company's online backups before encrypting servers. Which control would have BEST prevented the loss of backups?",
+    "opts": [
+      [
+        "A",
+        "More frequent full backups"
+      ],
+      [
+        "B",
+        "Faster backup network links"
+      ],
+      [
+        "C",
+        "Immutable backups with a locked retention period"
+      ],
+      [
+        "D",
+        "Compressed backups"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Operations",
+    "diff": 0,
+    "manager": "Assume administrator credentials can be stolen. Protect the last line of defense with a control that even a privileged insider or attacker cannot undo.",
+    "obj": "7.10"
+  },
+  {
+    "num": 228,
+    "q": "The BIA sets a 4-hour RTO for online ordering. Management wants the lowest-cost option that still meets it. Which is MOST appropriate?",
+    "opts": [
+      [
+        "A",
+        "Cold site"
+      ],
+      [
+        "B",
+        "Reciprocal agreement with a supplier"
+      ],
+      [
+        "C",
+        "Mobile site delivered on request"
+      ],
+      [
+        "D",
+        "Hot site or an equivalent active standby environment"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "The business sets the requirement; the cheapest option that meets it wins. An option that misses the RTO is not cheaper, it is a failure.",
+    "obj": "7.10"
+  },
+  {
+    "num": 229,
+    "q": "Which approach keeps a service running without interruption when one disk in a server fails?",
+    "opts": [
+      [
+        "A",
+        "RAID 1 mirroring"
+      ],
+      [
+        "B",
+        "RAID 0 striping"
+      ],
+      [
+        "C",
+        "Weekly full backups"
+      ],
+      [
+        "D",
+        "A cold site"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Operations",
+    "diff": -1,
+    "obj": "7.10"
+  },
+  {
+    "num": 230,
+    "q": "After a flood, operations ran at the alternate site. The primary site is now rebuilt. Which functions should move back first?",
+    "opts": [
+      [
+        "A",
+        "The most critical functions"
+      ],
+      [
+        "B",
+        "The least critical functions"
+      ],
+      [
+        "C",
+        "All functions at the same moment"
+      ],
+      [
+        "D",
+        "Whichever functions the IT team prefers"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Operations",
+    "diff": -1,
+    "obj": "7.11"
+  },
+  {
+    "num": 231,
+    "q": "A router has an MTBF of 4,950 hours and an MTTR of 50 hours. What is its approximate availability?",
+    "opts": [
+      [
+        "A",
+        "90%"
+      ],
+      [
+        "B",
+        "95%"
+      ],
+      [
+        "C",
+        "99%"
+      ],
+      [
+        "D",
+        "99.9%"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.11"
+  },
+  {
+    "num": 232,
+    "q": "The BIA states that the claims process can be down for at most 48 hours (MTD). Restoring the system takes 36 hours and verifying data and resuming work takes another 18 hours. What should the security manager conclude?",
+    "opts": [
+      [
+        "A",
+        "The plan does not meet the MTD and recovery must be faster"
+      ],
+      [
+        "B",
+        "The plan meets the MTD because 36 hours is less than 48"
+      ],
+      [
+        "C",
+        "The MTD should be raised to 54 hours to fit the plan"
+      ],
+      [
+        "D",
+        "Work recovery time is not part of the calculation"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Operations",
+    "diff": 1,
+    "obj": "7.11"
+  },
+  {
+    "num": 233,
+    "q": "During a DR test, the recovery team brings up critical systems at the alternate site and processes real transactions there, while the primary site continues normal production. Which test is this?",
+    "opts": [
+      [
+        "A",
+        "Full interruption"
+      ],
+      [
+        "B",
+        "Simulation"
+      ],
+      [
+        "C",
+        "Walkthrough"
+      ],
+      [
+        "D",
+        "Parallel"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": -1,
+    "obj": "7.12"
+  },
+  {
+    "num": 234,
+    "q": "A newly written DR plan has never been tested. The CIO wants to prove it works with a full interruption test next month. What should the security manager recommend FIRST?",
+    "opts": [
+      [
+        "A",
+        "Proceed with the full interruption test as planned"
+      ],
+      [
+        "B",
+        "Skip testing and rely on the vendor's assurance"
+      ],
+      [
+        "C",
+        "Start with a read-through and tabletop, then progress to more realistic tests"
+      ],
+      [
+        "D",
+        "Run a parallel test without telling the business"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Protect the business while improving confidence step by step. A failed full interruption test can become a real disaster.",
+    "obj": "7.12"
+  },
+  {
+    "num": 235,
+    "q": "Before a DR simulation exercise, what should the coordinator do about communications?",
+    "opts": [
+      [
+        "A",
+        "Keep the exercise secret to make it realistic"
+      ],
+      [
+        "B",
+        "Inform stakeholders, mark all messages as an exercise and report test status during the event"
+      ],
+      [
+        "C",
+        "Tell only the IT team"
+      ],
+      [
+        "D",
+        "Use the real emergency broadcast without any label"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.12"
+  },
+  {
+    "num": 236,
+    "q": "Which exercise has participants carry out their actual duties in a simulated environment, rather than only discussing them?",
+    "opts": [
+      [
+        "A",
+        "Functional exercise"
+      ],
+      [
+        "B",
+        "Tabletop exercise"
+      ],
+      [
+        "C",
+        "Read-through"
+      ],
+      [
+        "D",
+        "Plan approval meeting"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.13"
+  },
+  {
+    "num": 237,
+    "q": "The IT department has written a detailed business continuity plan, but business unit leaders have never reviewed it. What is the PRIMARY problem?",
+    "opts": [
+      [
+        "A",
+        "The plan is too detailed"
+      ],
+      [
+        "B",
+        "The plan lacks senior management ownership and business input"
+      ],
+      [
+        "C",
+        "The plan should have been written by auditors"
+      ],
+      [
+        "D",
+        "The plan does not use a hot site"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Continuity serves business goals. A security or IT-led plan without business ownership will protect the wrong things.",
+    "obj": "7.13"
+  },
+  {
+    "num": 238,
+    "q": "A data center has electronic locks on its emergency exit doors. What should happen to these locks during a power failure?",
+    "opts": [
+      [
+        "A",
+        "Stay locked to protect equipment"
+      ],
+      [
+        "B",
+        "Lock and sound an alarm"
+      ],
+      [
+        "C",
+        "Require a badge and a PIN"
+      ],
+      [
+        "D",
+        "Unlock (fail-safe) so people can leave"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security Operations",
+    "diff": 0,
+    "obj": "7.14"
+  },
+  {
+    "num": 239,
+    "q": "Employees often hold the secure door open for colleagues who forgot their badges. Which physical control BEST stops this?",
+    "opts": [
+      [
+        "A",
+        "More CCTV cameras"
+      ],
+      [
+        "B",
+        "Brighter lighting"
+      ],
+      [
+        "C",
+        "An access control vestibule (mantrap)"
+      ],
+      [
+        "D",
+        "A taller perimeter fence"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Operations",
+    "diff": -1,
+    "manager": "When people keep bypassing a control out of courtesy, a design control that physically enforces one person per badge works better than more monitoring.",
+    "obj": "7.14"
+  },
+  {
+    "num": 240,
+    "q": "Several users approved unexpected MFA push prompts after receiving dozens of them in a row. Which technical change would BEST reduce this risk?",
+    "opts": [
+      [
+        "A",
+        "Number matching or phishing-resistant MFA such as FIDO2 keys"
+      ],
+      [
+        "B",
+        "Longer password expiry periods"
+      ],
+      [
+        "C",
+        "Allowing SMS codes as a backup"
+      ],
+      [
+        "D",
+        "Disabling MFA for remote users"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security Operations",
+    "diff": 0,
+    "manager": "Training helps, but a technical fix that removes the easy mistake is stronger. Prefer phishing-resistant MFA where the business can support it.",
+    "obj": "7.15"
+  },
+  {
+    "num": 241,
+    "q": "An engineer will travel to a country known for state-sponsored industrial espionage and may face device inspection at the border. What is the BEST approach?",
+    "opts": [
+      [
+        "A",
+        "Let the engineer take the usual laptop with full VPN access"
+      ],
+      [
+        "B",
+        "Tell the engineer to avoid using any device during the trip"
+      ],
+      [
+        "C",
+        "Issue a clean loaner device with only needed data, encryption and a briefing, and inspect it on return"
+      ],
+      [
+        "D",
+        "Cancel all international travel"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security Operations",
+    "diff": 1,
+    "manager": "Enable the business while reducing exposure. Limit what travels, protect it, and verify it on return.",
+    "obj": "7.15"
+  },
+  {
+    "num": 242,
+    "q": "A company is starting a new customer portal using Scrum. Where should the security manager ensure security requirements are captured FIRST?",
+    "opts": [
+      [
+        "A",
+        "In a penetration test scheduled after the final sprint"
+      ],
+      [
+        "B",
+        "In the product backlog as security stories and in the team's definition of done"
+      ],
+      [
+        "C",
+        "In the incident response plan"
+      ],
+      [
+        "D",
+        "In a separate security document kept by the security team"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Put security where the team already plans its work. Integration beats inspection.",
+    "obj": "8.1"
+  },
+  {
+    "num": 243,
+    "q": "A defense contractor is building a complex weapons-control system with high technical risk and evolving requirements. Which development model is MOST appropriate?",
+    "opts": [
+      [
+        "A",
+        "Waterfall with a single test phase at the end"
+      ],
+      [
+        "B",
+        "Code and fix"
+      ],
+      [
+        "C",
+        "Spiral, with risk analysis and prototyping in each iteration"
+      ],
+      [
+        "D",
+        "Big bang integration"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Choose the process that fits the risk profile. High uncertainty calls for risk-driven iteration.",
+    "obj": "8.1"
+  },
+  {
+    "num": 244,
+    "q": "An organization assesses its software security program and finds that processes are documented and standard across teams, but not yet measured quantitatively. Which CMM level does this describe?",
+    "opts": [
+      [
+        "A",
+        "Repeatable"
+      ],
+      [
+        "B",
+        "Initial"
+      ],
+      [
+        "C",
+        "Managed"
+      ],
+      [
+        "D",
+        "Defined"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Software Development Security",
+    "diff": -1,
+    "obj": "8.1"
+  },
+  {
+    "num": 245,
+    "q": "A CISO wants a framework that tells the organization what software security activities to add next, with levels for each practice. Which is the BEST fit?",
+    "opts": [
+      [
+        "A",
+        "OWASP SAMM"
+      ],
+      [
+        "B",
+        "BSIMM"
+      ],
+      [
+        "C",
+        "OWASP Top 10"
+      ],
+      [
+        "D",
+        "CVSS"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Use a maturity model to set realistic, risk-based targets and to report progress in business terms.",
+    "obj": "8.1"
+  },
+  {
+    "num": 246,
+    "q": "A critical vulnerability is being actively exploited in a customer-facing application. The next change advisory board meeting is in five days. What is the BEST course of action?",
+    "opts": [
+      [
+        "A",
+        "Wait for the CAB to avoid breaking change policy"
+      ],
+      [
+        "B",
+        "Let the developer deploy the fix directly with no record"
+      ],
+      [
+        "C",
+        "Take the application offline permanently"
+      ],
+      [
+        "D",
+        "Use the emergency change process: get expedited authorization, deploy the tested fix, document it and review it afterward"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Software Development Security",
+    "diff": 1,
+    "manager": "Process should serve the business. Use the emergency path, but keep authorization and an audit trail.",
+    "obj": "8.1"
+  },
+  {
+    "num": 247,
+    "q": "Which practice BEST reflects \"shift left\" in a DevSecOps program?",
+    "opts": [
+      [
+        "A",
+        "Threat modeling during design and static analysis in the developer's IDE"
+      ],
+      [
+        "B",
+        "Adding more firewalls in production"
+      ],
+      [
+        "C",
+        "Running an annual penetration test only"
+      ],
+      [
+        "D",
+        "Extending log retention"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Software Development Security",
+    "diff": -1,
+    "manager": "Early defect discovery reduces cost and delay; invest in prevention close to the developer.",
+    "obj": "8.1"
+  },
+  {
+    "num": 248,
+    "q": "A new procurement rule requires suppliers to provide an SBOM with each software release. What is the PRIMARY benefit to the organization?",
+    "opts": [
+      [
+        "A",
+        "It proves the software has no vulnerabilities"
+      ],
+      [
+        "B",
+        "It replaces the need for contracts"
+      ],
+      [
+        "C",
+        "It allows rapid identification of products affected by newly disclosed component vulnerabilities"
+      ],
+      [
+        "D",
+        "It encrypts the delivered code"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Visibility enables fast, risk-based response. SBOMs turn a week of guessing into an hour of searching.",
+    "obj": "8.1"
+  },
+  {
+    "num": 249,
+    "q": "A program office forms a team for a new logistics system with developers, operators, end users, a security architect and a contracts specialist, all from project start. What is this team called?",
+    "opts": [
+      [
+        "A",
+        "Change advisory board"
+      ],
+      [
+        "B",
+        "Integrated Product Team"
+      ],
+      [
+        "C",
+        "Red team"
+      ],
+      [
+        "D",
+        "Computer incident response team"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Software Development Security",
+    "diff": -1,
+    "obj": "8.1"
+  },
+  {
+    "num": 250,
+    "q": "A company is starting a new network service that parses untrusted packets and will run for many years. Which language choice BEST reduces the risk of memory corruption vulnerabilities?",
+    "opts": [
+      [
+        "A",
+        "C, because it is fast and widely known"
+      ],
+      [
+        "B",
+        "Assembly, for full control"
+      ],
+      [
+        "C",
+        "C++ with a code review checklist"
+      ],
+      [
+        "D",
+        "A memory-safe language such as Rust or Go"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Remove risk by design where you can. Language choice is a long-term security decision for new code.",
+    "obj": "8.2"
+  },
+  {
+    "num": 251,
+    "q": "Attackers compromised a build server and inserted malicious code into a signed software update. Which control would MOST directly have reduced this risk?",
+    "opts": [
+      [
+        "A",
+        "Ephemeral, isolated build runners with least privilege, reviewed pipeline definitions and verified build provenance"
+      ],
+      [
+        "B",
+        "More SAST rules"
+      ],
+      [
+        "C",
+        "Longer passwords for end users"
+      ],
+      [
+        "D",
+        "A larger web application firewall rule set"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Software Development Security",
+    "diff": 1,
+    "manager": "Treat the pipeline as a production system with crown-jewel access. Protect integrity where code becomes product.",
+    "obj": "8.2"
+  },
+  {
+    "num": 252,
+    "q": "A developer accidentally pushes cloud access keys to a public code repository. What should be done FIRST?",
+    "opts": [
+      [
+        "A",
+        "Delete the commit and hope no one saw it"
+      ],
+      [
+        "B",
+        "Revoke and rotate the exposed keys immediately"
+      ],
+      [
+        "C",
+        "Make the repository private"
+      ],
+      [
+        "D",
+        "Send a reminder email to all developers"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Contain first: stop the active risk, then investigate use of the keys and fix the process (secret scanning, vaults).",
+    "obj": "8.2"
+  },
+  {
+    "num": 253,
+    "q": "Which testing approach is MOST appropriate for finding vulnerabilities in third-party libraries used by an application?",
+    "opts": [
+      [
+        "A",
+        "Dynamic application security testing"
+      ],
+      [
+        "B",
+        "Fuzzing the login page"
+      ],
+      [
+        "C",
+        "Software composition analysis"
+      ],
+      [
+        "D",
+        "User acceptance testing"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Software Development Security",
+    "diff": -1,
+    "manager": "Most application code is inherited from third parties, so visibility into components is a basic supply chain control.",
+    "obj": "8.2"
+  },
+  {
+    "num": 254,
+    "q": "A security team wants accurate findings with code locations and few false positives, using the functional tests QA already runs. Which tool BEST meets this need?",
+    "opts": [
+      [
+        "A",
+        "Interactive application security testing"
+      ],
+      [
+        "B",
+        "Static application security testing"
+      ],
+      [
+        "C",
+        "Runtime application self-protection"
+      ],
+      [
+        "D",
+        "Network vulnerability scanning"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Reuse what the teams already do. Tools that fit the existing workflow and produce few false positives keep developer trust.",
+    "obj": "8.2"
+  },
+  {
+    "num": 255,
+    "q": "Which statement about SAST and DAST is correct?",
+    "opts": [
+      [
+        "A",
+        "DAST requires source code access"
+      ],
+      [
+        "B",
+        "SAST finds runtime configuration errors better than DAST"
+      ],
+      [
+        "C",
+        "Both can only run after release to production"
+      ],
+      [
+        "D",
+        "SAST can run early, before the application is deployable; DAST needs a running application"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Software Development Security",
+    "diff": -1,
+    "obj": "8.2"
+  },
+  {
+    "num": 256,
+    "q": "An organization uses software configuration management for all applications. During an incident, what does this MOST help the team do?",
+    "opts": [
+      [
+        "A",
+        "Determine exactly which version and configuration is deployed and roll back to a known-good baseline"
+      ],
+      [
+        "B",
+        "Encrypt the application database"
+      ],
+      [
+        "C",
+        "Block attackers at the firewall"
+      ],
+      [
+        "D",
+        "Replace the need for logging"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Know what is running. Configuration management turns incident recovery from guesswork into a controlled rollback.",
+    "obj": "8.2"
+  },
+  {
+    "num": 257,
+    "q": "An internal audit compares the production code release with the approved change records and finds three changes with no approval. What is the MOST important concern?",
+    "opts": [
+      [
+        "A",
+        "The changes may not follow coding style"
+      ],
+      [
+        "B",
+        "The release notes are incomplete"
+      ],
+      [
+        "C",
+        "Unauthorized changes break accountability and may hide malicious or untested code"
+      ],
+      [
+        "D",
+        "The audit took too long"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Change control is an integrity control. Investigate unexplained changes, then fix the process gap.",
+    "obj": "8.3"
+  },
+  {
+    "num": 258,
+    "q": "A SAST scan reports 400 findings, 12 rated critical by CVSS. Two of the critical findings are in an internal tool with no network exposure; a medium finding is in an internet-facing payment API. How should remediation be prioritized?",
+    "opts": [
+      [
+        "A",
+        "Strictly by CVSS score, highest first"
+      ],
+      [
+        "B",
+        "By the order the scanner listed them"
+      ],
+      [
+        "C",
+        "Only critical findings, ignoring all others"
+      ],
+      [
+        "D",
+        "By risk: combine severity with exposure and business impact, which may put the payment API finding ahead of internal ones"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Software Development Security",
+    "diff": 1,
+    "manager": "Prioritize by business risk, not tool output. Explain priorities in terms of exposure and impact.",
+    "obj": "8.3"
+  },
+  {
+    "num": 259,
+    "q": "Which log content is LEAST appropriate for an application security log?",
+    "opts": [
+      [
+        "A",
+        "Failed login attempts with username and source address"
+      ],
+      [
+        "B",
+        "Full passwords and session tokens"
+      ],
+      [
+        "C",
+        "Access control failures"
+      ],
+      [
+        "D",
+        "Administrative configuration changes"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Software Development Security",
+    "diff": -1,
+    "manager": "Logs are sensitive data too. Capture what supports detection and accountability, never secrets.",
+    "obj": "8.3"
+  },
+  {
+    "num": 260,
+    "q": "Leadership asks whether the secure development program is reducing risk. Which evidence is MOST convincing?",
+    "opts": [
+      [
+        "A",
+        "The number of security tools purchased"
+      ],
+      [
+        "B",
+        "The number of developers who attended a kickoff meeting"
+      ],
+      [
+        "C",
+        "The size of the security team"
+      ],
+      [
+        "D",
+        "Trends in time to remediate by severity and in recurrence of the same weakness classes"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Report outcomes that relate to risk. Inputs show effort; outcomes show effectiveness.",
+    "obj": "8.3"
+  },
+  {
+    "num": 261,
+    "q": "A company plans to adopt a SaaS human resources platform. Which security responsibility remains with the company?",
+    "opts": [
+      [
+        "A",
+        "Patching the provider's application servers"
+      ],
+      [
+        "B",
+        "Physical security of the provider's data center"
+      ],
+      [
+        "C",
+        "Managing who has access to the HR data and configuring the service securely"
+      ],
+      [
+        "D",
+        "Maintaining the provider's hypervisors"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Software Development Security",
+    "diff": -1,
+    "obj": "8.4"
+  },
+  {
+    "num": 262,
+    "q": "A business unit wants to use a small vendor's specialized trading application that is critical to revenue. The vendor has few customers. Which contract measure BEST protects the company if the vendor fails?",
+    "opts": [
+      [
+        "A",
+        "Source code escrow with defined release conditions"
+      ],
+      [
+        "B",
+        "A longer warranty period"
+      ],
+      [
+        "C",
+        "A discount on the license"
+      ],
+      [
+        "D",
+        "A larger number of user licenses"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Look at supplier viability as part of acquisition risk and plan the exit before you sign.",
+    "obj": "8.4"
+  },
+  {
+    "num": 263,
+    "q": "Developers want to use a popular open-source library. Which assessment is MOST important before approving it?",
+    "opts": [
+      [
+        "A",
+        "Whether the library has a professional logo"
+      ],
+      [
+        "B",
+        "Project health, known vulnerabilities, license obligations and its transitive dependencies"
+      ],
+      [
+        "C",
+        "The number of social media followers of its author"
+      ],
+      [
+        "D",
+        "Whether it is written in the same language as the rest of the code"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Open source is still supplier risk. Assess it with the same discipline as a commercial purchase.",
+    "obj": "8.4"
+  },
+  {
+    "num": 264,
+    "q": "A company acquires a COTS product for processing customer payments. It has no access to the source code. What is the BEST way to gain assurance about the product's security?",
+    "opts": [
+      [
+        "A",
+        "Trust the vendor's marketing materials"
+      ],
+      [
+        "B",
+        "Reverse engineer the product without permission"
+      ],
+      [
+        "C",
+        "Skip assessment because the product is widely used"
+      ],
+      [
+        "D",
+        "Review independent evaluations and certifications, the vendor's secure development and patch practices, request an SBOM, and test it in your environment"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Software Development Security",
+    "diff": 1,
+    "manager": "Assurance for acquired software comes from evidence and contracts, not trust. Combine supplier evidence with your own testing.",
+    "obj": "8.4"
+  },
+  {
+    "num": 265,
+    "q": "An organization moves an application from on-premises servers to a PaaS offering. Which task moves to the cloud provider?",
+    "opts": [
+      [
+        "A",
+        "Patching the underlying operating system and runtime"
+      ],
+      [
+        "B",
+        "Securing the application code"
+      ],
+      [
+        "C",
+        "Managing application user accounts"
+      ],
+      [
+        "D",
+        "Classifying the application data"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "obj": "8.4"
+  },
+  {
+    "num": 266,
+    "q": "A software supplier delivers a large release but refuses to provide an SBOM, citing intellectual property. The release will run a critical business process. What should the security manager do FIRST?",
+    "opts": [
+      [
+        "A",
+        "Reject the software outright"
+      ],
+      [
+        "B",
+        "Accept the release and move on"
+      ],
+      [
+        "C",
+        "Assess the risk, run SCA against the delivered binaries where the license allows, and escalate the SBOM requirement through procurement and contract terms"
+      ],
+      [
+        "D",
+        "Ask developers to rewrite the software in-house"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Software Development Security",
+    "diff": 1,
+    "manager": "Assess before you act, use contracts as the lever, and present the residual risk to the business owner for a decision.",
+    "obj": "8.4"
+  },
+  {
+    "num": 267,
+    "q": "A code review finds that a login form builds a database query by joining the username field directly into the SQL text. Which fix is BEST?",
+    "opts": [
+      [
+        "A",
+        "Hide database error messages from users"
+      ],
+      [
+        "B",
+        "Use parameterized queries (prepared statements)"
+      ],
+      [
+        "C",
+        "Add client-side JavaScript validation"
+      ],
+      [
+        "D",
+        "Encrypt the database"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Software Development Security",
+    "diff": -1,
+    "manager": "Fix the root cause in code rather than layering cosmetic controls around it, then add the pattern to the coding standard.",
+    "obj": "8.5"
+  },
+  {
+    "num": 268,
+    "q": "Which coding practice MOST directly prevents a time of check to time of use (TOCTOU) vulnerability?",
+    "opts": [
+      [
+        "A",
+        "Making the check and the use a single atomic operation, or locking the resource between them"
+      ],
+      [
+        "B",
+        "Adding more logging"
+      ],
+      [
+        "C",
+        "Using longer variable names"
+      ],
+      [
+        "D",
+        "Encoding all output"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Software Development Security",
+    "diff": 1,
+    "manager": "Prevent rather than detect where the fix is simple and reliable; ask developers to remove the window of opportunity.",
+    "obj": "8.5"
+  },
+  {
+    "num": 269,
+    "q": "An API lets mobile users fetch invoices by ID. Testers can read any customer's invoice by changing the ID. Which control MOST directly fixes this?",
+    "opts": [
+      [
+        "A",
+        "Adding rate limiting"
+      ],
+      [
+        "B",
+        "Requiring TLS 1.3"
+      ],
+      [
+        "C",
+        "Server-side authorization checks that the caller owns each requested object"
+      ],
+      [
+        "D",
+        "Obfuscating the mobile app"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Software Development Security",
+    "diff": 0,
+    "manager": "Fix the root cause on the server. Client-side and perimeter measures only delay the attacker.",
+    "obj": "8.5"
+  },
+  {
+    "num": 270,
+    "q": "An organization moves firewall and segmentation rules into version-controlled policy files deployed automatically to its cloud and SDN controllers. Which risk becomes MOST important to manage?",
+    "opts": [
+      [
+        "A",
+        "Increased paperwork"
+      ],
+      [
+        "B",
+        "Loss of the ability to audit changes"
+      ],
+      [
+        "C",
+        "Slower deployment of rules"
+      ],
+      [
+        "D",
+        "A single faulty or malicious policy change being replicated everywhere, and compromise of the control plane"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Software Development Security",
+    "diff": 1,
+    "manager": "Automation multiplies both good and bad changes. Protect the control plane and require review and testing of policy code.",
+    "obj": "8.5"
+  },
+  {
+    "num": 271,
+    "q": "Which practice is the MOST effective way to make a secure coding standard stick across many development teams?",
+    "opts": [
+      [
+        "A",
+        "Email the standard once a year"
+      ],
+      [
+        "B",
+        "Train developers on it and enforce it with IDE and pipeline checks plus code review"
+      ],
+      [
+        "C",
+        "Keep it confidential within the security team"
+      ],
+      [
+        "D",
+        "Rely on the annual penetration test to find violations"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Software Development Security",
+    "diff": 1,
+    "manager": "Combine people, process and tools: training, enforcement in the workflow and review.",
+    "obj": "8.5"
+  }
+]

@@ -1,0 +1,2851 @@
+{
+ "2": {
+  "action": "change",
+  "key": "B",
+  "correct": "An application's audit capability is only as good as what its records capture. If audit records do not contain enough information (who acted, what was done, when, where, and the outcome), events cannot be reconstructed and accountability fails no matter how long the logs are kept. NIST SP 800-53 control AU-3 (Content of Audit Records) makes record content the core requirement of auditing.",
+  "wrong": {
+   "A": "Investigation procedures belong to incident response and use audit data; they do not measure the application's audit capability.",
+   "C": "Storage capacity matters for retention, but ample storage of records that lack the needed detail still yields useless audit data.",
+   "D": "Planning for audit failure is a contingency measure, secondary to whether the records are meaningful in the first place."
+  },
+  "manager": "Assess the value of the evidence before its plumbing: records that cannot support accountability make every other audit investment worthless.",
+  "reason": "Record content (AU-3) is the essence of audit capability; community 71% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+   "https://csrc.nist.gov/pubs/sp/800/92/final"
+  ]
+ },
+ "5": {
+  "action": "keep",
+  "key": "A",
+  "correct": "WPA2-Enterprise uses IEEE 802.1X with the Extensible Authentication Protocol (EAP) to authenticate each user against a central server, giving far higher assurance than a shared passphrase. EAP is the only option that is part of the WPA2 framework; data confidentiality itself is provided by AES-CCMP, which is not offered here.",
+  "wrong": {
+   "B": "IPsec is a network-layer VPN protocol suite and is not part of WPA2.",
+   "C": "SSL is a transport-layer protocol for application sessions, not the wireless link layer.",
+   "D": "SSH secures remote shell and file transfer sessions and has no role in WPA2."
+  },
+  "reason": "Only WPA2-related option; AES-CCMP not offered, but EAP (802.1X) is defensible as the assurance mechanism; community 100% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/97/final",
+   "https://www.rfc-editor.org/rfc/rfc3748"
+  ]
+ },
+ "13": {
+  "action": "change",
+  "key": "B",
+  "correct": "Change management requires that a change be requested, reviewed, approved, tested, implemented and documented. Testing the change, including user acceptance testing, before it is implemented in production is a standard step that confirms the change works as intended and does not break functionality or security.",
+  "wrong": {
+   "A": "Technical review is done by qualified technical staff and the change board, not by the business owner acting as a technical reviewer.",
+   "C": "Cost-benefit analysis is performed before a change is approved, not after implementation.",
+   "D": "Business continuity testing validates continuity and recovery plans; it is a separate program from change management."
+  },
+  "reason": "Testing before implementation is a defined change-management step; BC testing is not.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/128/upd1/final",
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  ]
+ },
+ "17": {
+  "action": "retire",
+  "key": "A",
+  "reason": "Depends on a reference-architecture figure lost in extraction and options collapsed into one line; tier cannot be determined.",
+  "sources": []
+ },
+ "18": {
+  "action": "change",
+  "key": "B",
+  "correct": "Monitoring and enforcing adherence to security policies is the broadest and most complete way to protect data assets because policy directs every control, technical and administrative, and enforcement ensures those controls are actually followed. Encryption, MFA or a DMZ each address only part of the problem and only work if policy mandates and enforces them.",
+  "wrong": {
+   "A": "Encryption protects confidentiality in two states but does nothing for integrity, availability or misuse by authorized users; it is one control, not a complete approach.",
+   "C": "MFA and separation of duties protect access paths and processes, not all aspects of data protection.",
+   "D": "A DMZ protects the network perimeter and does not protect data held internally or in the cloud."
+  },
+  "manager": "A manager protects assets through governance: policies define the required controls and enforcement makes them real; individual technologies are implementations of that policy.",
+  "reason": "Governance answer favoured for an unqualified BEST stem; community 55% B. House rule: unqualified 'best way to protect' = policy/governance.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/100/upd1/final",
+   "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline"
+  ]
+ },
+ "22": {
+  "action": "keep",
+  "key": "D",
+  "correct": "A SOC 2 report covers controls relevant to security, availability, processing integrity, confidentiality and privacy, which is the data-security and operations scope the stem describes. A Type 1 report describes the system and the suitability of control design at a point in time, which makes it a baseline reference rather than evidence of operating effectiveness over a period.",
+  "wrong": {
+   "A": "SOC 1 reports address internal control over financial reporting, not data security and operations.",
+   "B": "SOC 1 Type 1 also addresses financial reporting controls only.",
+   "C": "SOC 2 Type 2 tests operating effectiveness over a period, which goes beyond a baseline reference."
+  },
+  "reason": "Near-duplicate of Q15 but answerable; baseline = point-in-time design (Type 1).",
+  "sources": [
+   "https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2"
+  ]
+ },
+ "26": {
+  "action": "change",
+  "key": "C",
+  "correct": "The ISC2 guidance on resolving ethical conflicts is to weigh public safety first, then duties to principals (employers and clients), then duties to individuals, and finally duties to the profession. This mirrors the precedence of the Code of Ethics canons: protect society first, and advancing the profession comes last.",
+  "wrong": {
+   "A": "It places individuals ahead of principals and the profession ahead of principals, reversing the intended precedence.",
+   "B": "It ranks the profession above individuals, but the profession is always the last consideration.",
+   "D": "It ranks the profession second, yet duty to the profession is the lowest priority."
+  },
+  "reason": "Classic ISC2 conflict-resolution order is public safety, principals, individuals, profession; community 63% C.",
+  "sources": [
+   "https://www.isc2.org/ethics"
+  ]
+ },
+ "32": {
+  "action": "retire",
+  "key": "B",
+  "reason": "Trait taxonomy is unsourced; anticipate, strategic and wide focus are all commonly cited traits of crisis management, so the item has multiple defensible answers.",
+  "sources": []
+ },
+ "33": {
+  "action": "keep",
+  "key": "B",
+  "correct": "The reference monitor is the abstract mechanism that mediates every access request and checks it against the rules of the security policy before allowing it. Of the options, only validating requests against organizational rules (policy) describes that function.",
+  "wrong": {
+   "A": "Operational security for personnel safety has nothing to do with access mediation.",
+   "C": "Cyber hygiene is general system maintenance, not policy enforcement on each access.",
+   "D": "Quality-by-design is a development principle, not the purpose of the reference monitor."
+  },
+  "reason": "Loosely worded but B is the only option describing rule-based access mediation.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/reference_monitor"
+  ]
+ },
+ "34": {
+  "action": "change",
+  "key": "B",
+  "correct": "In NIST continuous-monitoring guidance, security control volatility is a measure of how likely a control is to change over time. Highly volatile controls, such as configuration settings, need to be assessed more frequently than stable ones, such as physical controls.",
+  "wrong": {
+   "A": "The impact of a control relates to criticality, not volatility.",
+   "C": "Unpredictability is not the defined meaning; volatility measures the likelihood of change.",
+   "D": "Stability is the opposite characteristic and does not define the term."
+  },
+  "reason": "NIST SP 800-137 defines control volatility as likelihood of change; community 96% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/137/final"
+  ]
+ },
+ "35": {
+  "action": "change",
+  "key": "A",
+  "correct": "Audits, including audits of the SDLC, follow high-level phases of planning, fieldwork (performing the audit), reporting and follow-up. Planning is where the auditor defines scope, objectives, criteria and resources, so it is one of the recognized high-level audit phases.",
+  "wrong": {
+   "B": "Risk assessment is an activity performed within audit planning, not a phase of its own.",
+   "C": "Due diligence is a governance concept about investigating and understanding risk, not a defined audit phase.",
+   "D": "Requirements is a phase of the SDLC being audited, not a phase of the audit itself."
+  },
+  "reason": "Planning is a standard high-level audit phase; due diligence is not.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53a/r5/final"
+  ]
+ },
+ "37": {
+  "action": "retire",
+  "key": "D",
+  "reason": "Options are recombinations of the same nouns with no authoritative basis to distinguish them; community 73% A vs marked D. Wording-recall item with no defensible single key.",
+  "sources": []
+ },
+ "38": {
+  "action": "change",
+  "key": "B",
+  "correct": "Controls should be selected and tailored on the basis of risk. Exercising due diligence over all available risk management information lets the organization tailor controls that fit its specific threats, assets, legal obligations and risk appetite, which is what NIST describes as control tailoring.",
+  "wrong": {
+   "A": "Best practices are a useful input but are generic and not tailored to the organization's risks.",
+   "C": "Choosing the most stringent standard ignores cost-effectiveness and risk appetite and can lead to overspending.",
+   "D": "A risk assessment is right, but choosing a standard to fill gaps is narrower than tailoring controls to the full risk picture."
+  },
+  "manager": "Controls exist to manage risk cost-effectively, so the decision must be driven by the organization's own risk information rather than by external standards alone.",
+  "reason": "Risk-based tailoring is the CISSP position; community 50% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53b/upd1/final",
+   "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+  ]
+ },
+ "45": {
+  "action": "change",
+  "key": "D",
+  "correct": "The former colleague no longer has a need to know, and the security professional is not the authority who decides on releasing confidential documents. Routing the request through official channels protects the information, respects data owner authority, and handles the request professionally rather than evasively.",
+  "wrong": {
+   "A": "Showing the policy on screen is still an unauthorized disclosure of confidential information.",
+   "B": "Emailing the policy is an unauthorized disclosure; prior employment gives no current right to access.",
+   "C": "Ignoring the request avoids disclosure but is unprofessional and leaves the request undocumented for those who should know about it."
+  },
+  "manager": "Decisions about releasing confidential information belong to the data owner, so the professional escalates through proper channels instead of acting alone.",
+  "reason": "Official channels respect data-owner authority; community 55% D.",
+  "sources": [
+   "https://www.isc2.org/ethics"
+  ]
+ },
+ "48": {
+  "action": "change",
+  "key": "C",
+  "correct": "Runtime application self-protection (RASP) is built into or attached to the running application, monitors its behaviour and inputs in real time, and can block or terminate malicious activity as it happens. That combination of monitoring and dynamic response is exactly what the stem describes.",
+  "wrong": {
+   "A": "Tokenization replaces sensitive field values with tokens; it protects data but does not monitor or respond.",
+   "B": "Vulnerability scanners find weaknesses periodically but do not respond to attacks in real time.",
+   "D": "SAML exchanges authentication and authorization assertions and has no threat-response function."
+  },
+  "reason": "Only RASP both monitors and responds at runtime; community 89% C.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/runtime_application_self_protection",
+   "https://owasp.org/www-project-proactive-controls/"
+  ]
+ },
+ "49": {
+  "action": "keep",
+  "key": "C",
+  "correct": "ASLR randomizes where the stack, heap and libraries are loaded in memory, so an attacker who overflows a buffer cannot reliably redirect execution to a known address. It is built into the operating system and protects all applications with no code changes, which makes it the most efficient platform-level mitigation offered.",
+  "wrong": {
+   "A": "Access control decides who can use resources; it does not stop memory corruption.",
+   "B": "Process isolation limits the damage of a compromised process but does not prevent exploitation of the overflow.",
+   "D": "Processor states (privilege rings) separate kernel and user mode but do not prevent buffer overflow exploits."
+  },
+  "reason": "Correct on the merits; only a study-guide grounding gap.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/address_space_layout_randomization"
+  ]
+ },
+ "50": {
+  "action": "change",
+  "key": "C",
+  "correct": "The problem shown is detection latency: an unauthorized privileged account existed for almost a full quarter before the periodic review found it. Risk-based alerts on events such as privileged account creation detect the issue within minutes, closing the gap between reviews and reducing overall risk.",
+  "wrong": {
+   "A": "Bi-annual reviews are less frequent than quarterly reviews and widen the exposure window.",
+   "B": "A policy states expectations but would not have detected this account any sooner.",
+   "D": "Higher logging levels generate data, but without alerting and review no one acts on it."
+  },
+  "manager": "Periodic reviews are a backstop; the risk here is the long undetected window, so add a timely detective control.",
+  "reason": "Scenario is about detection gap between reviews; community 54% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/137/final",
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  ]
+ },
+ "52": {
+  "action": "change",
+  "key": "C",
+  "correct": "Any access granted to a third party must be justified by a documented business need. Business need is the reason for the decision; contracts, requests and demos come after or are irrelevant to that justification.",
+  "wrong": {
+   "A": "Contract negotiation formalizes terms after the business case for access has been accepted.",
+   "B": "A supplier asking for access serves the supplier's interest and does not justify it.",
+   "D": "A vendor demonstration shows capability but is not a justification for granting network access."
+  },
+  "manager": "Access is granted only when it supports the business; everything else is implementation detail.",
+  "reason": "Business need justifies access; community 84% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+  ]
+ },
+ "53": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The OECD Collection Limitation Principle states that there should be limits to the collection of personal data and that data should be obtained by lawful and fair means and, where appropriate, with the knowledge or consent of the data subject. The stem paraphrases that principle directly.",
+  "wrong": {
+   "B": "The Openness Principle requires transparency about practices and policies on personal data.",
+   "C": "The Purpose Specification Principle requires stating the purposes of collection no later than when data is collected.",
+   "D": "The Data Quality Principle requires data to be relevant, accurate, complete and up to date."
+  },
+  "reason": "Answer correct; options are present in the picture-text line and must be re-split by the renderer (retire only if the app cannot parse them).",
+  "sources": [
+   "https://www.oecd.org/en/topics/sub-issues/data-protection-and-privacy.html"
+  ]
+ },
+ "57": {
+  "action": "change",
+  "key": "B",
+  "correct": "A Security Management Program exists to support the organization's mission and business objectives. A business-process-based risk assessment ties risk to the processes and goals the organization depends on, so the resulting program prioritizes what matters most to the business.",
+  "wrong": {
+   "A": "A controls-driven assessment starts from a catalogue and may protect the wrong things.",
+   "C": "Asset-driven assessment is useful but narrower; assets matter through the business processes they support.",
+   "D": "Data-driven assessment focuses on one asset class and misses process and mission context."
+  },
+  "manager": "Security serves the business, so the program should be scoped from business processes and goals down.",
+  "reason": "Business-aligned assessment best suits an SMP; community 47% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/39/final",
+   "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+  ]
+ },
+ "62": {
+  "action": "change",
+  "key": "D",
+  "correct": "Mobile devices hold large amounts of personal and corporate data and are easily lost, stolen or connected to unmanaged apps and cloud services. ENISA and NIST mobile guidance list data leakage (through loss, theft, or apps sharing data) as the most common and characteristic mobile risk.",
+  "wrong": {
+   "A": "Data spoofing is not a recognized primary category of mobile risk.",
+   "B": "Malware is a real threat, but app store vetting makes it less common than data leakage.",
+   "C": "Insecure links are a risk but are largely mitigated by pervasive TLS and VPN use."
+  },
+  "reason": "Data leakage is ENISA's top-ranked smartphone risk; community 56% D.",
+  "sources": [
+   "https://www.enisa.europa.eu/publications/smartphone-security-1",
+   "https://csrc.nist.gov/pubs/sp/800/124/r2/final"
+  ]
+ },
+ "64": {
+  "action": "keep",
+  "key": "D",
+  "correct": "The sequences of value-adding and managerial activities in an organization are its business processes. Risk arising from disruption or failure of those activities is process risk.",
+  "wrong": {
+   "A": "Control risk concerns failure of controls to prevent or detect problems.",
+   "B": "Demand risk relates to uncertainty in customer demand.",
+   "C": "Supply risk relates to disruptions in inbound materials or suppliers."
+  },
+  "reason": "Follows from stem definition (supply-chain risk taxonomy); community 100% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+  ]
+ },
+ "65": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The Wassenaar Arrangement is a multilateral export control regime among participating states covering conventional arms and dual-use goods and technologies. Its 2013 amendments added intrusion software and IP network surveillance systems, the cyber weapons the stem lists.",
+  "wrong": {
+   "A": "ITAR is a United States national regulation, not an international agreement among signatories.",
+   "B": "The Palermo Convention is the UN convention against transnational organized crime, not an arms export scheme.",
+   "D": "GDPR is an EU privacy regulation with no weapons or export control role."
+  },
+  "reason": "Correct on the merits; grounding gap only.",
+  "sources": [
+   "https://www.wassenaar.org/"
+  ]
+ },
+ "66": {
+  "action": "change",
+  "key": "A",
+  "correct": "Network Access Control decides which devices and users may connect to the internal network. Port security (for example 802.1X port-based authentication or MAC restrictions on switch ports) stops an unauthorized person or device from gaining internal network access at the point of connection, which is the NAC capability the CISO needs.",
+  "wrong": {
+   "B": "2FA strengthens user logon to systems but is an authentication method, not a NAC capability controlling physical network connection.",
+   "C": "Strong passwords are still a single factor and do not stop rogue devices from connecting.",
+   "D": "An application firewall filters application traffic and does not control who connects to the internal network."
+  },
+  "reason": "Port security is the NAC control for internal connection; community 61% A.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/network_access_control"
+  ]
+ },
+ "67": {
+  "action": "keep",
+  "key": "D",
+  "correct": "In a security assessment report, the key findings section lists each identified vulnerability, weakness and gap as an individual finding, usually with severity, evidence and recommendations. The executive summary condenses these for management rather than addressing them separately.",
+  "wrong": {
+   "A": "A findings definition section explains how findings are rated or categorized, not the individual findings themselves.",
+   "B": "A risk review section assesses overall risk rather than itemizing separate issues.",
+   "C": "An executive summary is a high-level overview for leadership and does not carry full detail on each finding."
+  },
+  "reason": "No authoritative section taxonomy; D is the most natural reading; community 54% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/115/final"
+  ]
+ },
+ "69": {
+  "action": "change",
+  "key": "B",
+  "correct": "Buried cables cannot be watched by eye, and periodic patrols leave long gaps. Ground (seismic or vibration) sensors along the cable route that report to a security event management system provide continuous detection of digging or tampering, with alerts for immediate response.",
+  "wrong": {
+   "A": "Fencing and CCTV at entry points watch the surface perimeter, not buried lines inside the facility.",
+   "C": "Manual sweeps are periodic and miss tampering that happens between rounds.",
+   "D": "Steel casing hardens ingress points but provides no monitoring."
+  },
+  "reason": "Continuous detective control beats periodic sweeps for monitoring; community 63% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  ]
+ },
+ "74": {
+  "action": "change",
+  "key": "C",
+  "correct": "Audit records must contain enough detail to reconstruct what happened, who did it and how. That level of detail is what makes root cause analysis possible after an incident or failure; too little detail prevents investigation, too much obscures it. NIST AU-3 ties record content to supporting after-the-fact investigation.",
+  "wrong": {
+   "A": "Report length is a convenience issue, not the primary reason for selecting record detail.",
+   "B": "Corrective action reports depend on first determining root cause, so they are a downstream benefit.",
+   "D": "SDLC costs are not the driver for choosing audit detail."
+  },
+  "reason": "Detail level is chosen to support investigation and RCA; community 63% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  ]
+ },
+ "75": {
+  "action": "change",
+  "key": "B",
+  "correct": "Security architecture is executed top-down: governance sets direction, authority and accountability; strategy and program management translate that direction into plans and programs; project delivery builds the solutions; and operations run them. Governance must come first because it frames everything that follows.",
+  "wrong": {
+   "A": "Operations cannot precede project delivery, since there is nothing to operate until it is delivered.",
+   "C": "Governance cannot come after delivery; it must direct strategy and projects from the start.",
+   "D": "Strategy should be derived from governance, not set before it."
+  },
+  "manager": "Governance first: leadership sets direction and accountability before strategy, projects and operations follow.",
+  "reason": "Top-down governance-first order; community 74% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final"
+  ]
+ },
+ "82": {
+  "action": "retire",
+  "key": "C",
+  "reason": "Monitoring libraries for known vulnerabilities cannot mitigate zero-days (the marked key), and the other options (DDoS, APT, phishing) do not fit cleanly; no defensible single key.",
+  "sources": []
+ },
+ "83": {
+  "action": "change",
+  "key": "D",
+  "correct": "The cloud consumer owns its data and remains accountable for it, so it must identify and approve the security requirements for that data. Providers supply capabilities to meet those requirements, but they cannot decide what the consumer's data needs.",
+  "wrong": {
+   "A": "The cloud auditor independently assesses controls; setting requirements would compromise that independence.",
+   "B": "The cloud broker intermediates and integrates services but does not own the data.",
+   "C": "The cloud provider implements and operates security capabilities but does not own or approve requirements for consumer data."
+  },
+  "manager": "Accountability stays with the data owner, which in the cloud is the consumer, regardless of who operates the platform.",
+  "reason": "Shared responsibility: consumer owns data requirements (NIST cloud reference architecture); community 85% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/500/292/final",
+   "https://csrc.nist.gov/pubs/sp/800/144/final"
+  ]
+ },
+ "85": {
+  "action": "change",
+  "key": "A",
+  "correct": "Emergency vendor accounts are needed rarely but, if left enabled, are a standing attack surface that is easy to forget and hard to monitor. Keeping them disabled until a documented need arises, then enabling them for a limited time, gives the strongest protection.",
+  "wrong": {
+   "B": "Monitoring detects misuse after the fact but leaves the account usable at all times.",
+   "C": "RBAC limits what the account can do but leaves it permanently available for attack.",
+   "D": "Encrypting routing tables has nothing to do with protecting vendor accounts."
+  },
+  "reason": "Disable-until-needed removes standing exposure; community split A 48% / C 52%.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  ]
+ },
+ "86": {
+  "action": "change",
+  "key": "D",
+  "correct": "In disaster management literature a disaster occurs when a hazard interacts with human vulnerability, producing an event that is deadly, destructive and disruptive to a community. The hazard alone is not a disaster; its impact on vulnerable people and assets makes it one.",
+  "wrong": {
+   "A": "A crisis is a situation threatening an organization that requires urgent decisions, not defined by hazard-vulnerability interaction.",
+   "B": "A catastrophe is a larger-scale extreme disaster exceeding the capacity of a region to respond, a higher magnitude than this definition.",
+   "C": "An accident is an unintended, usually localized event, not a hazard-vulnerability event of this magnitude."
+  },
+  "reason": "Hazard x vulnerability is the standard definition of disaster (UNDRR); community split B/D.",
+  "sources": [
+   "https://www.undrr.org/terminology/disaster"
+  ]
+ },
+ "89": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Threat modeling examines how the acquired software will be used and exposed in the organization's environment, what threats apply, and what an attacker could reach through it. That directly yields the security impact of introducing the software, which is what the stem asks for.",
+  "wrong": {
+   "B": "A review of known vulnerabilities shows current defects but not their impact in this environment.",
+   "C": "Compliance validation confirms conformance to a standard, not the risk the software introduces.",
+   "D": "Vendor assessment evaluates the supplier's practices, not the specific impact of this software in your environment."
+  },
+  "reason": "Impact assessment fits threat modeling; community 100% A.",
+  "sources": [
+   "https://owasp.org/www-community/Threat_Modeling"
+  ]
+ },
+ "90": {
+  "action": "change",
+  "key": "A",
+  "correct": "A log retention policy and mechanism (for example archiving or forwarding logs before rollover) guarantees that old log data is kept for the required period instead of being overwritten. It is the control that actually ensures data survives.",
+  "wrong": {
+   "B": "Syslog centralizes log collection, but the central store can still roll over without a retention policy.",
+   "C": "A larger log file only delays overwriting; once full, old entries are still overwritten.",
+   "D": "Log preservation is not a defined control; preserving logs for a legal hold is a narrower forensic activity."
+  },
+  "reason": "Retention, not file size, prevents overwrite (NIST SP 800-92); community 50% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/92/final"
+  ]
+ },
+ "91": {
+  "action": "keep",
+  "key": "C",
+  "correct": "GDPR Article 33 requires the controller to notify the supervisory authority of a personal data breach without undue delay and, where feasible, no later than 72 hours after becoming aware of it.",
+  "wrong": {
+   "A": "24 hours is not the GDPR deadline.",
+   "B": "48 hours is not the GDPR deadline.",
+   "D": "96 hours exceeds the GDPR maximum."
+  },
+  "reason": "Correct per GDPR Art. 33.",
+  "sources": [
+   "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  ]
+ },
+ "94": {
+  "action": "change",
+  "key": "A",
+  "correct": "An attacker may disable a network without gaining access at all, for example through denial of service or by destroying a single link. Designing the network to adapt, reconfigure and fail over makes it resilient, so the attacker cannot succeed in disabling it even if part of it is attacked.",
+  "wrong": {
+   "B": "Testing BC/DR plans improves recovery after the network is disabled; it does not prevent disablement.",
+   "C": "Preventing unauthorized access does not stop external attacks such as DDoS that disable the network.",
+   "D": "Segmentation limits the spread of compromise but does not by itself keep the network running."
+  },
+  "reason": "Resilient design addresses disabling attacks broadly; community 54% A. Figure is only answer text.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final"
+  ]
+ },
+ "96": {
+  "action": "change",
+  "key": "C",
+  "correct": "The sponsor is the senior leader who owns the change, is accountable for its overall success, provides resources, and visibly supports it throughout the organization. That organization-wide authority is beyond a project manager's role.",
+  "wrong": {
+   "A": "Change driver is not a standard accountable role.",
+   "B": "The project manager manages delivery within the project but lacks organization-wide authority to champion the change.",
+   "D": "The change implementer carries out the change rather than sponsoring it."
+  },
+  "manager": "Senior sponsorship drives organizational change; the accountable executive, not the delivery manager, owns success.",
+  "reason": "Sponsor owns overall success and organizational support; community 55% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/100/upd1/final"
+  ]
+ },
+ "97": {
+  "action": "change",
+  "key": "A",
+  "correct": "In proxied federation an intermediary sits between identity providers and relying parties, so the IdP does not learn which RP the subscriber is visiting and the RP does not learn which IdP was used. NIST SP 800-63C describes this blinding as a privacy benefit of proxied federation.",
+  "wrong": {
+   "B": "Dynamic registration describes how RPs register with an IdP at runtime, not blinding.",
+   "C": "Federation authorities establish trust agreements but do not hide parties from one another.",
+   "D": "Static registration is manual pre-registration of RPs and provides no blinding."
+  },
+  "reason": "NIST SP 800-63C: proxied federation blinds IdP and RP; community 100% A.",
+  "sources": [
+   "https://pages.nist.gov/800-63-3/sp800-63c.html",
+   "https://csrc.nist.gov/pubs/sp/800/63/c/upd2/final"
+  ]
+ },
+ "98": {
+  "action": "keep",
+  "key": "B",
+  "correct": "A TPM chip on the endpoint contains a storage root key that never leaves the chip and is used to wrap and protect other keys, such as disk encryption keys. This makes the TPM the endpoint solution that includes a root key.",
+  "wrong": {
+   "A": "BitLocker is encryption software that uses the TPM's root key rather than containing one itself.",
+   "C": "A virtual SAN is storage infrastructure, not an endpoint key solution.",
+   "D": "An HSM holds keys but is a separate server or network appliance, not an endpoint solution."
+  },
+  "reason": "TPM storage root key; TCG spec.",
+  "sources": [
+   "https://trustedcomputinggroup.org/resource/tpm-library-specification/"
+  ]
+ },
+ "99": {
+  "action": "change",
+  "key": "A",
+  "correct": "Option A uses Diffie-Hellman of at least 2048 bits, AES above 128 bits, and DSA of at least 2048 bits, all approved at acceptable strengths for non-legacy use under NIST guidance (SP 800-131A, SP 800-57). It is the only combination with no weak element.",
+  "wrong": {
+   "B": "RSA at 1024 bits is disallowed for new digital signatures.",
+   "C": "DH at 1024 bits or less is too weak and Blowfish is not a FIPS-approved algorithm.",
+   "D": "AES does not support keys below 128 bits, so this combination is invalid."
+  },
+  "reason": "Only A has no disallowed parameter (SP 800-131A); community 87% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/131/a/r2/final",
+   "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final"
+  ]
+ },
+ "101": {
+  "action": "change",
+  "key": "B",
+  "correct": "DevOps relies on frequent, small releases through a CI/CD pipeline, and confidence in each change comes from automated tests that run on every build. Automated functionality testing verifies quality consistently at the speed DevOps requires, without a manual bottleneck.",
+  "wrong": {
+   "A": "Preparing to correct problems quickly limits damage after release but does not give confidence in quality beforehand.",
+   "C": "Log review detects problems after deployment rather than assuring quality before it.",
+   "D": "Change board approval is a manual gate that cannot keep pace with DevOps and does not itself test quality."
+  },
+  "reason": "Automated testing is the DevOps quality gate; community split D 50% / B 48%.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/218/final"
+  ]
+ },
+ "103": {
+  "action": "change",
+  "key": "D",
+  "correct": "Physical loss control starts by identifying what must be protected. An inventory of assets is produced first; only then can each asset be valued, threats assessed, and appropriate standards and controls chosen.",
+  "wrong": {
+   "A": "Deterrent controls are selected after assets, values and risks are known.",
+   "B": "Applicable security standards are selected later in the process, based on the assets and risks.",
+   "C": "Assets must be inventoried before they can be valued."
+  },
+  "manager": "You cannot protect or value what you have not identified, so inventory comes first.",
+  "reason": "Inventory precedes valuation; community 72% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+  ]
+ },
+ "104": {
+  "action": "retire",
+  "key": "A",
+  "reason": "Stem and options survive only inside a figure's picture text; does not parse as a multiple-choice item and the key (Legal) is debatable vs records management/compliance.",
+  "sources": []
+ },
+ "105": {
+  "action": "change",
+  "key": "C",
+  "correct": "With very high log volumes, keeping everything online is costly, but logs within the three-month retention window may still be needed quickly for investigations or provider requests. Keeping recent logs online and older ones in near-line storage reduces cost while keeping all retained logs retrievable on demand within minutes.",
+  "wrong": {
+   "A": "Keeping all logs online is the most expensive option for an extremely high volume.",
+   "B": "Offline storage needs manual retrieval and mounting, which is slow when older logs are needed during the retention period.",
+   "D": "Putting all logs offline makes even current logs unavailable for monitoring and analysis."
+  },
+  "reason": "Near-line balances cost and availability within a short retention window; community 60% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/92/final"
+  ]
+ },
+ "108": {
+  "action": "change",
+  "key": "C",
+  "correct": "Many IM clients hop to random or arbitrary ports and tunnel over common ports such as 80 and 443 when blocked. That defeats port-based perimeter filtering, which is the most significant challenge to securing IM at the network perimeter.",
+  "wrong": {
+   "A": "Interoperability between vendors adds variety but does not by itself defeat perimeter controls.",
+   "B": "Portable executables are an endpoint control problem rather than a perimeter one.",
+   "D": "Running without admin rights is an endpoint software control issue, not a perimeter challenge."
+  },
+  "reason": "Port agility defeats perimeter filtering; community 80% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+  ]
+ },
+ "112": {
+  "action": "change",
+  "key": "D",
+  "correct": "An ISO 27001 certified organization remains accountable for outsourced security processes and must be able to verify that the provider meets its requirements. A contractual right to audit the MSSP's security processes is the essential clause that gives that assurance and evidence of supplier oversight.",
+  "wrong": {
+   "A": "An equipment overview clarifies scope but does not give assurance of the provider's security.",
+   "B": "Testing the MSSP's equipment is narrower than auditing its security processes and is rarely granted on shared infrastructure.",
+   "C": "Requiring a security executive at the MSSP gives no verification mechanism."
+  },
+  "manager": "You can outsource the work but not the accountability, so the contract must let you verify the provider.",
+  "reason": "Right-to-audit is the standard supplier clause (ISO 27001 Annex A supplier controls); community 94% D.",
+  "sources": [
+   "https://www.iso.org/standard/27001",
+   "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+  ]
+ },
+ "117": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Change management requires that changes be tested and approved before they are released into production. Releasing modules that QA could not test bypasses that required testing step, so change management is the control most likely to be violated.",
+  "wrong": {
+   "B": "Separation of environments keeps development, test and production apart; untested code does not by itself breach that separation.",
+   "C": "Program management coordinates related projects and is not a security control over releases.",
+   "D": "Mobile code controls govern downloadable code such as applets and scripts and are unrelated to QA staffing."
+  },
+  "reason": "Testing before release is a change-management requirement; community 72% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/128/upd1/final"
+  ]
+ },
+ "120": {
+  "action": "keep",
+  "key": "D",
+  "correct": "RAID 5 stripes data with distributed parity across at least three disks, so the array survives the failure of any single disk and rebuilds the lost data from parity. It is the standard choice for SAN storage because it combines fault tolerance and redundancy with efficient capacity and performance, and it is more resilient than RAID 3 or 4, which depend on one dedicated parity disk.",
+  "wrong": {
+   "A": "RAID 1 mirrors two disks and also survives one failure, but it doubles cost and does not scale for SAN volumes.",
+   "B": "RAID 3 uses a single dedicated parity disk that is a bottleneck and weaker arrangement.",
+   "C": "RAID 4 also relies on a single dedicated parity disk, a performance and resilience weakness."
+  },
+  "reason": "SAN context and community 61% D; RAID 1 is a reasonable alternative reading.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+  ]
+ },
+ "135": {
+  "action": "change",
+  "key": "C",
+  "correct": "A stakeholder is any individual or group that is affected by, or can affect, a change. End users, sponsors and many others are kinds of stakeholders, but the general term for anyone impacted is stakeholder.",
+  "wrong": {
+   "A": "A change agent drives or facilitates the change rather than being defined by its impact.",
+   "B": "End users are one group of stakeholders, not the general term for all who are impacted.",
+   "D": "The sponsor authorizes, funds and champions the change."
+  },
+  "reason": "Stem is the textbook definition of stakeholder; community 56% C.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/stakeholder"
+  ]
+ },
+ "140": {
+  "action": "retire",
+  "key": "C",
+  "reason": "No threat model in the stem; preventing local storage (B) and preventing cloud storage (C) are equally defensible readings of private browsing; community split 56/44.",
+  "sources": []
+ },
+ "143": {
+  "action": "change",
+  "key": "B",
+  "correct": "Hardening the client image before deployment removes unnecessary services, applies secure configurations and patches, and gives every endpoint a secure baseline. It is a preventive control that reduces the attack surface of all future endpoints at once.",
+  "wrong": {
+   "A": "Removing all non-essential client-side web services network-wide is overly broad and only one part of hardening.",
+   "C": "Screening for exploits is a detective check limited to known issues and must be repeated.",
+   "D": "Perimeter blocking misses attacks on endpoints that are off-network or delivered through encrypted or internal channels."
+  },
+  "reason": "Secure baseline image is the preventive, scalable fix; community 77% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/123/final",
+   "https://csrc.nist.gov/pubs/sp/800/70/r4/final"
+  ]
+ },
+ "145": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Every variant depends on writing to a specific, predictable memory location. ASLR randomizes the location of process memory regions each time a program loads, so a hard-coded address will not point to the intended target and the attack fails on every endpoint.",
+  "wrong": {
+   "B": "A TPM stores keys and measures boot integrity but does not change memory layout.",
+   "C": "Virtualization isolates workloads but does not stop code inside a guest from targeting fixed memory addresses.",
+   "D": "Process isolation separates process address spaces but does not randomize locations within them."
+  },
+  "reason": "Stem clue (fixed memory location) points directly to ASLR; community 100% A.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/address_space_layout_randomization"
+  ]
+ },
+ "150": {
+  "action": "change",
+  "key": "C",
+  "correct": "Before anything at a disaster site is moved, repaired or replaced, the damage should be documented, typically with photographs. This preserves evidence for insurance claims, investigations and root cause analysis, and it cannot be recreated once the scene is disturbed.",
+  "wrong": {
+   "A": "Press communication follows the communications plan but does not need to precede handling of damaged items.",
+   "B": "Dispatching staff to the DR site is a parallel recovery activity, not a precondition for touching items at the primary site.",
+   "D": "Board notification is a governance step but is not required before items can be removed or repaired."
+  },
+  "reason": "Sequencing constraint is about preserving the scene; community 49% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+  ]
+ },
+ "155": {
+  "action": "change",
+  "key": "C",
+  "correct": "Classification of information and supporting assets is data-centric. It depends on who is responsible for the data (stewardship roles), how it must be handled and stored (handling and storage standards), and how it is managed from creation to destruction (data lifecycle requirements), which also drive legal discovery and compliance obligations.",
+  "wrong": {
+   "A": "System owner roles and secure development lifecycle requirements focus on systems and software, not on classifying the information.",
+   "B": "Compliance office roles and classified material handling are too narrow and government-specific.",
+   "D": "System authorization roles and cloud standards are deployment concerns, not classification factors."
+  },
+  "reason": "Data-centric option fits classification; community 76% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/60/v1/r1/final"
+  ]
+ },
+ "157": {
+  "action": "change",
+  "key": "B",
+  "correct": "A departmental template applied automatically to every new user is centralized administration, while extra access granted per project by local project owners is decentralized. Combining the two is a hybrid model of user access administration.",
+  "wrong": {
+   "A": "Purely decentralized administration would not apply a consistent central template.",
+   "C": "Purely centralized administration would not delegate per-project grants.",
+   "D": "Federation is trust between separate organizations or domains, not internal provisioning."
+  },
+  "reason": "Central baseline plus delegated grants is hybrid; community 71% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/162/upd2/final"
+  ]
+ },
+ "160": {
+  "action": "change",
+  "key": "D",
+  "correct": "The northbound API lets applications program the network through a familiar programming syntax, while the controller hides the network topology and the underlying protocols. Developers express intent without having to know how the network is built or how devices are configured.",
+  "wrong": {
+   "A": "Developers should not need network syntax, and flow abstraction is not one of the three classic benefits.",
+   "B": "Network syntax is what the API spares developers from, so it is not a benefit.",
+   "C": "The API abstracts protocols rather than requiring developers to define them."
+  },
+  "reason": "Familiar syntax / topology abstraction / protocol abstraction is the standard formulation; community 67% D.",
+  "sources": [
+   "https://opennetworking.org/sdn-definition/"
+  ]
+ },
+ "162": {
+  "action": "change",
+  "key": "A",
+  "correct": "Running one primary function per virtual server isolates workloads, so a compromise of one service does not expose others. Applying a security configuration tailored to each server lets each be hardened for its specific role, as NIST virtualization guidance recommends.",
+  "wrong": {
+   "B": "Multiple functions on one server remove isolation between them, even with separate configurations.",
+   "C": "Hardening only the host leaves each guest without a configuration suited to its role.",
+   "D": "Multiple functions with one uniform configuration combines lack of isolation with poorly fitted controls, the least secure choice."
+  },
+  "reason": "One function per VM with tailored hardening; community 80% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/125/final"
+  ]
+ },
+ "164": {
+  "action": "change",
+  "key": "B",
+  "correct": "The information owner is accountable for the data, sets its classification and decides what protection it requires. To ensure business-critical data is properly protected during and after migration, the CIO's primary obligation is to work with the owners of that information, who define the protection requirements the migration must meet.",
+  "wrong": {
+   "A": "A CSO typically focuses on physical and corporate security, not data protection requirements.",
+   "C": "The CISO designs and oversees security controls but implements requirements set by information owners.",
+   "D": "General counsel advises on legal matters rather than defining protection for specific data."
+  },
+  "manager": "Accountability for data rests with its owner; executives must engage owners to set protection requirements before technical teams implement them.",
+  "reason": "Data owner accountability; community 57% B. Debatable vs CISO.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/information_owner"
+  ]
+ },
+ "165": {
+  "action": "change",
+  "key": "D",
+  "correct": "Secure logging requires that the application can add new records but cannot alter or delete existing ones. Append-only permission allows new entries to be written to the end of the log while protecting earlier entries, preserving the integrity of the audit trail even if the application is compromised.",
+  "wrong": {
+   "A": "Execute permission is meaningless for a log file and lets nothing be recorded.",
+   "B": "Read permission alone cannot record any activity.",
+   "C": "Write permission allows existing entries to be modified or truncated, undermining log integrity."
+  },
+  "reason": "Append-only protects log integrity (NIST AU-9); community 56% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/92/final",
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  ]
+ },
+ "166": {
+  "action": "keep",
+  "key": "B",
+  "correct": "When an investigation could end in legal action, evidence is only useful if it is admissible, and admissibility depends on an unbroken, documented chain of custody from the moment evidence is identified. The analyst must establish and maintain it from the very first step, because a gap cannot be repaired later.",
+  "wrong": {
+   "A": "Decryption is a technical analysis step that comes after evidence is properly collected and controlled.",
+   "C": "Authorization is normally established before the analyst is engaged; the analyst's own first concern in handling evidence is custody.",
+   "D": "Court admissibility is the outcome that chain of custody protects, not an action the analyst takes first."
+  },
+  "reason": "Classic CISSP answer; community 68% B. Authorization (C) is a credible alternative.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/86/final"
+  ]
+ },
+ "168": {
+  "action": "change",
+  "key": "B",
+  "correct": "There is no fixed universal calendar minimum; DRP testing frequency should be driven by risk, meaning how often the environment changes and what the business requires. Plans must be tested at least whenever significant changes occur and as often as business requirements demand, which is the risk-based standard frameworks such as NIST SP 800-34 describe.",
+  "wrong": {
+   "A": "A quarterly cadence set by the security manager's advice is arbitrary and not tied to business requirements.",
+   "C": "Allowing testing less often than annually fails any reasonable minimum.",
+   "D": "Aligning to a fiscal half-year is an arbitrary calendar choice rather than a requirement driven by change and business need."
+  },
+  "manager": "Test frequency is a business risk decision driven by change and requirements, not by a fixed calendar or one department's preference.",
+  "reason": "Risk-based answer; no option states 'at least annually'; community 49% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+   "https://csrc.nist.gov/pubs/sp/800/84/final"
+  ]
+ },
+ "170": {
+  "action": "change",
+  "key": "A",
+  "correct": "Testing that fields reject input of any invalid length is a boundary test on the allowed number of characters. Negative tests send inputs that are too short, too long or empty to confirm the application rejects them, which protects against buffer overflows and truncation errors.",
+  "wrong": {
+   "B": "Required-field testing checks whether mandatory fields can be left blank, not input length.",
+   "C": "Reasonable data testing checks whether values are plausible, not their length.",
+   "D": "Session testing checks session management, unrelated to field input length."
+  },
+  "reason": "Stem is about length boundaries; community 47% A.",
+  "sources": [
+   "https://owasp.org/www-project-web-security-testing-guide/"
+  ]
+ },
+ "172": {
+  "action": "keep",
+  "key": "D",
+  "correct": "ABAC evaluates attributes of the subject, object, action and environment. A subject's role can be one such attribute, which is how ABAC subsumes RBAC, and object-specific permissions like those in an ACL can be expressed as attribute rules. RBAC and ACL concepts are therefore both characteristics that ABAC policies can incorporate.",
+  "wrong": {
+   "A": "MAC and DAC are distinct models based on labels and owner discretion, not attributes ABAC typically uses.",
+   "B": "DAC relies on owner discretion, which is not an attribute-based characteristic.",
+   "C": "MAC relies on centrally assigned security labels and clearances rather than flexible attribute policies."
+  },
+  "reason": "Weak stem but community 90% D; role and ACL-like permissions are expressible as ABAC attributes (NIST SP 800-162).",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/162/upd2/final"
+  ]
+ },
+ "175": {
+  "action": "change",
+  "key": "C",
+  "correct": "Government ID numbers are sensitive personal data and should not be used as customer identifiers. Generating identifiers that have no relationship to the ID number removes the sensitive value from routine processing and avoids unnecessary exposure, following data minimization principles.",
+  "wrong": {
+   "A": "A variant of the ID number is easily reversed and still exposes the sensitive value.",
+   "B": "ID numbers have small, structured input spaces, so a hash can be brute-forced and remains linked to the ID.",
+   "D": "Name-based identifiers are not unique and directly reveal personal identity."
+  },
+  "reason": "Data minimization; hashes of low-entropy IDs are reversible; community 84% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/122/final"
+  ]
+ },
+ "176": {
+  "action": "change",
+  "key": "C",
+  "correct": "The team used old production biometric data only within a secure testing environment, which is an action taken to protect that sensitive personal data from disclosure. Biometric data is highly sensitive and privacy laws require it to be safeguarded, including in test environments.",
+  "wrong": {
+   "A": "Biometrics cannot be changed, which is why disclosure is serious, but the principle applied here is protection from disclosure.",
+   "B": "Unknown devices relates to data quality and integration, not to the use of a secure environment.",
+   "D": "Separate data streams needing more security is not a recognized principle."
+  },
+  "reason": "The action described is protecting data from disclosure; community 82% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/122/final"
+  ]
+ },
+ "180": {
+  "action": "keep",
+  "key": "B",
+  "correct": "A compensating control reduces the same risk by other means when the primary control is missing. Without surge protection, a power surge can destroy equipment at the site; a hot DR environment at another location lets operations continue immediately, compensating for the impact of that loss.",
+  "wrong": {
+   "A": "Dual network lines protect against carrier outages, not against a surge damaging site equipment.",
+   "C": "Active-active clusters at the same site share the same unprotected power and can be destroyed by the same surge.",
+   "D": "Diesel generators address power loss, not voltage surges, and can even introduce them."
+  },
+  "reason": "Weak item; B is the only option that addresses the surge's impact; community 61% B.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/compensating_controls"
+  ]
+ },
+ "181": {
+  "action": "change",
+  "key": "A",
+  "correct": "Risk management begins by identifying what could affect the business: the assets, threats and vulnerabilities that could cause harm. Only after these factors are identified can existing controls be evaluated, risks rated and responses selected.",
+  "wrong": {
+   "B": "Scoping actions comes once impacting factors are understood; actions cannot be set without knowing the risks.",
+   "C": "Existing controls can only be judged against identified risks, so this comes later.",
+   "D": "Stakeholder expectations are part of communication planning, not the first step."
+  },
+  "reason": "Identify impacting factors first; community 93% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+  ]
+ },
+ "184": {
+  "action": "change",
+  "key": "C",
+  "correct": "Strongly typed languages enforce strict type rules and reject operations between incompatible types, preventing unintended coercions and memory misuse. This makes code more likely to run safely and only as intended.",
+  "wrong": {
+   "A": "Weakly typed languages perform implicit conversions that can produce unexpected and unsafe behaviour.",
+   "B": "Dynamically typed languages defer type checking to runtime, so errors appear in production instead of being prevented.",
+   "D": "Static typing checks types at compile time but does not by itself prevent unsafe conversions if the type system is weak."
+  },
+  "reason": "Type strength gives safety; community 100% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/218/final"
+  ]
+ },
+ "192": {
+  "action": "change",
+  "key": "A",
+  "correct": "Network access control lists on routers and firewalls can block or limit unnecessary ICMP message types at the network boundary. This is the simplest and first step to reduce exposure to ICMP-based attacks such as ping floods, Smurf and ICMP reconnaissance.",
+  "wrong": {
+   "B": "An IPS is a more complex, later control layered on top of basic filtering.",
+   "C": "A WAF inspects HTTP traffic and never sees ICMP.",
+   "D": "Egress filtering stops your network from being a source of attacks but does not reduce inbound exposure."
+  },
+  "manager": "Start with the simplest, most fundamental control that removes exposure, then layer more advanced controls.",
+  "reason": "Basic ACL filtering is the first step for inbound exposure; community 73% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+  ]
+ },
+ "196": {
+  "action": "change",
+  "key": "B",
+  "correct": "The Content-Security-Policy header controls which scripts a page may execute. Its script-src directive blocks inline JavaScript and eval()-type functions unless unsafe-inline or unsafe-eval are explicitly allowed.",
+  "wrong": {
+   "A": "X-XSS-Protection controlled a legacy browser XSS filter and is deprecated; it cannot disable inline scripts or eval.",
+   "C": "X-Frame-Options controls whether a page can be framed, defending against clickjacking.",
+   "D": "Strict-Transport-Security forces browsers to use HTTPS."
+  },
+  "reason": "CSP script-src governs inline script and eval; community 100% B.",
+  "sources": [
+   "https://www.w3.org/TR/CSP3/",
+   "https://owasp.org/www-project-secure-headers/"
+  ]
+ },
+ "200": {
+  "action": "change",
+  "key": "D",
+  "correct": "The CIA triad is a conceptual model of the three core properties security seeks to preserve: confidentiality, integrity and availability. It is a tool for understanding and guiding how to protect data, not a specific assessment, method or implementation.",
+  "wrong": {
+   "A": "A vulnerability assessment measures protection; it is not the triad.",
+   "B": "The triad is not a three-step risk rating method.",
+   "C": "Implementing security systems is the means of achieving the triad's goals, not the triad itself."
+  },
+  "reason": "Triad is a model/tool, not an implementation; community 47% D.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/cia_triad"
+  ]
+ },
+ "202": {
+  "action": "change",
+  "key": "C",
+  "correct": "Simple Power Analysis directly observes a device's power consumption over time. Different operations draw different current, so the trace can reveal which operations executed and leak secret key bits.",
+  "wrong": {
+   "A": "Magnetic or electromagnetic emanations are a different side channel (EM analysis).",
+   "B": "Generation is not a quantity SPA observes.",
+   "D": "Static discharge is an electrical hazard, not a side channel."
+  },
+  "reason": "SPA measures power consumption; community 100% C.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/simple_power_analysis"
+  ]
+ },
+ "212": {
+  "action": "change",
+  "key": "D",
+  "correct": "An accurate software and hardware inventory is best maintained automatically from authoritative sources: system configuration management tools report installed hardware and software, network management tools discover connected devices, and license management tools reconcile software entitlements against installations.",
+  "wrong": {
+   "A": "Interviews are manual and unreliable, and open-source tooling is not the defining factor.",
+   "B": "Desktop configuration covers only one device class and procurement records do not show what is actually deployed.",
+   "C": "Storage configuration and partner management tools do not enumerate the organization's hardware and software."
+  },
+  "reason": "Configuration/network/license tooling is the standard automated inventory; community 100% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/1800/5/final"
+  ]
+ },
+ "216": {
+  "action": "change",
+  "key": "C",
+  "correct": "In ISO/IEC 27001 the Improvement clause covers nonconformity and corrective action: the organization reacts to the nonconformity, reviews and evaluates its causes, implements corrective action and reviews its effectiveness. Internal audit findings are handled there.",
+  "wrong": {
+   "A": "Assessment is not one of the ISMS management stages.",
+   "B": "Planning sets objectives and risk treatment before operation.",
+   "D": "Operation runs the planned processes; it does not remediate audit nonconformities."
+  },
+  "reason": "ISO 27001 Clause 10 Improvement; community 76% C.",
+  "sources": [
+   "https://www.iso.org/standard/27001"
+  ]
+ },
+ "217": {
+  "action": "change",
+  "key": "D",
+  "correct": "For an external-facing web system, the main assessment focus before go-live is whether input validation is enforced, because injection and other input-handling flaws are among the most exploited web weaknesses. Certificate checks are quick deployment prerequisites rather than the core of a security assessment.",
+  "wrong": {
+   "A": "A CA-signed certificate is necessary but is a simple configuration check, not the main assessment focus.",
+   "B": "Internally signed certificates would not be trusted by external users and are the wrong choice.",
+   "C": "Assessing the URL is not a meaningful security assessment focus."
+  },
+  "reason": "Input validation is the core web risk (OWASP); community 70% D.",
+  "sources": [
+   "https://owasp.org/www-project-top-ten/",
+   "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html"
+  ]
+ },
+ "231": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Rootkits subvert the operating system so that tools running on it return false information, and much of their activity exists only in volatile memory. Capturing memory quickly preserves that state, and memory analysis can reveal hidden processes, hooks and drivers that the compromised OS conceals.",
+  "wrong": {
+   "A": "Disk imaging is slow and many rootkit artifacts are not visible on disk.",
+   "B": "Live response relies on querying the running system, which the rootkit can manipulate to hide itself.",
+   "D": "Malware analysis is performed on a sample after collection; it is not a collection technique."
+  },
+  "reason": "Memory capture defeats rootkit concealment; community split B 52% / C 48%.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/86/final"
+  ]
+ },
+ "232": {
+  "action": "change",
+  "key": "D",
+  "correct": "The finding concerns business continuity and disaster recovery, which relate to the availability of the service. SOC 2 reports address the Trust Services Criteria of security, availability, processing integrity, confidentiality and privacy, so an availability deficiency is reported in a SOC 2 context.",
+  "wrong": {
+   "A": "SAS 70-1 is not a real report type, and SAS 70 has been superseded.",
+   "B": "SAS 70 was replaced by SSAE 16/18 and the SOC framework.",
+   "C": "SOC 1 covers internal control over financial reporting, not continuity and availability controls."
+  },
+  "reason": "BC/DR is an availability matter under SOC 2 Trust Services Criteria; community 79% D.",
+  "sources": [
+   "https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2"
+  ]
+ },
+ "234": {
+  "action": "change",
+  "key": "A",
+  "correct": "Before any migration decision, the CISO must understand what is being protected: the classification, regulatory obligations and control requirements of the firm's applications and data. Those requirements decide what can move to the cloud, under which model and with which controls and contract terms.",
+  "wrong": {
+   "B": "A vendor risk assessment needs known requirements to assess the vendor against.",
+   "C": "A migration roadmap should be built once the control requirements of each workload are known.",
+   "D": "Contract responsibilities can only be defined after the required controls are identified."
+  },
+  "manager": "Know your assets and their requirements first; vendors, contracts and roadmaps follow from them.",
+  "reason": "Requirements before roadmap; community 52% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/144/final"
+  ]
+ },
+ "246": {
+  "action": "change",
+  "key": "C",
+  "correct": "A DR plan is only useful if it reflects the current environment, people and dependencies. Plan maintenance, regularly reviewing and updating the plan after changes and tests, must always be part of the DR process.",
+  "wrong": {
+   "A": "Inventory review is one activity within plan maintenance, not the overarching requirement.",
+   "B": "Financial analysis belongs to the business impact analysis, not to every DR process.",
+   "D": "Vendor review is relevant only where recovery depends on suppliers."
+  },
+  "reason": "Plan maintenance is a mandatory lifecycle element (NIST SP 800-34); community 93% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+  ]
+ },
+ "247": {
+  "action": "change",
+  "key": "A",
+  "correct": "In Agile, acceptance criteria define what the customer will accept as done for each story or release. They are written by, or with, the business customer or product owner, who represents the business need that the release must satisfy.",
+  "wrong": {
+   "B": "Developers build to the acceptance criteria rather than set them.",
+   "C": "Testers verify against acceptance criteria but do not decide what the business will accept.",
+   "D": "Project managers coordinate delivery and are not the source of business acceptance."
+  },
+  "reason": "Customer/product owner owns acceptance criteria; community 53% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/218/final"
+  ]
+ },
+ "252": {
+  "action": "change",
+  "key": "D",
+  "correct": "Digest authentication uses a challenge-response mechanism in which the client sends a hash of the password combined with a server nonce, so the password itself never crosses the network. Of the options, it is the only method whose design inherently protects the credentials.",
+  "wrong": {
+   "A": "Forms-based authentication sends the password as entered and depends entirely on TLS for protection.",
+   "B": "Self-registration is an enrolment process, not an authentication method.",
+   "C": "Basic authentication sends credentials Base64-encoded, which is trivially reversible."
+  },
+  "reason": "Only option with intrinsic credential protection (RFC 7616); community 100% D.",
+  "sources": [
+   "https://www.rfc-editor.org/rfc/rfc7616",
+   "https://www.rfc-editor.org/rfc/rfc7617"
+  ]
+ },
+ "255": {
+  "action": "change",
+  "key": "B",
+  "correct": "A security program exists to serve the organization's goals, so the first step is defining its objectives for security and risk mitigation. Those objectives determine which standards and frameworks fit, what the target profile is and which gaps matter, as the NIST Cybersecurity Framework process begins with prioritizing and scoping by mission objectives.",
+  "wrong": {
+   "A": "Past assessments are an input to gap analysis, after objectives are set.",
+   "C": "Mapping current practice to frameworks is a gap analysis that needs defined objectives to be meaningful.",
+   "D": "Choosing best practices before objectives risks implementing controls that do not fit the organization."
+  },
+  "manager": "Start with business objectives and risk appetite; frameworks are tools to meet them.",
+  "reason": "Objectives first (NIST CSF); community 100% B.",
+  "sources": [
+   "https://www.nist.gov/cyberframework",
+   "https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final"
+  ]
+ },
+ "258": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Writing code in a consistent, standard way makes it easier to review and audit, and that in turn helps protect the application: reviewers can spot defects, insecure constructs or malicious insertions more readily. Secure coding standards exist for both auditability and protection.",
+  "wrong": {
+   "B": "Copying code is not a goal of secure coding standards.",
+   "C": "Enhancing code is a maintainability benefit, not the security purpose the stem pairs with auditing.",
+   "D": "Executing code is unrelated to consistency of coding style."
+  },
+  "reason": "Low-value item but A is the only security-relevant option; community 60% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/218/final"
+  ]
+ },
+ "260": {
+  "action": "change",
+  "key": "D",
+  "correct": "Key risk indicators are metrics that signal changes in risks that could affect the organization's ability to achieve its objectives. In a strategic risk assessment, KRIs capture the items most likely to affect organizational success and give early warning of them.",
+  "wrong": {
+   "A": "Threat analysis identifies threat sources and events but is not specifically about factors affecting strategic success.",
+   "B": "Vulnerability analysis examines weaknesses rather than success factors.",
+   "C": "KPIs measure performance already achieved rather than risks to future success, and are not part of a risk assessment as such."
+  },
+  "reason": "KRIs track risks to objectives; community 61% D. Low confidence item.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/ir/8286/final"
+  ]
+ },
+ "266": {
+  "action": "change",
+  "key": "B",
+  "correct": "Continuous monitoring requires ongoing awareness of configurations, vulnerabilities and changes. For an application on personal phones, this depends on tight integration of application management, configuration management and phone (mobile device) management, so that posture data is collected, compared against baselines and acted upon continuously.",
+  "wrong": {
+   "A": "Carrier reports cover network-level events and are neither continuous nor focused on application posture.",
+   "C": "Tracking all events and cellular traffic on personal phones is intrusive and only one data source.",
+   "D": "A SIEM dashboard aggregates data but depends on the integrated management processes to supply it."
+  },
+  "reason": "Continuous monitoring rests on integrated CM/MDM (NIST SP 800-137); community 74% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/137/final",
+   "https://csrc.nist.gov/pubs/sp/800/124/r2/final"
+  ]
+ },
+ "267": {
+  "action": "change",
+  "key": "D",
+  "correct": "The business requires high interconnectedness among sites of differing sensitivity, so isolation is not acceptable. Aligning risk across all interconnected elements, so each connection and site is protected consistently and critical threats are detected and handled anywhere, secures the environment while preserving the needed connectivity.",
+  "wrong": {
+   "A": "A shadow environment adds cost and complexity without addressing risk across the interconnections.",
+   "B": "Isolating critical devices conflicts with the stated need for high interconnectedness.",
+   "C": "Perimeter-only layering ignores the internal sensitivity differences between interconnected sites."
+  },
+  "manager": "Security design must enable the business requirement; manage risk consistently across the connections instead of breaking them.",
+  "reason": "Isolation contradicts stem requirement; community 51% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/39/final"
+  ]
+ },
+ "268": {
+  "action": "change",
+  "key": "A",
+  "correct": "APT tooling often runs only in memory to avoid leaving disk artifacts, and in a live virtualized environment memory can be captured easily through hypervisor snapshots. Memory forensics reveals hidden processes, injected code and network connections, making it the most useful technique for live APT intrusions.",
+  "wrong": {
+   "B": "Log analysis is useful, but APT actors commonly tamper with or evade logs.",
+   "C": "Reverse engineering applies to samples after collection, not to handling the live intrusion.",
+   "D": "Antivirus is signature-based and largely ineffective against advanced custom tooling."
+  },
+  "reason": "Memory forensics suits live VM APT response; community 75% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/86/final"
+  ]
+ },
+ "271": {
+  "action": "change",
+  "key": "D",
+  "correct": "Two risks stand out: HVAC intakes at ground level are exposed to tampering or contamination, and water-based pre-action sprinklers on floors above could leak or discharge into the server room. Adding physical protection around the intakes and changing the upper-floor suppression to a gaseous FM-200 system addresses both risks.",
+  "wrong": {
+   "A": "Removing UV filters weakens air treatment, and a dry-pipe system on upper floors is still water-based.",
+   "B": "Replacing the server room's clean-agent Aero-K system with pre-action introduces water to the server room.",
+   "C": "More UV filters do nothing about intake exposure, and the server room already has an appropriate clean agent."
+  },
+  "reason": "D addresses both intake exposure and water above server room; community 59% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  ]
+ },
+ "273": {
+  "action": "change",
+  "key": "D",
+  "correct": "With SAML, the user authenticates only to the identity provider, and the service provider receives a signed assertion instead of the user's password. The web application never handles or stores the password, removing a major source of credential exposure, which is the primary security benefit.",
+  "wrong": {
+   "A": "Single sign-on is mainly a usability and administration benefit rather than the primary security benefit.",
+   "B": "SAML depends on TLS for transport confidentiality but does not provide it itself.",
+   "C": "Less data entry on forms is a usability benefit."
+  },
+  "reason": "Stem says PRIMARY security benefit; community 52% D vs 48% A.",
+  "sources": [
+   "https://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf",
+   "https://pages.nist.gov/800-63-3/sp800-63c.html"
+  ]
+ },
+ "274": {
+  "action": "change",
+  "key": "D",
+  "correct": "For COTS software the organization cannot modify the code itself; weaknesses are prevented and corrected through vendor updates and patches. Examining the software updating and patching process ensures fixes are available, timely and applied in the cloud environment.",
+  "wrong": {
+   "A": "An end-of-life schedule is planning information, not a way to fix weaknesses.",
+   "B": "A sandbox contains a compromise but neither prevents nor corrects the weaknesses.",
+   "C": "Accountability for the application's security cannot be transferred to the cloud provider."
+  },
+  "reason": "Patching is the only prevent-and-correct lever for COTS; community 70% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+  ]
+ },
+ "275": {
+  "action": "keep",
+  "key": "A",
+  "correct": "An inference attack derives sensitive information a user is not authorized to see from information they are authorized to access. A customer service employee who deduces unreleased quarterly sales from the order data visible to them is performing inference.",
+  "wrong": {
+   "B": "Aggregation combines many lower-sensitivity items into a more sensitive whole; the classic exam distinction treats deducing a hidden fact as inference.",
+   "C": "Polyinstantiation is a defense that creates multiple versions of data at different levels, not an attack.",
+   "D": "Data mining is an analytical technique, not a database attack class."
+  },
+  "reason": "Classic inference example; community 70% A.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/inference"
+  ]
+ },
+ "278": {
+  "action": "change",
+  "key": "D",
+  "correct": "The success of patch management is measured by verifying outcomes: auditing and assessing systems to confirm that approved patches were actually deployed, none were missed, and systems are in the expected state. Metrics from audits show whether the process works.",
+  "wrong": {
+   "A": "Change management governs how patches are approved and deployed but does not measure success.",
+   "B": "Configuration management maintains baselines but is not itself the measure of patch success.",
+   "C": "Analysis and impact assessment is done before deployment to decide on a patch, not to measure results."
+  },
+  "reason": "Audit/assessment verifies effectiveness (NIST SP 800-40); community 81% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+  ]
+ },
+ "279": {
+  "action": "change",
+  "key": "D",
+  "correct": "Employees cannot know which data must not be released publicly unless the organization has defined it. A data classification policy establishes sensitivity levels and handling rules, which is the foundation that training, encryption and monitoring then enforce.",
+  "wrong": {
+   "A": "A reporting policy reacts after data is exposed.",
+   "B": "Encryption does not stop authorized users from posting data they do not realize is sensitive.",
+   "C": "Training is needed, but it teaches people to apply a classification scheme that must exist first."
+  },
+  "manager": "Define and classify what must be protected before training people or deploying technology.",
+  "reason": "Classification precedes handling rules; community 72% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/60/v1/r1/final"
+  ]
+ },
+ "284": {
+  "action": "change",
+  "key": "A",
+  "correct": "Allowing only tested, approved code to execute on the SCADA device is an application allowlisting approach. It blocks any unauthorized executable, script or firmware, which most broadly reduces the device's exposure to malware and fits the static nature of ICS software.",
+  "wrong": {
+   "B": "Disabling all CLIs impairs maintenance and does not stop malware delivered other ways.",
+   "C": "Blocking NetBIOS ports 138 and 139 closes only one propagation path.",
+   "D": "Prohibiting insecure scripting languages covers only one subset of unauthorized code."
+  },
+  "reason": "Allowlisting is the broad ICS control (NIST SP 800-82); community 89% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/82/r3/final",
+   "https://csrc.nist.gov/pubs/sp/800/167/final"
+  ]
+ },
+ "286": {
+  "action": "change",
+  "key": "C",
+  "correct": "The draft contract does not address software security at all, so the first fix is to create a binding obligation: the contract must require the vendor to deliver security capabilities. Rights to audit, code reviews and service levels only have value once that underlying obligation exists.",
+  "wrong": {
+   "A": "Requiring code reviews is one specific activity and narrower than the missing security obligation.",
+   "B": "A right to audit is useful but gives nothing to audit against if no security obligations exist.",
+   "D": "An SLA governs service levels; the underlying security obligation belongs in the contract itself."
+  },
+  "manager": "Establish the contractual requirement first; enforcement mechanisms such as audits depend on it.",
+  "reason": "Obligation must exist before audit rights; community 67% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+  ]
+ },
+ "287": {
+  "action": "change",
+  "key": "C",
+  "correct": "Data loss prevention inspects data in motion and enforces policy on what content may be sent to destinations such as cloud applications. Deployed for a cloud application, DLP ensures only authorized data is transmitted to it and blocks sensitive data that policy forbids.",
+  "wrong": {
+   "A": "A HIPS protects the host against malicious activity but does not judge whether data is authorized for transmission.",
+   "B": "An ACL controls network reachability by address and port, not the content of the data sent.",
+   "D": "File integrity monitoring detects changes to files; it does not control what data is sent."
+  },
+  "reason": "Only DLP governs which data content is sent; community 59% C. Imprecise stem.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/data_loss_prevention"
+  ]
+ },
+ "299": {
+  "action": "change",
+  "key": "A",
+  "correct": "Life safety comes first. A mantrap must let occupants escape in an emergency such as a fire or power failure, so the outer door is designed with an alarmed emergency release that opens it while alerting security.",
+  "wrong": {
+   "B": "A mantrap is designed to admit one person at a time, so forbidding entry alone inverts its purpose.",
+   "C": "Hiding the mantrap from CCTV removes a useful detective control.",
+   "D": "Allowing both doors to be open at once defeats the interlock that makes a mantrap work."
+  },
+  "manager": "People's safety is always the top priority, so emergency egress is a mandatory design feature.",
+  "reason": "Interlock forbids D; emergency egress is required; community 94% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/116/r1/final"
+  ]
+ },
+ "303": {
+  "action": "change",
+  "key": "B",
+  "correct": "The security assessment plan is prepared before testing and sets out scope, rules of engagement and procedures, including when and how to notify parent organizations, law enforcement and incident response teams. Requirements must be documented before testing begins, not afterwards.",
+  "wrong": {
+   "A": "The security assessment report records results after testing, too late to define notification requirements.",
+   "C": "Unit test results are developer artifacts with no notification role.",
+   "D": "A system integration plan covers integrating components, not assessment notification rules."
+  },
+  "reason": "NIST SP 800-115/800-53A: assessment plan holds rules of engagement; community 100% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/115/final",
+   "https://csrc.nist.gov/pubs/sp/800/53a/r5/final"
+  ]
+ },
+ "304": {
+  "action": "keep",
+  "key": "D",
+  "correct": "In the NIST system development life cycle the second phase is development/acquisition, where requirements are defined and candidate products are evaluated and procured. Assessing the security of various brands of mobile devices before choosing one is an acquisition activity that falls in this phase.",
+  "wrong": {
+   "A": "Implementation is when the selected device is deployed and configured, after selection.",
+   "B": "Operations and maintenance concerns managing devices already in use.",
+   "C": "Disposal deals with retiring devices and sanitizing data."
+  },
+  "reason": "Development/Acquisition phase per NIST SDLC; community 100% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/64/r2/final"
+  ]
+ },
+ "313": {
+  "action": "change",
+  "key": "A",
+  "correct": "The SDN controller receives requirements from applications through the northbound interface and translates them into forwarding rules that it pushes to network devices through the southbound interface. It is the component responsible for translation.",
+  "wrong": {
+   "B": "The SDN datapath forwards traffic according to rules it receives; it does not translate requirements.",
+   "C": "Northbound interfaces are the channel through which requirements reach the controller, not the translator.",
+   "D": "SDN applications express requirements rather than translating them."
+  },
+  "reason": "ONF SDN architecture: controller translates requirements; community 68% A.",
+  "sources": [
+   "https://opennetworking.org/sdn-definition/"
+  ]
+ },
+ "317": {
+  "action": "change",
+  "key": "C",
+  "correct": "Design decisions for a cyber-physical system, including how resilient it must be, depend on understanding its risks: what can fail, how it can be attacked and what physical harm could result. A risk assessment is therefore the first consideration, and it drives the resilience, topology and detection requirements.",
+  "wrong": {
+   "A": "Detecting attackers is an operational capability derived from the risk assessment.",
+   "B": "Network topology is a design detail chosen after risks and requirements are known.",
+   "D": "Resiliency is a vital design property, but its required level is derived from the risk assessment."
+  },
+  "manager": "Assess risk first; it tells you how much resilience, segmentation and monitoring the system needs.",
+  "reason": "Risk assessment precedes design properties; community 54% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final",
+   "https://csrc.nist.gov/pubs/sp/800/82/r3/final"
+  ]
+ },
+ "331": {
+  "action": "retire",
+  "key": "B",
+  "reason": "Verifying a signature requires the sender's public key, which is not offered; recipient's public key and sender's private key are both wrong, and the hash alone does not verify authenticity.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/fips/186-5/final"
+  ]
+ },
+ "332": {
+  "action": "change",
+  "key": "B",
+  "correct": "A security officer is most effective when security is built into the organization's business strategies. Security aligned with business objectives gains executive support, funding and adoption, while security pursued separately from the business is resisted or bypassed.",
+  "wrong": {
+   "A": "Good security plans are an output of effective, business-aligned leadership.",
+   "C": "Regulatory knowledge is necessary but narrower than aligning security with the business.",
+   "D": "Analyzing strengths and weaknesses is one input to strategy, not the main driver of effectiveness."
+  },
+  "manager": "Security exists to enable the business; aligning with business strategy is what makes a security leader effective.",
+  "reason": "Governance aligns security to business strategy; community 100% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/100/upd1/final"
+  ]
+ },
+ "344": {
+  "action": "change",
+  "key": "C",
+  "correct": "An internal security control assessment evaluates whether controls are implemented correctly and effective against defined expectations. It is planned from a recognized control framework, such as NIST SP 800-53 with SP 800-53A assessment procedures, which supplies the controls, assessment objectives and criteria.",
+  "wrong": {
+   "A": "Planning around known breaches is reactive and covers only past failures.",
+   "B": "Reconnaissance is a penetration testing step that simulates an attacker, not a control assessment design step.",
+   "D": "Vulnerability scans give technical findings, a narrower basis than a control framework."
+  },
+  "reason": "Control assessments plan from a control framework (SP 800-53A); community B 44% / C 39%.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53a/r5/final"
+  ]
+ },
+ "345": {
+  "action": "retire",
+  "key": "D",
+  "reason": "OWASP SAMM describes itself as risk-driven and tailored to an organization's risks but does not use any of the four option terms; votes split D 42 / B 33 / C 25 with no authoritative basis to choose.",
+  "sources": [
+   "https://owaspsamm.org/about/"
+  ]
+ },
+ "346": {
+  "action": "retire",
+  "key": "",
+  "reason": "Drag-and-drop matching item preserved only as run-together figure text; cannot be rendered as multiple choice.",
+  "sources": []
+ },
+ "349": {
+  "action": "change",
+  "key": "A",
+  "correct": "The financial risk arises from defects and vulnerabilities in third-party software embedded in the machine. Requiring thorough testing by an accredited independent tester before purchase finds those problems early and actually reduces the risk, and the results can inform whether to buy at all.",
+  "wrong": {
+   "B": "Offline performance testing checks throughput, not the software defects that drive the risk.",
+   "C": "Calculating possible loss measures the risk but does nothing to reduce it.",
+   "D": "A firewall is a post-purchase deployment control and does not address software quality."
+  },
+  "reason": "Stem asks to minimize (reduce) risk before purchase; community split C 55% / A 45%.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+  ]
+ },
+ "354": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The new requirements are a shorter recovery time objective and more frequent data captures (a tighter recovery point). Virtualization supports frequent snapshots and rapid restoration or failover of entire servers, improving both RTO and RPO.",
+  "wrong": {
+   "B": "Antivirus helps prevent infection but does nothing to speed recovery.",
+   "C": "A HIPS is preventive and does not improve recovery objectives.",
+   "D": "Process isolation limits damage but does not provide faster restoration or more frequent data capture."
+  },
+  "reason": "Only option addressing RTO/RPO; community 100% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+  ]
+ },
+ "366": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Encrypting data at rest across the entire SAN covers all CUI wherever it is stored, removes the effort and risk of deciding which data needs encryption, and is transparent and centrally managed. That makes it the most efficient and cost-effective way to meet the contractual requirement.",
+  "wrong": {
+   "A": "Logical separation plus back-end encryption management adds complexity and risks CUI landing outside the protected scope.",
+   "B": "Virtualization-layer encryption with separation adds overhead and scoping risk without better coverage.",
+   "C": "Encrypting only what the client deems critical risks failing the requirement to protect all CUI."
+  },
+  "reason": "Broad, simple coverage is most efficient; community 45% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/171/r3/final"
+  ]
+ },
+ "369": {
+  "action": "change",
+  "key": "D",
+  "correct": "Voice traffic is highly sensitive to latency, jitter and packet loss. Deterministic routing provides predictable paths and consistent delay, which becomes more essential to assure quality and availability when the WAN carries converged applications such as VoIP.",
+  "wrong": {
+   "A": "Boundary routing concerns edge connectivity and is not specifically more important for voice.",
+   "B": "CIDR is an addressing and aggregation scheme unaffected by traffic type.",
+   "C": "IP routing lookups happen for every packet regardless of whether VoIP is present."
+  },
+  "reason": "Predictable delay is key for VoIP; community 64% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/58/final"
+  ]
+ },
+ "371": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Devices that cannot perform 802.1X authentication are commonly placed on a dedicated VLAN with access restricted to what they need, such as the print servers. The printers keep working while any compromise or misuse of those ports reaches very little of the network.",
+  "wrong": {
+   "A": "MAC-based port security is easily bypassed by spoofing and, alone, still gives the port broad network access.",
+   "B": "802.1X is relevant to every device on a controlled port; doing nothing leaves ports unusable or uncontrolled.",
+   "C": "An 802.1X bridge is not a standard solution."
+  },
+  "reason": "Segmentation is the standard accommodation; community 61% D; MAB/port security is a credible alternative.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+  ]
+ },
+ "373": {
+  "action": "change",
+  "key": "D",
+  "correct": "Endpoint detection and response agents continuously monitor endpoint activity and send telemetry to a central database, where it is stored and analyzed to detect, investigate and respond to threats.",
+  "wrong": {
+   "A": "Antivirus detects malware locally and does not record activity for central analysis.",
+   "B": "A HIDS monitors individual hosts and typically alerts rather than centrally recording detailed telemetry.",
+   "C": "SOAR orchestrates and automates workflows using alerts from other tools; it does not monitor devices."
+  },
+  "reason": "EDR matches monitor-and-record-centrally; community 67% D.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/endpoint_detection_and_response"
+  ]
+ },
+ "374": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Human life is always the first priority. After that, a data center exists to house and process the organization's data and the hardware that supports it, so site planning focuses on protecting data and hardware from physical and environmental threats.",
+  "wrong": {
+   "B": "Property and operations are broader business concerns, less specific to what a data center site must protect.",
+   "C": "Resources and reputation are indirect consequences rather than the direct objects of site protection.",
+   "D": "Profits and assets are financial outcomes, not what physical site design directly protects."
+  },
+  "manager": "Life safety first, then the core assets the facility exists to protect.",
+  "reason": "Most concrete data-center asset grouping; community 59% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  ]
+ },
+ "375": {
+  "action": "change",
+  "key": "C",
+  "correct": "A Service Level Requirement captures the customer's needs and expectations for a service, written from the client's viewpoint. It is the input used to negotiate the SLA, which is the agreed commitment between both parties.",
+  "wrong": {
+   "A": "A BIA analyzes the impact of losing business functions; it does not specify services.",
+   "B": "An SLA is a negotiated agreement between provider and client, not the client's own viewpoint.",
+   "D": "A service level report measures actual performance against the SLA after the fact."
+  },
+  "reason": "ITIL: SLR is the customer requirement; community 83% C.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/service_level_agreement"
+  ]
+ },
+ "376": {
+  "action": "change",
+  "key": "D",
+  "correct": "Encapsulation bundles data with the methods that operate on it and hides internal state behind a defined interface. This data hiding prevents other code from directly accessing or corrupting an object's internals and adds a layer of protection in depth.",
+  "wrong": {
+   "A": "Polymorphism lets objects share an interface for flexibility; it adds no protection.",
+   "B": "Inheritance promotes reuse and can expose parent internals, weakening isolation.",
+   "C": "Polyinstantiation is a multilevel database technique, not an object-oriented programming feature."
+  },
+  "reason": "Encapsulation is the OOP data-hiding feature; community 50% D.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/encapsulation"
+  ]
+ },
+ "379": {
+  "action": "change",
+  "key": "D",
+  "correct": "You cannot patch or monitor a component you do not know you have. Maintaining a software inventory (including open source dependencies, often as a software bill of materials) is the first step of the process that would have let the organization track and fix the vulnerable component.",
+  "wrong": {
+   "A": "Application allowlisting controls which programs run, not which libraries are bundled in a web application.",
+   "B": "Remediation depends on first knowing the vulnerable component exists.",
+   "C": "A WAF is a compensating runtime control, not the first step in preventing a vulnerable component."
+  },
+  "manager": "Asset inventory is the foundation of vulnerability management; every later step depends on it.",
+  "reason": "Inventory/SBOM first; community 50% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/218/final",
+   "https://owasp.org/www-project-dependency-check/"
+  ]
+ },
+ "383": {
+  "action": "change",
+  "key": "D",
+  "correct": "Whole device encryption makes the data unreadable the moment the device is stolen, without relying on the device ever reconnecting to receive a command. Key escrow keeps the organization able to recover data. Remote wipe only works if the thief lets the device come online.",
+  "wrong": {
+   "A": "Remote wipe depends on the device connecting to the network, which a thief can prevent.",
+   "B": "Geolocation may help recover the hardware but does not protect the data.",
+   "C": "A VPN protects data in transit, not data stored on a stolen device."
+  },
+  "reason": "Encryption protects unconditionally; wipe depends on connectivity; community split A 53 / D 47.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/124/r2/final",
+   "https://csrc.nist.gov/pubs/sp/800/111/final"
+  ]
+ },
+ "385": {
+  "action": "retire",
+  "key": "C",
+  "reason": "'MUST' has no defensible single answer: a cloud-native horizontally scalable custom app can be built on IaaS or PaaS; community split C 50 / B 45.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/145/final"
+  ]
+ },
+ "388": {
+  "action": "keep",
+  "key": "A",
+  "correct": "ASLR randomizes the base addresses of the stack, heap, executable and libraries each time a program loads. Buffer overflow exploits rely on knowing where code or data sits in memory, so randomization makes successful exploitation unreliable.",
+  "wrong": {
+   "B": "The MMU translates addresses and enforces page permissions, supporting other protections, but is not itself an anti-overflow mechanism.",
+   "C": "Stack and heap allocation is normal memory organization and is where overflows occur.",
+   "D": "DRAM is a memory technology with no protective function."
+  },
+  "reason": "Correct on the merits; community 83% A.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/address_space_layout_randomization"
+  ]
+ },
+ "391": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Quality assurance is the independent function responsible for confirming that code has been tested and verified against requirements. A QA reviewer is separate from the developer and accountable for verification, which is exactly what the stem asks for.",
+  "wrong": {
+   "A": "A peer developer gives independent code review, but verification that testing is complete is QA's role.",
+   "C": "The developer who wrote the code cannot independently verify it.",
+   "D": "A manager usually lacks the technical depth and independence to verify the code."
+  },
+  "reason": "Stem emphasizes tested and verified, QA's role; community A 54 / B 46.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/218/final"
+  ]
+ },
+ "392": {
+  "action": "change",
+  "key": "A",
+  "correct": "A material weakness is a significant deficiency in controls. To judge whether the delayed deposits resulted from one, the regulator would review the business continuity plan, which shows what the bank had planned and put in place to keep critical processes such as transaction processing running through a database failure.",
+  "wrong": {
+   "B": "The BIA shows criticality and impact but not whether controls to continue operations existed and were adequate.",
+   "C": "A COOP is a government continuity construct, not the bank's primary document.",
+   "D": "ERP is business software, not a document a regulator would review for this purpose."
+  },
+  "reason": "Material weakness concerns adequacy of continuity controls (BCP); community 67% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
+  ]
+ },
+ "395": {
+  "action": "change",
+  "key": "D",
+  "correct": "A trusted third party, such as a federation hub or bridge certificate authority, lets each organization establish a single trust relationship with the hub instead of with every other member. This scales to networks of dozens of organizations.",
+  "wrong": {
+   "A": "IDaaS is a delivery model for identity services, not the trust component that links organizations.",
+   "B": "ABAC is an access control model, not a federation trust component.",
+   "C": "Cross-certification creates pairwise trust, which grows quadratically and does not scale to dozens of organizations."
+  },
+  "reason": "TTP/hub model scales; cross-certification does not; community 57% D.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/trusted_third_party"
+  ]
+ },
+ "401": {
+  "action": "change",
+  "key": "C",
+  "correct": "Trustworthy software is commonly described by facets of safety, reliability, availability, resilience and security: the software behaves as expected, keeps working, recovers from disruption and resists attack. These are the properties supply chain assurance seeks to establish.",
+  "wrong": {
+   "A": "Functionality and accuracy are general quality attributes, not the facets of trustworthiness.",
+   "B": "This list is information security attributes (close to the Parkerian hexad), not software trustworthiness facets.",
+   "D": "Reparability and upgradability are maintainability characteristics, not trustworthiness facets."
+  },
+  "reason": "Standard trustworthiness facets (Trustworthy Software Foundation / PAS 754); community 100% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final"
+  ]
+ },
+ "411": {
+  "action": "keep",
+  "key": "B",
+  "correct": "If deprovisioning is done incorrectly, accounts of departed employees, contractors or moved staff remain active with nobody monitoring them. These orphaned accounts are a common route for unauthorized access and are hard to detect, making deprovisioning the highest-risk stage.",
+  "wrong": {
+   "A": "Errors in propagating changes usually cause access failures that users quickly report.",
+   "C": "Provisioning errors matter, but the account belongs to an active, monitored user whose access is reviewed.",
+   "D": "Maintenance errors generally surface quickly through normal use and reviews."
+  },
+  "reason": "Orphaned accounts are the classic greatest IAM risk; community 61% B.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  ]
+ },
+ "414": {
+  "action": "change",
+  "key": "D",
+  "correct": "Operating system identification (fingerprinting) is performed during scanning, when the tool probes the host and infers its OS from responses. If the OS was misidentified, vulnerabilities checked against the wrong platform produce invalid findings, so the error most likely occurred in scanning.",
+  "wrong": {
+   "A": "Report writing reflects scan results; it does not determine the OS.",
+   "B": "Detection is not the step where OS fingerprinting is performed in the usual process model.",
+   "C": "Enumeration extracts details such as users and shares after hosts and services are identified."
+  },
+  "reason": "OS fingerprinting is a scanning activity; community 71% D.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/115/final"
+  ]
+ },
+ "416": {
+  "action": "change",
+  "key": "D",
+  "correct": "A data processor may only process personal data according to the controller's documented instructions. The vendor's belief that extra processing is allowed can only rest on a contract that is vague and fails to define permitted use. This is not a valid justification, but it is the only option that explains the vendor's rationale and points to the fix: specify permitted processing in the agreement.",
+  "wrong": {
+   "A": "Encryption and limited staff access concern confidentiality, not authority to process data.",
+   "B": "The cloud provider is not the data owner; the organization that collected the data is.",
+   "C": "A processor has no authority to direct processing; it acts only on the controller's instructions."
+  },
+  "reason": "C is legally false (GDPR Art. 28-29); community 84% D.",
+  "sources": [
+   "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  ]
+ },
+ "420": {
+  "action": "change",
+  "key": "C",
+  "correct": "Hypervisor management is the most sensitive function in a virtualized environment. Carrying management traffic over separate physical NICs and a separate physical network isolates it completely from guest traffic and does not depend on the virtual switching layer being correctly configured or uncompromised.",
+  "wrong": {
+   "A": "A host-based firewall runs on the same system it protects and is weaker than physical separation.",
+   "B": "A dedicated virtual segment helps but relies on virtual switching, which a hypervisor compromise could undermine.",
+   "D": "Denying VM group permissions is authorization within the management interface, not protection of the interface itself."
+  },
+  "reason": "Physical separation of management network (NIST SP 800-125); community 75% C.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/125/final",
+   "https://csrc.nist.gov/pubs/sp/800/125/a/r1/final"
+  ]
+ },
+ "423": {
+  "action": "keep",
+  "key": "B",
+  "correct": "NIST incident handling guidance states that as soon as the team suspects an incident, it should immediately start recording all facts about it. Contemporaneous documentation supports analysis, decision-making, notification and any later legal action.",
+  "wrong": {
+   "A": "Containment strategy is chosen after the incident is analyzed and understood.",
+   "C": "Identifying the attacker is a late and often unachievable activity that diverts effort from response.",
+   "D": "Management is notified per the plan, but recording facts starts first and informs that notification."
+  },
+  "reason": "NIST SP 800-61r2 section 3.2.5: record all facts immediately when an incident is suspected.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/61/r2/final",
+   "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+  ]
+ },
+ "447": {
+  "action": "keep",
+  "key": "B",
+  "correct": "An ISMS, especially one certified to ISO/IEC 27001, provides independent evidence that security is managed systematically according to recognized best practice. That demonstrable adherence builds the confidence of customers and partners, which is the primary benefit among the options offered.",
+  "wrong": {
+   "A": "Correlating system events to show system health describes a SIEM, not an ISMS.",
+   "C": "Better awareness is one outcome of an ISMS, not its primary benefit.",
+   "D": "An ISMS supports compliance but does not by itself ensure user compliance with standards."
+  },
+  "reason": "Best available option; community 100% B.",
+  "sources": [
+   "https://www.iso.org/standard/27001"
+  ]
+ },
+ "449": {
+  "action": "keep",
+  "key": "D",
+  "correct": "WPA2 uses AES-CCMP, which includes a packet number in every frame; receivers discard frames whose number has already been seen. Replay protection was a specific design feature added to fix WEP, which had none.",
+  "wrong": {
+   "A": "Encryption control is vague; WEP also had encryption, so it does not identify a WPA2 design feature.",
+   "B": "WPA2 secures the wireless link and offers no malware protection.",
+   "C": "WPA2 does not provide availability; wireless networks remain vulnerable to jamming."
+  },
+  "reason": "Replay protection is a genuine designed WPA2 feature; option A is vague. Community 80% A, so low confidence.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/97/final"
+  ]
+ },
+ "452": {
+  "action": "change",
+  "key": "A",
+  "correct": "PCI SSC guidance on security awareness programs organizes training by audience: all personnel receive general awareness, specialized roles receive role-specific training, and management receives training on oversight responsibilities.",
+  "wrong": {
+   "B": "Standard, privileged and administrator are account types, not awareness audiences.",
+   "C": "Basic, intermediate and advanced are skill levels, not PCI awareness roles.",
+   "D": "Technical, operational and administrative are control categories, not training audiences."
+  },
+  "reason": "PCI SSC awareness guidance uses all personnel / specialized / management; community 100% A.",
+  "sources": [
+   "https://www.pcisecuritystandards.org/documents/PCI_DSS_V1.0_Best_Practices_for_Implementing_Security_Awareness_Program.pdf"
+  ]
+ },
+ "461": {
+  "action": "change",
+  "key": "A",
+  "correct": "Providing third-party partners with access is an identity and access management task. Identity as a Service is the cloud offering that federates partner identities, manages authentication and brokers access to applications, so it is the technology most commonly used for this purpose.",
+  "wrong": {
+   "B": "Firewall as a service filters traffic but does not manage partner identities or access.",
+   "C": "IaaS provides raw computing infrastructure, not access management.",
+   "D": "SaaS delivers applications that partners may access, but it is not the technology that provides the access."
+  },
+  "reason": "Partner access is an IAM function (IDaaS); community 100% A.",
+  "sources": [
+   "https://csrc.nist.gov/glossary/term/identity_as_a_service"
+  ]
+ },
+ "463": {
+  "action": "change",
+  "key": "A",
+  "correct": "The concern is privilege creep when people move between departments. With RBAC, a periodic business role review confirms that each person's assigned roles still match their current job and that the roles themselves grant only what the business function needs, removing obsolete access.",
+  "wrong": {
+   "B": "Line manager review helps but depends on managers understanding entitlements, and is narrower than a business role review.",
+   "C": "SoD review looks for conflicting duties, not retained access that causes no conflict.",
+   "D": "An access control matrix is a representation of permissions, not a review measure."
+  },
+  "reason": "Role review addresses privilege creep; community 56% A.",
+  "sources": [
+   "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+  ]
+ },
+ "482": {
+  "action": "change",
+  "key": "A",
+  "correct": "The right session timeout depends on the specific application's risk: the sensitivity of its data, where and how it is used, and what an abandoned session would expose. Application requirements capture these factors, so they should determine the timeout value.",
+  "wrong": {
+   "B": "Best practices are a useful starting reference but do not reflect the specific application's risk.",
+   "C": "Industry feedback is vague and not a basis for a security control value.",
+   "D": "Management feedback is an input to requirements rather than the basis for the setting itself."
+  },
+  "reason": "Risk-based requirement per application (OWASP session guidance); community 100% A.",
+  "sources": [
+   "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html"
+  ]
+ },
+ "3": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The need is to simplify granting permissions to many people who share the same job duties. Role-based access control attaches permissions to a role that mirrors a job function, then places users in that role. Defining the role once covers everyone who holds the job, and moving a person between jobs is just a change of role membership.",
+  "wrong": {
+   "B": "Discretionary access control lets each object owner grant access individually, which multiplies administrative effort instead of reducing it.",
+   "C": "Content-dependent control decides access by looking at the data inside an object, which has nothing to do with grouping users by job.",
+   "D": "Rule-based control applies the same global rules to every subject, so it does not organize permissions around job responsibilities."
+  },
+  "manager": "Pick the model that scales administration with the organization's structure; tying permissions to job functions keeps provisioning consistent and auditable."
+ },
+ "6": {
+  "action": "keep",
+  "key": "D",
+  "correct": "The question asks for an actual component of the operating system. The security kernel is the hardware, firmware and software inside the trusted computing base that implements the reference monitor and mediates every interaction between subjects, the OS and the hardware. It is the concrete piece that provides those security interfaces.",
+  "wrong": {
+   "A": "The reference monitor is an abstract concept describing complete, tamper-proof mediation; the security kernel is what implements it.",
+   "B": "The trusted computing base is the entire set of protection mechanisms, which is broader than the specific component that provides the security interfaces.",
+   "C": "Time separation is an isolation technique for sharing resources over time, not an operating system component."
+  }
+ },
+ "7": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Risk management is the overall process of identifying risks, weighing them against the value of what is at stake and the cost of countermeasures, and choosing cost-effective responses. That trade-off between the operational and financial cost of protection and the gain in mission capability is exactly what the stem describes.",
+  "wrong": {
+   "A": "Performance testing measures how a system behaves under load and does not weigh protective costs against mission benefit.",
+   "B": "Risk assessment is the analysis step inside risk management; it informs the balance but does not make and implement the decisions.",
+   "C": "A security audit checks whether controls conform to a standard rather than balancing cost against capability."
+  }
+ },
+ "10": {
+  "action": "keep",
+  "key": "D",
+  "correct": "The problem is redundant data filling the storage area network. Deduplication finds repeated blocks or files and stores a single copy with references to it, directly removing the redundancy that is consuming capacity. It addresses the root cause on an ongoing basis.",
+  "wrong": {
+   "A": "Compression shrinks individual items but still keeps every duplicate copy, so it does not tackle redundancy.",
+   "B": "Caching keeps extra copies of frequently used data to speed access and consumes more space, not less.",
+   "C": "Replication deliberately creates additional copies of data, which would make the storage problem worse."
+  },
+  "manager": "Fix the cause of the waste rather than squeezing it; removing duplicates is the technical control that matches the stated business problem."
+ },
+ "20": {
+  "action": "keep",
+  "key": "C",
+  "correct": "A mantrap, now often called an access control vestibule, uses two interlocked doors so that only one authenticated person can pass at a time. Its main purpose is to stop someone from following an authorized person through a door, which is piggybacking or tailgating.",
+  "wrong": {
+   "A": "A mantrap does regulate traffic, but that is a side effect rather than the security reason for installing one.",
+   "B": "Air flow is a heating and ventilation concern, not a physical access control objective.",
+   "D": "Slowing people down happens as a by-product; preventing rapid movement is not the security goal."
+  },
+  "manager": "Ask which risk the control was bought to reduce; for a mantrap that risk is unauthorized entry riding on someone else's access."
+ },
+ "24": {
+  "action": "keep",
+  "key": "B",
+  "correct": "A SOC 1 report is the one in which a service organization describes its system and the control objectives and controls relevant to its customers' internal control over financial reporting. The focus on financial reporting is what identifies SOC 1.",
+  "wrong": {
+   "A": "SAS 70 was the older standard for these reports and has been superseded by the SSAE attestation standards that produce SOC reports.",
+   "C": "SOC 2 reports on controls related to security, availability, processing integrity, confidentiality and privacy rather than financial reporting.",
+   "D": "SOC 3 is a short, general-use summary of the same trust criteria as SOC 2 and does not address financial reporting controls."
+  }
+ },
+ "27": {
+  "action": "keep",
+  "key": "D",
+  "correct": "ITIL is a widely adopted framework of best practices for IT service management. It gives organizations defined processes for designing, delivering and improving IT services, which is how it helps reduce cost, control risk and improve service to customers.",
+  "wrong": {
+   "A": "Kanban is a visual workflow method for managing work in progress, not a service management framework.",
+   "B": "Lean Six Sigma is a general process-improvement methodology rooted in manufacturing quality, not specific to IT service management.",
+   "C": "ITSM is the general discipline of managing IT services; ITIL is the specific framework of practices for carrying it out."
+  },
+  "manager": "When asked for the best way to run IT services, choose the recognized framework that turns the discipline into repeatable processes."
+ },
+ "28": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Identity as a Service delivers identity and access management from a third-party provider. The most realistic reason to choose it is that the organization lacks the staff, skills or capacity to build and run an equivalent on-premises system, so buying the capability as a service fills that gap.",
+  "wrong": {
+   "B": "A third-party service is not inherently more secure; its security depends on the provider and on how the customer configures and oversees it.",
+   "C": "Outsourcing can share operational risk, but the organization stays accountable for its identities and data, so the risk is not simply transferred.",
+   "D": "Wanting more control through in-house development argues against adopting IDaaS rather than explaining the choice."
+  }
+ },
+ "29": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The user's browser ran a script delivered by a compromised website, and that script stole session cookies. Running attacker-supplied script in the victim's browser in the context of a trusted site is cross-site scripting, and cookie theft is one of its classic outcomes.",
+  "wrong": {
+   "A": "SQL injection targets the database behind an application, not scripts running in the user's browser.",
+   "B": "XML external entity attacks abuse server-side XML parsers rather than executing script in a browser.",
+   "D": "Cross-site request forgery tricks the browser into sending an unwanted request using an existing session; it does not run script to read cookies."
+  }
+ },
+ "30": {
+  "action": "keep",
+  "key": "B",
+  "correct": "The attack uses social engineering to get the victim to click a crafted link that sends a command to a web application where the victim is already logged in. The application trusts the request because it arrives with the victim's valid session, which is the definition of cross-site request forgery.",
+  "wrong": {
+   "A": "Clickjacking hides a legitimate control under a disguised page element to trick the user into clicking it, rather than sending a forged request through a link.",
+   "C": "Cross-site scripting injects script that runs in the victim's browser; it abuses the user's trust in a site rather than the site's trust in the user's session.",
+   "D": "Injection sends malicious input to an interpreter such as a database or shell and does not depend on the victim's existing session."
+  }
+ },
+ "31": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Cipher Feedback mode turns a block cipher into a self-synchronizing stream cipher. It encrypts the previous ciphertext to produce a keystream that is combined with the plaintext, so data can be processed in small units as it arrives rather than in full blocks.",
+  "wrong": {
+   "A": "Cipher Block Chaining is a block mode that processes whole blocks, each chained to the previous one.",
+   "B": "Electronic Code Book encrypts each block independently and works only as a block mode.",
+   "D": "A Feistel network is a design structure used to build block ciphers, not a mode that makes them behave as a stream cipher."
+  }
+ },
+ "36": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Data sovereignty is the principle that data is subject to the laws of the country or region where it is physically stored or processed. In cloud computing it is the concept that governs where data geographically resides and which jurisdiction's rules apply.",
+  "wrong": {
+   "A": "Data privacy rights describe what individuals can expect about the use of their personal information, not where it is stored.",
+   "C": "A data warehouse is an architecture for consolidating data for analysis, not a term about geographic location.",
+   "D": "Data subject rights are the specific entitlements individuals have, such as access or erasure, and are unrelated to storage location."
+  }
+ },
+ "39": {
+  "action": "keep",
+  "key": "D",
+  "correct": "The recovery point objective is the maximum period of data loss the business can tolerate, measured back from the moment of the outage. If backups or replication run every hour, up to an hour of data could be lost, so the RPO drives how often data must be protected.",
+  "wrong": {
+   "A": "RPO is a maximum tolerable loss expressed in time, not a minimum quantity of data that must be recovered.",
+   "B": "The time it takes to restore service is the recovery time objective, not the recovery point objective.",
+   "C": "RPO is not defined as a target percentage of lost data to recover."
+  }
+ },
+ "42": {
+  "action": "keep",
+  "key": "B",
+  "correct": "A Trusted Platform Module is a dedicated hardware chip that generates, stores and uses cryptographic keys so they are not exposed as ordinary files. It protects private keys from extraction and only allows their use after the platform is verified. Among the choices it is the only purpose-built hardware key store, which is what a certificate authority's private keys need.",
+  "wrong": {
+   "A": "A physically secured storage device only protects the media; once mounted, the keys sit on it as readable data.",
+   "C": "An encrypted flash drive is removable and decrypts the keys into the host when in use, exposing them.",
+   "D": "PKI is the overall framework of authorities, certificates and policies, not a place to store private keys."
+  },
+  "manager": "Protect the most valuable keys with dedicated tamper-resistant hardware; in a real enterprise CA a hardware security module would fill this role, and the TPM is the closest option offered."
+ },
+ "43": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The stem lists several different kinds of controls working together: barriers, card and PIN access, cameras, alarms and guards. Layering diverse physical, technical and human controls so that one failing does not expose the asset is the defense-in-depth approach.",
+  "wrong": {
+   "A": "Access control is only one of the layers listed and does not describe the overall layered approach.",
+   "B": "A SIEM collects and correlates log events; it is a single technical tool rather than the strategy described.",
+   "D": "A security perimeter is a boundary, while the stem describes multiple overlapping layers of protection."
+  },
+  "manager": "When many different controls are combined, name the strategy behind them; diverse layers mean an attacker must defeat several independent safeguards."
+ },
+ "44": {
+  "action": "keep",
+  "key": "D",
+  "correct": "The Fair Information Practices include a principle that individuals must be able to find out what information is held about them and obtain access to it. A patient requesting their own medical records through a portal is exercising that right of individual participation.",
+  "wrong": {
+   "A": "Purpose specification requires stating why data is collected at the time of collection, not giving subjects access to it.",
+   "B": "Collection limitation restricts how much personal data is gathered and how it is obtained.",
+   "C": "Use limitation prevents personal data from being used for purposes other than those specified without consent."
+  }
+ },
+ "55": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Anonymized test data should remain realistic enough to exercise the system while no longer relating to any real person, and the change should be irreversible. Replacing PII with randomized values achieves both: the data keeps its format and usefulness but cannot be mapped back to individuals.",
+  "wrong": {
+   "A": "Swapping shuffles real values between records, so genuine personal values remain in the dataset and can sometimes be re-linked.",
+   "C": "Encoding is a reversible transformation that anyone can undo and provides no real protection.",
+   "D": "Encryption is reversible with the key, so the data is protected but not anonymized."
+  },
+  "manager": "For test environments the goal is to remove the personal data altogether, not just lock it up, so choose the irreversible technique that keeps the data usable."
+ },
+ "56": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The provisioning lifecycle begins with a hiring decision, which Human Resources records. HR starts the process by submitting the request, managers approve the access needed for the role, and IT then creates the accounts. HR is the authoritative source that triggers request, approval and provisioning.",
+  "wrong": {
+   "A": "Operations staff may be involved in delivery but they do not know about new hires first and do not start the process.",
+   "B": "Security sets provisioning policy and may review access, but it does not initiate requests for each person.",
+   "D": "IT carries out the provisioning after receiving an approved request; it does not originate it."
+  }
+ },
+ "58": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Threat modeling is a structured, design-stage technique in which designers identify what they are protecting, how it could be attacked and which countermeasures are needed. It is specifically aimed at helping designers think through security concerns before the system is built.",
+  "wrong": {
+   "B": "Manual inspections and reviews check existing artifacts for defects rather than guiding designers through potential threats.",
+   "C": "Source code review examines code that has already been written, after design decisions are made.",
+   "D": "Penetration testing attacks a working system to find exploitable weaknesses late in the lifecycle."
+  }
+ },
+ "60": {
+  "action": "keep",
+  "key": "D",
+  "correct": "In centralized identity management, one trusted authority issues and maintains identities and credentials, and service providers rely on it instead of managing their own. A trusted third party supplying both identifiers and credentials to requestors is that single central authority.",
+  "wrong": {
+   "A": "Each service provider acting as its own identity and credential provider is a decentralized arrangement.",
+   "B": "Identifying entities by behavior analysis is an authentication technique, not a description of how identity management is organized.",
+   "C": "Integrating identity recognition across organizational boundaries describes federated identity management."
+  },
+  "manager": "Centralizing identity in one trusted authority gives a single place to manage and revoke credentials, which is the key benefit to look for."
+ },
+ "63": {
+  "action": "keep",
+  "key": "A",
+  "correct": "RAID 0 stripes data across two or more disks so reads and writes are spread over several drives in parallel. It is chosen purely for speed and capacity, because it keeps no mirror or parity and offers no fault tolerance.",
+  "wrong": {
+   "B": "RAID 1 mirrors data for redundancy and must write everything twice, so performance is not its main purpose.",
+   "C": "RAID 5 adds distributed parity to survive one disk failure, which slows writes compared with plain striping.",
+   "D": "RAID 6 uses double parity to survive two disk failures, adding even more write overhead."
+  },
+  "manager": "Match the configuration to the stated priority; when the requirement is performance above all, striping without redundancy is the fit, with the availability trade-off accepted knowingly."
+ },
+ "76": {
+  "action": "keep",
+  "key": "A",
+  "correct": "A SOC 2 report gives an independent auditor's opinion on a service provider's controls for security, availability, processing integrity, confidentiality and privacy. That makes it the standard way for a customer to evaluate the security and data privacy of a SaaS offering, and it is widely accepted internationally for that purpose.",
+  "wrong": {
+   "B": "The Information Assurance Technical Framework is an older US government technical guidance document, not a compliance standard for assessing a SaaS provider.",
+   "C": "HIPAA applies to US health information and would be relevant only if the organization handled protected health data.",
+   "D": "PCI DSS covers payment card data and applies only if card data is processed, so it is not a general SaaS security assessment."
+  }
+ },
+ "84": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Network Access Control checks a device's posture, such as patch level, antivirus status and configuration, when it tries to connect and admits, quarantines or blocks it based on policy. That is exactly the requirement to confirm compliance before a remote endpoint is allowed onto the network.",
+  "wrong": {
+   "B": "Privileged Access Management controls and monitors administrative accounts, not the health of connecting devices.",
+   "C": "Group Policy pushes settings to domain-joined Windows systems but does not evaluate a device before letting it connect.",
+   "D": "Mobile Device Management manages enrolled mobile devices but does not by itself gate network admission for all endpoints."
+  },
+  "manager": "Enforce the policy at the point of entry; a control that checks compliance before access is more effective than one that manages devices after they are already connected."
+ },
+ "107": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Awareness training cannot change how many phishing emails attackers send, but it does change whether employees spot and report them. A rise in reported phishing attempts shows that staff are recognizing the threat and following the reporting process, which is the intended result of the training.",
+  "wrong": {
+   "A": "More secure connections to email servers result from technical configuration, not from user awareness.",
+   "C": "Fewer reports could mean employees are missing phishing attempts, which would suggest the training is not working.",
+   "D": "Secure connections to database servers are a technical control unrelated to user awareness."
+  },
+  "manager": "Measure training by the behavior it is meant to change; more people recognizing and reporting threats is the outcome that matters."
+ },
+ "111": {
+  "action": "keep",
+  "key": "A",
+  "correct": "A cold site provides the basic facility, including power, environmental controls, raised floors and communications wiring, but no computer hardware or data. The organization must bring in and configure its own equipment, which is exactly what the stem describes.",
+  "wrong": {
+   "B": "A warm site already contains at least some computer and communications equipment, which the stem excludes.",
+   "C": "A hot site is fully equipped and close to operational, with systems and often current data in place.",
+   "D": "A reciprocal site is an agreement to use another organization's facility, not a subscription service with an empty room."
+  },
+  "manager": "Recognize the trade-off: a cold site is the cheapest option but has the longest recovery time, so it fits only functions that can tolerate a long outage."
+ },
+ "113": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Non-repudiation requires proof that only the signer could have created the signature. With asymmetric cryptography the signer uses a private key that nobody else holds, and anyone can verify it with the public key. Hashing is part of signing, but the private-key operation is what binds the signature to one person.",
+  "wrong": {
+   "A": "Hashing shows that a document has not changed, but anyone can compute a hash, so it does not prove who signed.",
+   "B": "A message digest is simply the output of a hash function and has the same limitation as hashing.",
+   "C": "Symmetric keys are shared between parties, so either party could have produced the result and neither can be held to it."
+  },
+  "manager": "Ask which component actually provides the property requested; integrity comes from the hash, but proof of origin comes only from a key held by one party."
+ },
+ "123": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Log reviews, synthetic transactions and code reviews are all methods for checking whether security controls are present and working as intended. Together they fall under security control testing, one of the core activities of security assessment.",
+  "wrong": {
+   "A": "Application development is the process of building software, not a category of control testing techniques.",
+   "B": "Spiral development is a lifecycle model, and functional testing checks features against requirements rather than verifying security controls.",
+   "D": "A DevOps integrated product team is a way of organizing development and operations staff, not a testing category."
+  }
+ },
+ "130": {
+  "action": "change",
+  "key": "A",
+  "correct": "The requirement is to define the perimeter and cost-efficiently deter casual trespassers. A fence about three to four feet high clearly marks the boundary and discourages people who are simply wandering in, at the lowest cost. Taller fences with barbed wire are meant to stop determined intruders, which goes beyond and costs more than what was asked.",
+  "wrong": {
+   "B": "A six to seven foot fence is aimed at making climbing difficult, which exceeds what is needed to deter casual trespassers and costs more.",
+   "C": "Patrolling guards are an ongoing personnel expense and are not the primary device for defining a perimeter.",
+   "D": "An eight foot fence topped with barbed wire is designed to deter determined intruders and is far more expensive than the requirement justifies."
+  },
+  "manager": "Size the control to the threat and the budget; spending on protection against determined attackers when the stated threat is casual trespass is poor value.",
+  "reason": "The stem asks for a cost-efficient deterrent to casual trespassers, which is the standard role of a three to four foot fence; the eight foot barbed-wire fence addresses determined intruders. Community vote also favored A (68%)."
+ },
+ "133": {
+  "action": "keep",
+  "key": "A",
+  "correct": "In software-defined networking the control plane holds the network intelligence. It gathers the status of the underlying infrastructure and decides where and how traffic should flow, then programs those decisions into the forwarding devices.",
+  "wrong": {
+   "B": "The application plane hosts the business applications that tell the controller what they need, rather than computing traffic paths.",
+   "C": "Traffic plane is not a standard layer in the SDN model.",
+   "D": "The data plane is the infrastructure that forwards packets according to rules it is given; it does not decide the flow."
+  }
+ },
+ "137": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Reporting and investigating incidents lets the organization understand what happened, restore what was damaged and fix the weaknesses that allowed it. Learning lessons and preventing recurrence is the lasting value that makes the effort worthwhile.",
+  "wrong": {
+   "A": "Policy compliance is a reason the activity is required, not the benefit the organization gains from it.",
+   "C": "Involving law enforcement is optional and depends on the case, so providing evidence to them cannot be the main benefit.",
+   "D": "Appointing a response team is a preparation step that comes before incidents, not a benefit of investigating them."
+  },
+  "manager": "Management cares most about recovering the business and reducing future risk; prosecution and paperwork are secondary to that."
+ },
+ "139": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Threat modeling examines a design to identify likely threats and vulnerabilities and then defines countermeasures for each. Its output is a set of mitigation strategies the designer can build in before the system is implemented.",
+  "wrong": {
+   "A": "Source code review finds flaws in code that already exists rather than shaping mitigations at the design stage.",
+   "C": "Penetration testing demonstrates exploitable weaknesses in a working system, well after design choices are fixed.",
+   "D": "Manual inspections and reviews look for defects in existing work products rather than systematically planning mitigations."
+  }
+ },
+ "151": {
+  "action": "keep",
+  "key": "D",
+  "correct": "The top concern is keeping unauthorized users off the VoIP network. IEEE 802.1X provides port-based network access control: a phone or computer cannot pass traffic on the network until it has authenticated. That stops unauthorized devices at the point of connection.",
+  "wrong": {
+   "A": "802.11g is a wireless transmission standard and provides no access control.",
+   "B": "A web application firewall filters HTTP traffic to web applications and does not control who joins the voice network.",
+   "C": "TLS encrypts signaling between endpoints that are already connected; it does not prevent unauthorized devices from joining."
+  },
+  "manager": "Address the stated concern directly; the risk is unauthorized access, so choose the control that authenticates devices before they are admitted."
+ },
+ "152": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Stored passwords should never be recoverable. A cryptographic hash is one-way, so the original password cannot be read from the database, and a unique salt per password defeats precomputed rainbow tables and keeps identical passwords from producing identical hashes.",
+  "wrong": {
+   "B": "A stored procedure changes how passwords are checked but does nothing to protect the stored value itself.",
+   "C": "Restricting the field to the application is an access control that fails if the database or the application is compromised.",
+   "D": "Embedding the encryption key in the application means anyone who obtains the application can decrypt every password."
+  }
+ },
+ "153": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The Common Vulnerability Scoring System defines the metrics, such as attack vector, complexity, privileges required and impact, that describe a vulnerability's characteristics and produce a severity score. The National Vulnerability Database publishes CVSS scores for its entries.",
+  "wrong": {
+   "A": "CVE provides unique identifiers and short descriptions for vulnerabilities but does not score them.",
+   "B": "The Center for Internet Security publishes configuration benchmarks and security controls, not vulnerability metrics.",
+   "D": "OWASP produces web application security guidance and resources, not the scoring framework used by the NVD."
+  }
+ },
+ "161": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Attribute-based access control decides access by evaluating attributes of the user, the resource, the action and the environment. Allowing access only at a particular time of day uses an environmental attribute, which is characteristic of ABAC and not possible in simpler identity- or role-based models.",
+  "wrong": {
+   "B": "Username and password is authentication, which every access control model relies on.",
+   "C": "Granting access based on group membership is the hallmark of role- or group-based access control.",
+   "D": "Biometrics is an authentication factor, not an attribute used in the authorization decision."
+  }
+ },
+ "163": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Many outages and security incidents are caused by changes made without proper review, testing, approval or rollback planning. Change control exists to prevent exactly these self-inflicted failures, so its absence is the most common root cause.",
+  "wrong": {
+   "A": "Weak physical security creates exposure, but it is not the most frequent cause of system or security failures.",
+   "C": "Missing logging and monitoring delays detection of problems rather than causing them.",
+   "D": "Poor documentation makes systems harder to manage but is less often the direct cause of failures than uncontrolled change."
+  },
+  "manager": "Focus on the process that prevents the most common failures; disciplined change management protects availability and security together."
+ },
+ "169": {
+  "action": "keep",
+  "key": "A",
+  "correct": "SOC 2 reports address a service organization's controls for security, availability, processing integrity, confidentiality and privacy. Those criteria map directly to confidentiality, integrity and availability of the vendor's information systems, which is what the customer wants to understand.",
+  "wrong": {
+   "B": "SSAE 18 is the attestation standard auditors follow to produce SOC reports, not a report a customer reviews.",
+   "C": "SAS 70 is the obsolete predecessor to the current SOC reporting framework.",
+   "D": "SOC 1 covers controls relevant to financial reporting and does not report on confidentiality, integrity and availability."
+  }
+ },
+ "171": {
+  "action": "keep",
+  "key": "D",
+  "correct": "In Software as a Service the provider runs the application and everything beneath it, including the security controls, while the customer mainly supplies its data and manages user access. A customer that provides only data and relies on the supplier for the security controls is using SaaS.",
+  "wrong": {
+   "A": "With PaaS the customer builds and secures its own applications on the provider's platform, so it is responsible for application-level controls.",
+   "B": "Anything as a Service is a general label for cloud delivery models, not a specific division of responsibilities.",
+   "C": "With IaaS the customer manages operating systems, applications and most security controls on top of the provided infrastructure."
+  },
+  "manager": "Know where the shared responsibility line falls in each model; even in SaaS the customer stays accountable for its data and who can access it."
+ },
+ "173": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Symmetric cryptography needs a separate shared key for every pair of communicating parties, so the number of keys grows as n(n-1)/2. A thousand users would need about half a million keys, which makes generation, distribution and storage unmanageable. That rapid growth is the biggest key management problem caused by the number of keys.",
+  "wrong": {
+   "B": "Asymmetric systems need only one key pair per participant, so the number of keys grows in a straight line, not explosively.",
+   "C": "Keys always need secure storage; the difficulty is a consequence of having many keys, not the underlying growth problem.",
+   "D": "Provisioning and revocation are harder with more keys, but this again stems from the symmetric key explosion rather than being the root problem."
+  },
+  "manager": "Identify the root cause rather than its symptoms; storage and revocation headaches follow from the scaling problem of pairwise symmetric keys."
+ },
+ "179": {
+  "action": "keep",
+  "key": "A",
+  "correct": "SSH can forward ports, carrying another protocol's TCP connection inside its encrypted channel. This lets administrators protect older cleartext protocols without changing them, which is why the statement about port forwarding is true.",
+  "wrong": {
+   "B": "SSH does protect against man-in-the-middle attacks through server host key verification and encrypted, integrity-protected sessions.",
+   "C": "SSH needs an SSH client and server, not a web browser, so it is not a browser-only technology.",
+   "D": "SSH is an application-layer protocol for secure remote access and tunneling, not a circuit-maintaining mechanism usable with almost any application."
+  }
+ },
+ "183": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Covert channels are classified into two types: timing channels and storage channels. A covert storage channel passes information by having one process write to a shared location, such as a file attribute or resource flag, that another process can read in violation of policy.",
+  "wrong": {
+   "A": "A pipe is a legitimate, sanctioned interprocess communication mechanism, so it is an overt channel.",
+   "B": "Memory may be the place where a storage channel operates, but memory is not itself a category of covert channel.",
+   "D": "Monitoring is a detective activity, not a type of covert channel."
+  }
+ },
+ "187": {
+  "action": "keep",
+  "key": "A",
+  "correct": "An application-level proxy terminates and fully understands application protocols such as HTTP. That lets it inspect content for protocol misuse and common attacks, examine every URL, block access to disallowed sites and record detailed user activity for later review, covering every requirement in the stem.",
+  "wrong": {
+   "B": "An intrusion detection system can spot attacks and alert, but it does not filter URLs or block users from browsing sites.",
+   "C": "A host-based firewall protects a single machine and does not centrally inspect and filter all users' web traffic.",
+   "D": "A circuit-level proxy only relays sessions after the handshake and does not look at application content such as URLs."
+  },
+  "manager": "When several requirements must be met at once, pick the single control that covers all of them rather than one that meets only part."
+ },
+ "190": {
+  "action": "keep",
+  "key": "C",
+  "correct": "In the Common Criteria, a Protection Profile states the security requirements for a class of products in an implementation-independent way. It expresses what a customer or community needs, without describing any particular product.",
+  "wrong": {
+   "A": "An organizational security policy sets rules for an organization and is not the Common Criteria requirements document.",
+   "B": "A Security Target is product-specific; it describes the security claims and functions of a particular product.",
+   "D": "The Target of Evaluation is the product or system being evaluated, not a requirements document."
+  }
+ },
+ "208": {
+  "action": "keep",
+  "key": "B",
+  "correct": "A router access control list permits or denies each packet based on header fields such as source and destination address, protocol and port. It evaluates packets one at a time without tracking connections, which is how a packet-filtering firewall works.",
+  "wrong": {
+   "A": "A stateful firewall keeps track of connection state and judges packets in that context, which a basic ACL does not do.",
+   "C": "An application gateway understands application protocols and payloads, far beyond what a router ACL examines.",
+   "D": "A heuristic firewall judges traffic by behavior patterns rather than by fixed header rules."
+  }
+ },
+ "210": {
+  "action": "keep",
+  "key": "D",
+  "correct": "A SOC 3 report covers the same trust criteria as SOC 2 but is a brief, general-use summary without detailed test results. It is designed to be shared publicly, so a cloud provider can post it on its website for anyone to read.",
+  "wrong": {
+   "A": "SOC 1 addresses controls relevant to financial reporting and has restricted distribution.",
+   "B": "A SOC 2 Type 1 report is a detailed restricted-use document about control design at a point in time, usually shared under a nondisclosure agreement.",
+   "C": "A SOC 2 Type 2 report is detailed and restricted in distribution, even though it tests controls over a period."
+  },
+  "manager": "Pick the report built for the audience; marketing assurance to the public calls for the general-use report, while customers with deeper needs receive SOC 2 under agreement."
+ },
+ "214": {
+  "action": "keep",
+  "key": "A",
+  "correct": "A full interruption test actually shuts down normal operations at the primary site and runs the business from the recovery site. Because nothing is simulated, it exercises every part of the plan under real conditions, making it the most comprehensive test, though also the most risky and disruptive.",
+  "wrong": {
+   "B": "A simulation walks through a realistic scenario without actually moving live operations, so some assumptions remain untested.",
+   "C": "A tabletop exercise is a discussion of the plan and does not touch any systems.",
+   "D": "A functional drill tests specific functions or teams rather than the entire continuity capability."
+  },
+  "manager": "Comprehensiveness comes at the price of risk; full interruption tests are run only after less disruptive tests have succeeded and with management approval."
+ },
+ "215": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Network Access Control can interrogate an endpoint as it connects to confirm that security protections such as antivirus are running and that the operating system version and patches meet policy. Devices that fail can be blocked or quarantined, so NAC directly verifies endpoint posture.",
+  "wrong": {
+   "A": "An intrusion prevention system inspects network traffic for attacks and does not check endpoint configuration.",
+   "C": "Active Directory authentication confirms who the user is, not whether the device is properly protected.",
+   "D": "A firewall filters traffic according to rules and cannot assess the security state of an endpoint."
+  }
+ },
+ "221": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The IPsec Authentication Header provides integrity and data origin authentication for each packet, along with replay protection. Because it verifies that the packet came from the claimed sender and was not altered, it is associated with sender non-repudiation. It does not encrypt anything.",
+  "wrong": {
+   "B": "Multi-factor authentication is a user login concept and is not a service the Authentication Header provides.",
+   "C": "Payload encryption is provided by Encapsulating Security Payload, not by the Authentication Header.",
+   "D": "Confidentiality requires encryption, which the Authentication Header does not perform."
+  }
+ },
+ "225": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The safest approach for high-risk travel is to understand local laws, which may require handing over devices or decryption keys, and to carry clean devices that hold no sensitive data. Sensitive data is retrieved over a VPN only when needed after arrival, so there is little or nothing to seize or copy at the border or from an unattended device.",
+  "wrong": {
+   "B": "An SSL connection over a VPN protects data in transit but does nothing about sensitive data already on devices that could be seized or tampered with.",
+   "C": "Leaving devices in a hotel room exposes them to theft or covert tampering.",
+   "D": "MFA and biometrics protect access but can be bypassed or compelled, and the sensitive data is still on the device."
+  },
+  "manager": "Reduce exposure first; the data you do not carry cannot be lost, seized or copied, so minimize what travels and know the legal environment."
+ },
+ "228": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Parameterized queries separate SQL code from user input. The query structure is defined in advance and user-supplied values are passed as typed parameters, so input is always treated as data and can never change the command, which prevents SQL injection.",
+  "wrong": {
+   "B": "Controlled queries is not a recognized technique for preventing SQL injection.",
+   "C": "Dynamic queries built by joining strings with user input are the very pattern that causes SQL injection.",
+   "D": "Static query is not the standard defense; the key protection is binding user input as parameters."
+  }
+ },
+ "235": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Border Gateway Protocol is the exterior routing protocol of the Internet. It exchanges reachability information between autonomous systems, independently run networks, and maintains the paths between them so traffic can be routed efficiently across organizations.",
+  "wrong": {
+   "A": "RIP version 2 is a separate interior routing protocol, and BGP does not carry RIP advertisements.",
+   "B": "BGP works between autonomous systems; routing between individual routers inside a network is handled by interior protocols.",
+   "C": "BGP is a routing protocol and does not provide firewall services."
+  },
+  "manager": "Pick the answer that is precise rather than merely close; the defining feature of BGP is routing between autonomous systems."
+ },
+ "239": {
+  "action": "keep",
+  "key": "B",
+  "correct": "EAP-TLS requires certificates on both the server and the client, giving strong mutual authentication without any password being sent or stored for the exchange. With no credential to phish or crack, it is considered the most secure common EAP method.",
+  "wrong": {
+   "A": "PEAP authenticates only the server with a certificate and then protects a password-based client login, which can still be attacked.",
+   "C": "EAP-TTLS also uses a server certificate with a tunneled, typically password-based, client authentication.",
+   "D": "EAP-FAST uses a protected access credential in place of certificates and is weaker than mutual certificate authentication."
+  },
+  "manager": "For the most secure option, prefer mutual certificate-based authentication, accepting the extra effort of managing client certificates."
+ },
+ "241": {
+  "action": "keep",
+  "key": "B",
+  "correct": "GDPR protects people in the European Union based on where they are, not their citizenship. Any organization that collects or processes personal data of people residing in the EU must follow it, wherever the organization is based. So the data of EU residents must be handled under GDPR.",
+  "wrong": {
+   "A": "UK citizens' data is not covered simply because of citizenship; GDPR does not apply based on nationality.",
+   "C": "Where the processing happens is not the test in this scenario; the protection follows the residents whose data is processed.",
+   "D": "GDPR is triggered by residence in the EU, so an EU citizen living outside the EU is not necessarily covered."
+  }
+ },
+ "245": {
+  "action": "keep",
+  "key": "B",
+  "correct": "A new employee recognized that a stranger's questions about work location, tenure and building access were suspicious and reported them through the proper channel. Recognizing social engineering and knowing how to report it are the direct results of security awareness training.",
+  "wrong": {
+   "A": "Security engineering is designing secure systems and does not explain why an employee recognized and reported an approach.",
+   "C": "The outsider's questioning resembles social engineering, but phishing describes the attack, not the reason the employee reported it.",
+   "D": "Risk avoidance is a decision to stop an activity, which has nothing to do with an employee's report."
+  }
+ },
+ "249": {
+  "action": "keep",
+  "key": "C",
+  "correct": "With split tunneling, a remote client is connected to the hospital's internal network through the VPN and to the Internet directly at the same time. The client becomes a bridge: an attacker who compromises it from the Internet can reach the internal network, bypassing the organization's perimeter controls.",
+  "wrong": {
+   "A": "Inability to inspect encrypted SSL traffic is a general monitoring limitation, not the specific risk of split tunneling.",
+   "B": "Split tunneling does not change how users authenticate to the VPN.",
+   "D": "Split tunneling is not about multiple IPsec tunnels being exploited; it concerns simultaneous access to public and private networks."
+  }
+ },
+ "251": {
+  "action": "keep",
+  "key": "A",
+  "correct": "A cutover test, also called full interruption, actually shuts down the primary site and moves live operations to the recovery site. If the recovery fails, the business suffers a real outage, so this test carries the greatest operational risk.",
+  "wrong": {
+   "B": "A parallel test brings up the recovery site while the primary site keeps running, so production is not put at risk.",
+   "C": "A walkthrough reviews the plan step by step without running any systems.",
+   "D": "A tabletop exercise is a discussion and carries essentially no operational risk."
+  },
+  "manager": "Because a cutover risks a real outage, it requires senior management approval and should follow successful lower-risk tests."
+ },
+ "259": {
+  "action": "keep",
+  "key": "C",
+  "correct": "A risk matrix plots risks on two axes, usually likelihood and impact, producing a grid or heat map. It gives a two-dimensional picture of risk that can be applied to an organization, a project, a product or any other item of interest.",
+  "wrong": {
+   "A": "Supporting risk decisions is a purpose many tools share; it does not describe what a risk matrix actually is.",
+   "B": "A database of risks for a system is a risk register.",
+   "D": "A table of risk management factors is a vague description that does not capture the matrix's two-axis structure."
+  }
+ },
+ "264": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The CIO, as owner, decides how much protection is required, while the head of IT is responsible for implementing and maintaining those protections technically. Carrying out the owner's decisions and handling day-to-day protection is the custodian role.",
+  "wrong": {
+   "A": "A system security officer typically oversees security compliance and policy rather than performing the technical implementation for the owner.",
+   "B": "A processor handles data on behalf of a controller, a privacy role that does not fit this internal delegation.",
+   "D": "A system analyst designs and analyzes systems and is not the role accountable for implementing protection decisions."
+  },
+  "manager": "Separate accountability from execution; the owner decides on protection levels and the custodian implements them."
+ },
+ "269": {
+  "action": "keep",
+  "key": "B",
+  "correct": "In cross-site request forgery the attacker crafts a malicious request and causes an authenticated user's browser to send it to a site that trusts that user's session. The user does not realize the action is being performed, yet the site accepts it as legitimate.",
+  "wrong": {
+   "A": "Process injection inserts code into a running process on a host and is not a web request attack.",
+   "C": "Cross-site scripting runs attacker script in the victim's browser rather than forging a request that rides on the user's session.",
+   "D": "Broken authentication and session management is a category of weakness that may enable attacks, not the specific attack described."
+  }
+ },
+ "272": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The Online Certificate Status Protocol lets a client ask a responder whether a specific certificate has been revoked, receiving a good, revoked or unknown answer. It is a real-time alternative to downloading certificate revocation lists.",
+  "wrong": {
+   "A": "Full validation also involves checking the signature chain and validity dates; OCSP answers only the revocation question.",
+   "B": "The expiration date is written in the certificate itself, so no protocol is needed to obtain it.",
+   "D": "The subject or issuer name is also read from the certificate, not obtained through OCSP."
+  }
+ },
+ "280": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Small teams that quickly, continuously and independently build, test and deploy code to the cloud are working in a DevOps model, where development and operations share responsibility in an integrated team. The security engineer would integrate security into that pipeline, often described as DevSecOps.",
+  "wrong": {
+   "B": "Waterfall moves through sequential phases with a single late release, the opposite of continuous independent delivery.",
+   "C": "Service-oriented architecture is a way of structuring software as services, not a development process.",
+   "D": "The spiral model is a risk-driven iterative process with formal reviews at each cycle, not continuous deployment by small independent teams."
+  },
+  "manager": "Embed security where the work actually happens; in continuous delivery that means building controls into the team's automated pipeline."
+ },
+ "281": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Application threat modeling, done while the application is being designed and built, identifies how it could be attacked and which controls are needed to counter each threat. It is the method that produces a list of controls to implement before release.",
+  "wrong": {
+   "A": "Agile is a development methodology and does not by itself identify security controls.",
+   "B": "Secure software development is the overall goal or approach, not a specific method for determining which controls are needed.",
+   "D": "Penetration testing finds weaknesses in a built application, which is too late to be the primary way to choose controls during development."
+  },
+  "manager": "Identify required controls early, when changes are cheapest; testing later confirms the controls rather than selecting them."
+ },
+ "282": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The TCP/IP network access layer, also called the link layer, handles physical transmission and local delivery of frames. Those functions correspond to the bottom two OSI layers, Data Link and Physical.",
+  "wrong": {
+   "B": "Session and Network are OSI layers 5 and 3, which map to other TCP/IP layers rather than to network access.",
+   "C": "The OSI Transport layer corresponds to the TCP/IP transport layer.",
+   "D": "Application, Presentation and Session map to the TCP/IP application layer."
+  }
+ },
+ "285": {
+  "action": "keep",
+  "key": "B",
+  "correct": "The Secure Real-time Transport Protocol adds encryption, message authentication and replay protection to RTP, the protocol that carries voice media in VoIP calls. Because it protects the media stream between the endpoints themselves, it is the standard way to secure VoIP end to end.",
+  "wrong": {
+   "A": "SFTP secures file transfers over SSH and is not used to carry voice traffic.",
+   "C": "GRE is a tunneling protocol that provides no encryption or authentication.",
+   "D": "IPsec can protect traffic between networks or gateways, but it is not the protocol designed to secure the voice media stream end to end."
+  }
+ },
+ "288": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Kerberos is a client-server authentication system in which a trusted key distribution center issues tickets that prove a user's identity to network services. It provides user-to-server authentication, and single sign-on, without sending passwords across the network.",
+  "wrong": {
+   "A": "SSL and TLS mainly authenticate servers to clients and secure the connection; they are not a user-to-server authentication infrastructure.",
+   "B": "User-based authorization concerns what a user may do after authentication, not the authentication infrastructure itself.",
+   "D": "X.509 is a certificate format standard, not a client-server authentication infrastructure."
+  }
+ },
+ "291": {
+  "action": "keep",
+  "key": "B",
+  "correct": "A circuit-level firewall checks the session setup, such as the TCP handshake, to confirm the connection is legitimate. Once the session is established it relays the traffic without inspecting the contents of the packets.",
+  "wrong": {
+   "A": "Proxy firewalls inspect the full application conversation, not just the handshake.",
+   "C": "NAT rewrites addresses and ports and is not defined by examining handshakes.",
+   "D": "Host-based describes where a firewall runs, not how it inspects traffic."
+  }
+ },
+ "294": {
+  "action": "keep",
+  "key": "D",
+  "correct": "The reference monitor is the component that mediates every access by a subject to an object and allows or denies it according to policy. It is the enforcement point for access control, and it must be tamper-proof, always invoked and small enough to verify.",
+  "wrong": {
+   "A": "The security perimeter is the boundary between trusted and untrusted parts of a system, not the enforcing component.",
+   "B": "An access control matrix is a data structure that records permissions; something else must read it and enforce it.",
+   "C": "A trusted domain is a trust relationship between administrative domains, not a mechanism that enforces access to objects."
+  }
+ },
+ "297": {
+  "action": "keep",
+  "key": "C",
+  "correct": "The aim of software security testing is to find weaknesses that an attacker could exploit so they can be fixed, lowering the number of vulnerabilities in the delivered system. Success is measured by fewer exploitable flaws.",
+  "wrong": {
+   "A": "Identifying security features describes design or documentation work, not the goal of testing.",
+   "B": "Confirming that functions behave as specified is the purpose of functional testing; software can pass it and still be vulnerable.",
+   "D": "Agility is a property of the development process and not what security testing tries to achieve."
+  }
+ },
+ "334": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Training, risk management and data handling policies and procedures are all people- and process-based measures set by management. Controls of this kind are classified as administrative, as distinct from technical and physical controls.",
+  "wrong": {
+   "A": "Preventive describes what a control does, and administrative controls can be preventive, detective or corrective, so it does not classify this set.",
+   "B": "Management is sometimes used loosely, but the standard category name for policies, procedures and training is administrative.",
+   "C": "These are essential parts of any security program, not non-essential measures."
+  }
+ },
+ "336": {
+  "action": "keep",
+  "key": "D",
+  "correct": "A stateful inspection firewall tracks the state of connections and judges each packet in the context of the session it belongs to, for example allowing a reply only if it matches an established outbound connection. A stateless filter looks at each packet on its own, so session awareness is the key difference.",
+  "wrong": {
+   "A": "Looking at each packet individually describes a stateless filter, not what distinguishes stateful inspection.",
+   "B": "Both types can look at header flags, so inspecting flags does not tell them apart.",
+   "C": "Both types drop packets based on predefined rules, so this does not distinguish them."
+  },
+  "manager": "Look for the feature that is unique to one option; a statement true of both cannot be what best distinguishes them."
+ },
+ "338": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Diffie-Hellman relies on the difficulty of computing discrete logarithms in a finite field. It lets two parties agree on a shared secret over an untrusted network, but it is a key agreement method and does not itself encrypt or decrypt messages.",
+  "wrong": {
+   "A": "Kerberos is an authentication protocol based on symmetric keys and tickets, not on discrete logarithms.",
+   "B": "DSA is based on discrete logarithms but is used to create digital signatures, not to distribute keys.",
+   "D": "RSA relies on the difficulty of factoring large numbers and can be used to encrypt and decrypt."
+  }
+ },
+ "340": {
+  "action": "keep",
+  "key": "C",
+  "correct": "IPsec protects IP packets themselves, so it operates at the Network layer, layer 3. Working at that level lets it secure any traffic carried over IP without changes to the applications, which is why it is commonly used for remote access and site-to-site VPNs.",
+  "wrong": {
+   "A": "The Presentation layer handles data formatting and encoding, not IP packet protection.",
+   "B": "Transport layer security is provided by protocols such as TLS, not IPsec.",
+   "D": "Data Link layer protections secure single links and do not survive routing between networks."
+  }
+ },
+ "355": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Security documentation flows from the general to the specific. Organizational principles express the guiding values, policy sets mandatory high-level direction based on them, standards define specific mandatory requirements that support the policy, and guidelines offer optional advice. Only option C follows that order.",
+  "wrong": {
+   "A": "Placing policy above organizational principles puts the formal rule ahead of the values that should shape it.",
+   "B": "Standards cannot sit above policy, because standards exist to implement policy.",
+   "D": "Guidelines are discretionary advice and cannot rank above mandatory policy and standards."
+  },
+  "manager": "Governance starts with what the organization values and its leadership's direction, and each lower document must trace back to the one above it."
+ },
+ "363": {
+  "action": "keep",
+  "key": "A",
+  "correct": "The canon to provide diligent and competent service to principals covers the duties owed to employers and clients: preserving the value of their systems, applications and information, and avoiding conflicts of interest that could compromise that service. The stem describes exactly these obligations.",
+  "wrong": {
+   "B": "Acting honorably, honestly, justly, responsibly and legally concerns personal integrity in general, not the specific duty to protect principals' assets and avoid conflicts.",
+   "C": "Advancing and protecting the profession concerns the reputation and growth of the security profession as a whole.",
+   "D": "Protecting society, the commonwealth and the infrastructure addresses public trust and the common good, not obligations to a specific principal."
+  }
+ },
+ "364": {
+  "action": "keep",
+  "key": "A",
+  "correct": "An audit is only meaningful if the auditor is independent of what is being examined. People who designed or run the controls have a conflict of interest in judging them, so neutrality of the auditor is the essential precondition for an audit to be credible.",
+  "wrong": {
+   "B": "A framework provides criteria to measure against, but a review by a non-independent party is not a credible audit even with a framework.",
+   "C": "An external auditor is one way to achieve independence, but internal audit functions can also be independent, so it is not required.",
+   "D": "An internal certified auditor may or may not be independent; certification does not guarantee neutrality."
+  },
+  "manager": "Credibility of assurance rests on independence; without it, audit findings cannot be trusted by management or third parties."
+ },
+ "367": {
+  "action": "keep",
+  "key": "C",
+  "correct": "A security assessment is a broad evaluation of an organization's controls, processes and practices aimed at judging how well the program works and where it can improve. That makes it the most appropriate review for evaluating the effectiveness of a security program.",
+  "wrong": {
+   "A": "Analysis is a general activity that occurs within reviews, not a specific type of evaluation of a program.",
+   "B": "A threat review focuses on identifying threats rather than evaluating the program as a whole.",
+   "D": "Validation confirms that a specific item meets requirements rather than measuring the effectiveness of a whole program."
+  }
+ },
+ "398": {
+  "action": "keep",
+  "key": "D",
+  "correct": "In the Common Criteria, the Security Target is written for a specific product. It states the security requirements and functions the vendor claims the product meets, and it is the basis against which that product is evaluated.",
+  "wrong": {
+   "A": "Rules defining how assets are managed and protected describe a security policy, not a Security Target.",
+   "B": "A product-independent set of requirements for a class of products is a Protection Profile.",
+   "C": "The product and its documentation being evaluated is the Target of Evaluation."
+  }
+ },
+ "400": {
+  "action": "keep",
+  "key": "D",
+  "correct": "DES uses an effective key of only 56 bits. Modern computing power can try every possible key in a short time, so brute force breaks it. The algorithm itself held up well to analysis; it was the short key that made DES obsolete.",
+  "wrong": {
+   "A": "Being a block cipher is a design choice shared by strong modern algorithms such as AES, not a weakness.",
+   "B": "Using the same key to encrypt and decrypt is what makes a cipher symmetric and is not a flaw in itself.",
+   "C": "Publishing the algorithm is good practice; security should depend on the secrecy of the key, not the design."
+  }
+ },
+ "403": {
+  "action": "keep",
+  "key": "A",
+  "correct": "Every governance decision about information, including its classification, retention and who may access it, is made by the owner. Until an accountable owner is assigned, nobody has the authority to make those decisions, so ownership must come first.",
+  "wrong": {
+   "B": "Classification is decided by the owner, so it can only happen after an owner is assigned.",
+   "C": "The custodian implements the owner's decisions and is assigned to carry them out.",
+   "D": "Retention requirements are set by the owner based on business and legal needs."
+  },
+  "manager": "Accountability comes before activity; assign an owner first and the remaining decisions follow from that person."
+ },
+ "404": {
+  "action": "keep",
+  "key": "A",
+  "correct": "An information security strategy must decide how limited resources are used to protect what matters most to the business. Risk management provides that basis by identifying and prioritizing risks against the value of assets and the cost of controls, so the strategy supports business objectives.",
+  "wrong": {
+   "B": "Budget limits the strategy but should not be its foundation.",
+   "C": "Implementing controls is the result of a strategy, not its basis.",
+   "D": "Standards and regulations set minimum requirements, but a strategy built only on them may not address the organization's actual risks."
+  },
+  "manager": "Security exists to support the business, and risk is the language that connects the two; base strategy on risk and let compliance and budget shape it."
+ },
+ "413": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Bearer tokens and assertions carry identity and authorization data that anyone holding them can replay or read. Encrypting the access token or assertion, on top of signing it, keeps that data confidential in transit and in storage, which is what protecting access to privileged information requires.",
+  "wrong": {
+   "A": "A signature proves who issued the token and that it was not altered, but a bearer assertion that is only signed can still be read and replayed by whoever intercepts it.",
+   "B": "Base64 is an encoding, not encryption; anyone can decode it, so it gives no confidentiality.",
+   "C": "CHAP is a legacy point-to-point authentication handshake and does nothing to protect OIDC tokens or SAML assertions."
+  },
+  "manager": "Ask what the control must achieve: privileged data in the token needs confidentiality, so pick the option that actually provides it rather than one that only looks like protection."
+ },
+ "421": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Under the GDPR, the Data Protection Officer advises the organization on its data protection obligations and must be involved in issues that affect personal data, such as choosing a SaaS provider that will process it. The help desk manager should consult the DPO before selecting the service.",
+  "wrong": {
+   "A": "The data owner is accountable for a data set, but GDPR compliance advice on new processing is the DPO's role.",
+   "B": "A database administrator manages databases technically and does not advise on GDPR obligations.",
+   "C": "A data center manager runs facilities and infrastructure, which is not relevant to choosing a GDPR-compliant SaaS provider."
+  }
+ },
+ "422": {
+  "action": "keep",
+  "key": "B",
+  "correct": "Working for a competitor in the same role at the same time creates a conflict of interest with the employer. The canon to provide diligent and competent service to principals is the one that covers duties to employers and clients, including avoiding conflicts of interest.",
+  "wrong": {
+   "A": "Advancing and protecting the profession concerns the reputation and growth of the profession as a whole, not a conflict with one employer.",
+   "C": "Acting honorably, honestly, justly, responsibly and legally is broad, but the specific duty breached by a conflict of interest with an employer falls under service to principals.",
+   "D": "Protecting society, the common good and infrastructure concerns public trust and safety, not a duty owed to an employer."
+  }
+ },
+ "427": {
+  "action": "keep",
+  "key": "D",
+  "correct": "Network Access Control checks a device's posture, such as antivirus status and patch level, before it is allowed onto the network and can quarantine or block devices that fail. That is exactly the admission requirement for the BYOD program.",
+  "wrong": {
+   "A": "EDR monitors and responds to threats on endpoints that are already managed; it does not decide which devices may join the network.",
+   "B": "A next-generation firewall filters traffic between zones but does not assess the health of a device before admission.",
+   "C": "An IDPS detects and blocks malicious traffic patterns; it does not check antivirus or patch compliance on connecting devices."
+  },
+  "manager": "The requirement is a condition for joining the network, so choose the control that enforces admission policy at the point of connection."
+ },
+ "446": {
+  "action": "keep",
+  "key": "D",
+  "correct": "IEEE 802.1X is a port-based network access control standard. A supplicant must authenticate, usually through an authentication server such as RADIUS using EAP, before the switch port or wireless association is opened, which makes it a network access control function.",
+  "wrong": {
+   "A": "A NIDS watches traffic for attacks; 802.1X does not inspect traffic.",
+   "B": "A wireless access point is a device; 802.1X is an authentication standard that access points and switches can use.",
+   "C": "WPA is a Wi-Fi security protocol; WPA-Enterprise uses 802.1X for authentication, but 802.1X itself is the access control mechanism."
+  }
+ },
+ "451": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Bell-LaPadula is the classic confidentiality model. Its rules, no read up (simple security property) and no write down (star property), stop information flowing from higher to lower classification levels, which matches a design focused on confidentiality and controlled access.",
+  "wrong": {
+   "A": "Biba protects integrity, with rules that are the reverse of Bell-LaPadula's.",
+   "B": "Clark-Wilson protects integrity through well-formed transactions and separation of duties.",
+   "D": "Brewer-Nash (Chinese Wall) prevents conflicts of interest by changing access based on what a user has already accessed."
+  },
+  "manager": "Match the model to the stated goal: confidentiality points to Bell-LaPadula, integrity to Biba or Clark-Wilson."
+ },
+ "459": {
+  "action": "keep",
+  "key": "B",
+  "correct": "An audit is a systematic, independent check of evidence against a defined standard or criteria, such as a policy, regulation or framework, to determine whether the organization conforms. Comparing results against a standard is the defining feature of an audit.",
+  "wrong": {
+   "A": "A penetration test tries to exploit weaknesses to show what an attacker could do; it is not a comparison against a standard.",
+   "C": "A security assessment is a broader review of the security posture and risks, which may not measure against a formal standard.",
+   "D": "A functional review checks that a system does what it is supposed to do, not that it meets a security standard."
+  }
+ },
+ "471": {
+  "action": "keep",
+  "key": "B",
+  "correct": "SAML is a standard for exchanging authentication and authorization assertions between an identity provider and service providers. It lets a user who authenticated once present that proof to many applications, which is how web single sign-on is commonly delivered.",
+  "wrong": {
+   "A": "PKI issues and manages certificates; it can support authentication but is not itself the SSO mechanism for sharing a login across applications.",
+   "C": "Delegated identity management is not a standard authentication approach for SSO.",
+   "D": "Federated identity management is the overall arrangement of trust between organizations; SAML is the authentication approach that implements it, so it answers the question more directly."
+  },
+  "manager": "When two options look right, prefer the one that most directly answers what is asked: the question asks for the authentication approach, not the governance model around it."
+ },
+ "472": {
+  "action": "keep",
+  "key": "D",
+  "correct": "A security impact analysis examines a proposed or completed change to determine how it affects the security posture of the system, and whether controls need to change. It is the step in change and configuration management that answers exactly this question.",
+  "wrong": {
+   "A": "Patch management applies vendor fixes; it is one source of change rather than the analysis of a change's security effect.",
+   "B": "Continuous monitoring tracks the ongoing state of controls, but does not specifically assess the effect of a given modification.",
+   "C": "Configuration change control governs how changes are requested, approved and recorded; the impact analysis is the activity inside it that measures the security effect."
+  },
+  "manager": "Before approving a change, a manager wants to know its security impact: pick the analysis that gives that answer."
+ },
+ "475": {
+  "action": "keep",
+  "key": "A",
+  "correct": "A circuit-level gateway, such as a SOCKS proxy, works at the session layer (layer 5). It validates the setup of sessions between trusted and untrusted hosts and relays traffic without inspecting application content.",
+  "wrong": {
+   "B": "Packet-filtering firewalls work at the network layer, checking addresses and ports in each packet.",
+   "C": "Application-level gateways (proxy firewalls) work at the application layer and inspect the content of specific protocols.",
+   "D": "Stateful inspection is often described as working at the transport and network layers; the circuit-level gateway is classed at the session layer in the CISSP body of knowledge."
+  }
+ },
+ "330": {
+  "action": "keep",
+  "key": "C",
+  "correct": "Defense in depth layers different kinds of controls across different parts of the environment, so one bypass does not defeat them all. Option C combines endpoint protection, network detection, admission control, privileged access control and central monitoring, covering several layers and control types at once.",
+  "wrong": {
+   "A": "All four are network-layer controls, so they are layered within one area rather than across the environment.",
+   "B": "All five protect the endpoint only, leaving the network and identity layers uncovered.",
+   "D": "All five protect the web and database tier and perimeter, again concentrating controls in one area."
+  },
+  "manager": "Look for diversity across layers, not many controls stacked in one place."
+ },
+ "14": {
+  "action": "keep",
+  "wrongOverride": {
+   "D": "Degaussing can make a modern hard drive unusable, so it does not preserve the drive for reuse."
+  },
+  "reason": "distractor note rewritten without the source quotation"
+ },
+ "132": {
+  "action": "keep",
+  "wrongOverride": {
+   "C": "The custodian stores and handles the data day to day under the owner's direction; it does not decide how classified information may move between classification levels."
+  },
+  "reason": "distractor note rewritten without the source quotation"
+ },
+ "158": {
+  "action": "keep",
+  "wrongOverride": {
+   "D": "Obfuscation only hides code and is security through obscurity; it gives no real protection."
+  },
+  "reason": "distractor note rewritten without the source quotation"
+ },
+ "177": {
+  "action": "keep",
+  "wrongOverride": {
+   "D": "Fail-open lets traffic through unfiltered when the device fails, which favours availability over security."
+  },
+  "reason": "distractor note rewritten without the source quotation"
+ },
+ "242": {
+  "action": "keep",
+  "wrongOverride": {
+   "D": "Confidentiality is a property of the CIA triad, not a step in the access control sequence."
+  },
+  "reason": "distractor note rewritten without the source quotation"
+ },
+ "300": {
+  "action": "keep",
+  "wrongOverride": {
+   "B": "Powering systems on can change disk contents and destroy volatile evidence; photograph and document the state before anything is switched on or off."
+  },
+  "reason": "distractor note rewritten without the source quotation"
+ }
+}

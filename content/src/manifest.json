@@ -1,0 +1,14 @@
+{
+  "note": "Traceability for the CISSP course. Lessons, knowledge checks, labs, flashcards and practice items (nums < 1000) are original text written for this app against the ISC2 CISSP Exam Outline (April 2024) plus the April 2027 changes. The provided set (nums 1000+) comes from the owner's study repo and is converted by scripts/cissp-bank.py.",
+  "exam": "CISSP",
+  "sources": [
+    { "title": "ISC2 CISSP Certification Exam Outline, effective 15 April 2024", "path": "H:\\COURSES\\ISC2\\CISSP\\resources\\CISSP-Exam-Outline-April-2024-English.md" },
+    { "title": "ISC2: 2027 CISSP Exam Outline Update (24 Nov 2026)", "url": "https://www.isc2.org/insights/2026/11/cissp-exam-outline-update" },
+    { "title": "Provided question set (484 items) and validation", "path": "H:\\COURSES\\ISC2\\CISSP\\practice-exams\\" }
+  ],
+  "chapters": "one chapter per domain: ch1 = Domain 1 ... ch8 = Domain 8; objectives in meta.js",
+  "flaggedGaps": [
+    "2027 outline objective wording not compared word for word with the 2027 PDF (host blocked); change notes in meta.js outlines[1].changes come from ISC2's article and public summaries.",
+    "Provided set: 10 items retired (unanswerable as extracted), rulings and rewritten explanations in content/src/bank-rulings.json."
+  ]
+}
