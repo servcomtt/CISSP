@@ -28,5 +28,6 @@ npm test -- --test-force-exit
 ```
 
 ## Open items
-- 2027 outline objective wording not yet compared word for word with the 2027 PDF (host blocked from the build
-  environment): put the PDF in H:\COURSES\ISC2\CISSP\resources\ and re-check `outlines[1].changes`.
+- 2027 outline checked 2026-12-16 against H:\COURSES\ISC2\Library\CISSP\outlines\CISSP-Exam-Outline-2027-04-15.md:
+  `outlines[1].changes` has one note per changed objective (44), and lessons carry "New in the April 2027 outline"
+  sections where a new bullet was not yet covered. `objectives` still holds the 2024 wording; switch it after 15 April 2027.
