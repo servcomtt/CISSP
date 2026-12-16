@@ -134,7 +134,7 @@ module.exports = [
  {
   "a": "CNAPP",
   "d": "Cloud-Native Application Protection Platform",
-  "m": "Combined cloud posture, workload and app protection (named in the 2027 outline)."
+  "m": "Combined cloud posture, workload and app protection."
  },
  {
   "a": "COBIT",
@@ -254,7 +254,7 @@ module.exports = [
  {
   "a": "EDR",
   "d": "Endpoint Detection and Response",
-  "m": "Monitors endpoints, detects threats and supports response (named in the 2027 outline)."
+  "m": "Monitors endpoints, detects threats and supports response."
  },
  {
   "a": "EF",
@@ -554,7 +554,7 @@ module.exports = [
  {
   "a": "RAdAC",
   "d": "Risk-Adaptable Access Control",
-  "m": "Access decisions that weigh real-time risk against operational need (2027 outline)."
+  "m": "Access decisions that weigh real-time risk against operational need."
  },
  {
   "a": "RACI",
@@ -664,7 +664,7 @@ module.exports = [
  {
   "a": "SOAR",
   "d": "Security Orchestration, Automation and Response",
-  "m": "Automates and coordinates response playbooks (2027 outline)."
+  "m": "Automates and coordinates response playbooks."
  },
  {
   "a": "SOC",
@@ -684,7 +684,7 @@ module.exports = [
  {
   "a": "SSDF",
   "d": "Secure Software Development Framework",
-  "m": "NIST SP 800-218 secure development practices (2027 outline)."
+  "m": "NIST SP 800-218 secure development practices."
  },
  {
   "a": "SSO",
@@ -749,7 +749,7 @@ module.exports = [
  {
   "a": "XDR",
   "d": "Extended Detection and Response",
-  "m": "Detection and response across endpoints, network, cloud and identity (2027 outline)."
+  "m": "Detection and response across endpoints, network, cloud and identity."
  },
  {
   "a": "XSS",

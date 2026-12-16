@@ -573,7 +573,7 @@ module.exports = [
    },
    {
     "name": "Software-defined security",
-    "def": "Security controls defined as central policy or code and pushed automatically to the network (2027 outline, 4.1)."
+    "def": "Security controls defined as central policy or code and pushed automatically to the network."
    },
    {
     "name": "SRTP",
@@ -718,7 +718,7 @@ module.exports = [
    },
    {
     "name": "RAdAC",
-    "def": "Risk-adaptable access control: real-time decisions that weigh security risk against operational need. Named in the 2027 outline."
+    "def": "Risk-adaptable access control: real-time decisions that weigh security risk against operational need."
    },
    {
     "name": "RADIUS vs TACACS+",
